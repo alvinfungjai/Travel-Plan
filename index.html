@@ -221,7 +221,7 @@ const REGS=(()=>{const pref=["港島","九龍","新界","大嶼山","離島","�
 const CATS=["觀光","打卡","商場街市","美食","文化","住宿"];
 const dlabel=d=>{const m=d.date.split("-");return (+m[1])+"月"+(+m[2])+"日"};
 const DCOL=["#F2A497","#F6D27A","#A8D3E6","#B9DAA5","#F2A497","#F6D27A"];
-let view="ov",curDay=0,curReg="全部",curCat="全部",hlKey=null;
+let view="ov",curDay=0,curReg="全部",curCat="全部",hlKey=null,libMode="reg",curLD="全部";
 const img=(u,alt)=>u?`<img loading="lazy" src="${esc(u)}" alt="${esc(alt||"")}" onerror="this.remove()">`:"";
 function gal(p){const ph=(p.photos||[]).slice(0,3);if(!ph.length)return `<div class="gal"><div class="nop">${ICON[p.cat]||"📍"}</div></div>`;
 return `<div class="gal ${ph.length>=3?"g3":ph.length==2?"g2":""}">${ph.map((x,i)=>`<div class="${i?"":"gm"}">${img(x.u,disp(p))}</div>`).join("")}</div>`}
@@ -299,10 +299,22 @@ D.days.forEach(d=>d.items.forEach(it=>{if(it.kind==="note"||seen.has(it.name))re
 D.days.forEach(d=>d.items.forEach(it=>{if(it.kind!=="note"){const q=L.find(x=>x.name===it.name);if(q&&!q.days.includes(d.idx))q.days.push(d.idx)}}));
 D.library.forEach(p=>{if(seen.has(p.name))return;seen.add(p.name);L.push({...p,status:p.section==="後備"?"後備":"未排"})});return L}
 function vLib(){const L=window._L=libList();
-let h=`<div class="chips">${["全部",...REGS].map(r=>`<button class="chip ${r===curReg?"on":""}" data-r="${r}">${r}</button>`).join("")}</div><div class="chips">${["全部",...CATS].map(r=>`<button class="chip ${r===curCat?"on":""}" data-c="${r}">${ICON[r]||""} ${r}</button>`).join("")}</div>`;
-REGS.forEach(r=>{if(curReg!=="全部"&&curReg!==r)return;const xs=L.filter(p=>p.region===r&&(curCat==="全部"||p.cat===curCat));if(!xs.length)return;
-h+=`<div class="reg">${r}<em>${xs.length} 個地點</em></div><div class="grid">`+xs.map(p=>`<div class="lc" data-i="${L.indexOf(p)}"><div class="ph">${(p.photos||[])[0]?img(p.photos[0].u,disp(p)):`<div class="nop" style="height:100%">${ICON[p.cat]||"📍"}</div>`}<span class="stt ${p.status==="已排"?"ok":""}">${p.status==="已排"?"✓ 第 "+p.days.join("、")+" 天":p.status}</span></div><div class="bd"><h4>${esc(disp(p))}</h4><small>${ICON[p.cat]||""} ${p.cat||""}</small>${p.desc?`<p>${esc(p.desc)}</p>`:""}</div></div>`).join("")+`</div>`});
+const card=(p,day)=>{const badge=day?(p.status==="後備"||p.status==="未排"?p.status:(p.region||"")):(p.status==="已排"?"第 "+p.days.join("、")+" 天":p.status);
+return `<div class="lc" data-i="${L.indexOf(p)}"><div class="ph">${(p.photos||[])[0]?img(p.photos[0].u,disp(p)):`<div class="nop" style="height:100%">${ICON[p.cat]||"📍"}</div>`}${badge?`<span class="stt ${day?(p.region?"ok":""):(p.status==="已排"?"ok":"")}">${day||p.status!=="已排"?"":"✓ "}${esc(badge)}</span>`:""}</div><div class="bd"><h4>${esc(disp(p))}</h4><small>${ICON[p.cat]||""} ${p.cat||""}</small>${p.desc?`<p>${esc(p.desc)}</p>`:""}</div></div>`};
+const okc=p=>curCat==="全部"||p.cat===curCat;
+let h=`<div class="chips"><button class="chip ${libMode==="reg"?"on":""}" data-m="reg">📍 按地區</button><button class="chip ${libMode==="day"?"on":""}" data-m="day">📅 按天數</button></div>`;
+if(libMode==="reg")h+=`<div class="chips">${["全部",...REGS].map(r=>`<button class="chip ${r===curReg?"on":""}" data-r="${r}">${r}</button>`).join("")}</div>`;
+else h+=`<div class="chips">${["全部",...D.days.map(d=>d.idx)].map(r=>`<button class="chip ${String(r)===String(curLD)?"on":""}" data-d="${r}">${r==="全部"?"全部":"第 "+r+" 天"}</button>`).join("")}</div>`;
+h+=`<div class="chips">${["全部",...CATS].map(r=>`<button class="chip ${r===curCat?"on":""}" data-c="${r}">${ICON[r]||""} ${r}</button>`).join("")}</div>`;
+if(libMode==="reg"){REGS.forEach(r=>{if(curReg!=="全部"&&curReg!==r)return;const xs=L.filter(p=>p.region===r&&okc(p));if(!xs.length)return;
+h+=`<div class="reg">${r}<em>${xs.length} 個地點</em></div><div class="grid">`+xs.map(p=>card(p,false)).join("")+`</div>`})}
+else{D.days.forEach(d=>{if(curLD!=="全部"&&String(curLD)!==String(d.idx))return;const seen=new Set(),xs=[];
+d.items.forEach(it=>{if(it.kind==="note"||seen.has(it.name))return;seen.add(it.name);const p=L.find(x=>x.name===it.name);if(p&&okc(p)&&(p.cat!=="住宿"||curCat==="住宿"))xs.push(p)});
+if(!xs.length)return;h+=`<div class="reg">第 ${d.idx} 天 · ${esc(d.theme)}<em>${dlabel(d)} · ${xs.length} 個地點</em></div><div class="grid">`+xs.map(p=>card(p,true)).join("")+`</div>`});
+if(curLD==="全部"){const xs=L.filter(p=>p.status!=="已排"&&okc(p));if(xs.length)h+=`<div class="reg">未排進行程<em>${xs.length} 個地點</em></div><div class="grid">`+xs.map(p=>card(p,true)).join("")+`</div>`}}
 $("#content").innerHTML=h;
+document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{libMode=b.dataset.m;vLib();mapUpdate()});
+document.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{curLD=b.dataset.d==="全部"?"全部":+b.dataset.d;vLib();mapUpdate()});
 document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{curReg=b.dataset.r;vLib();mapUpdate()});
 document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{curCat=b.dataset.c;vLib();mapUpdate()});
 document.querySelectorAll(".lc").forEach(c=>c.onclick=()=>openSheet(L[+c.dataset.i]))}
@@ -339,7 +351,7 @@ const mkIcon=(t,c)=>L.divIcon({className:"",html:`<div class="mk ${c||""}">${t}<
 function mapUpdate(){if(!mapOn||!map)return;lay.clearLayers();const pts=[];
 if(view==="plan"){const d=D.days[curDay];d.items.forEach((it,i)=>{if(it.kind==="note"||!it.lat||isCompact(it))return;pts.push([it.lat,it.lng]);L.marker([it.lat,it.lng],{icon:mkIcon(it._n)}).addTo(lay).bindTooltip(disp(it)).on("click",()=>{const c=$("#c"+i);if(c){c.scrollIntoView({block:"center"});document.querySelectorAll(".card.hl").forEach(x=>x.classList.remove("hl"));c.classList.add("hl")}})});
 if(pts.length>1)L.polyline(pts,{color:"#E57B6B",weight:4,opacity:.9,dashArray:"7 7"}).addTo(lay)}
-else if(view==="lib"){(window._L||libList()).forEach(p=>{if(!p.lat||(curReg!=="全部"&&p.region!==curReg)||(curCat!=="全部"&&p.cat!==curCat))return;pts.push([p.lat,p.lng]);L.marker([p.lat,p.lng],{icon:mkIcon("","lib")}).addTo(lay).bindTooltip(disp(p)).on("click",()=>openSheet(p))})}
+else if(view==="lib"){(window._L||libList()).forEach(p=>{if(!p.lat||(libMode==="reg"&&curReg!=="全部"&&p.region!==curReg)||(libMode==="day"&&curLD!=="全部"&&!(p.days||[]).includes(curLD))||(curCat!=="全部"&&p.cat!==curCat))return;pts.push([p.lat,p.lng]);L.marker([p.lat,p.lng],{icon:mkIcon("","lib")}).addTo(lay).bindTooltip(disp(p)).on("click",()=>openSheet(p))})}
 else{D.days.forEach((d,k)=>d.items.forEach(it=>{if(it.kind==="note"||!it.lat||isCompact(it))return;pts.push([it.lat,it.lng]);L.circleMarker([it.lat,it.lng],{radius:7,color:"#3E3A39",weight:2,fillColor:DCOL[k%DCOL.length],fillOpacity:.95}).addTo(lay).bindTooltip("第 "+d.idx+" 天 · "+disp(it))}))}
 if(pts.length>1)map.fitBounds(pts,{padding:[40,40],maxZoom:14});else if(pts.length)map.setView(pts[0],14)}
 function focusMap(p){if(!map)return;map.invalidateSize();lay.clearLayers();L.marker([p.lat,p.lng],{icon:mkIcon("★")}).addTo(lay).bindTooltip(disp(p)).openTooltip();map.setView([p.lat,p.lng],15)}

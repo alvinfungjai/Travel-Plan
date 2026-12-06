@@ -200,6 +200,7 @@ input,select{color:var(--tx)}
 .ef2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(max-width:700px){:root{--hh:96px}header{height:auto;min-height:var(--hh);flex-wrap:wrap;align-content:center;gap:6px 8px;padding:6px 12px}.brand{order:1}.mt{order:2;margin-left:auto}nav{order:3;flex:1 1 100%;min-width:0}.mt button{padding:4px 10px}}
 .bx2{display:flex;gap:4px}.bx2 button{border:2px solid var(--bd);background:var(--c);border-radius:9px;padding:0 7px;font-size:12px;font-weight:700;color:#3E3A39}
+.fl,.ht{position:relative}.fl>.etb,.ht>.etb{position:absolute;top:8px;right:10px}.tdo{position:relative}.tdo .etb{margin-left:8px;flex:none}
 </style></head><body>
 <header><div class="brand">🚋 <span>香港之旅</span></div>
 <nav id="nav"><button data-v="ov" class="on">總覽</button><button data-v="plan">逐日行程</button><button data-v="lib">景點庫</button><button data-v="prep">出發準備</button><button data-v="tool">工具</button><button data-v="bud">預算</button></nav>
@@ -209,11 +210,13 @@ input,select{color:var(--tx)}
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="data.js"></script>
 <script src="budget.js"></script>
+<script src="todos.js"></script>
 <script>
 const D=window.TRIP;
 const EK="hk27-edits";const hsh=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return String(h)};
-const BASE=hsh(JSON.stringify(D.days));let STALE=null;
-try{const e=JSON.parse(localStorage.getItem(EK));if(e&&e.days){if(e.base===BASE)D.days=e.days;else if(e.alt===BASE)localStorage.removeItem(EK);else STALE=e}}catch(x){}
+const core=o=>JSON.stringify([o.days,o.meta.flights,o.meta.hotels,o.prep.todos]);
+const BASE=hsh(core(D));let STALE=null;
+try{const e=JSON.parse(localStorage.getItem(EK));if(e&&e.days){if(e.base===BASE){D.days=e.days;if(e.flights)D.meta.flights=e.flights;if(e.hotels)D.meta.hotels=e.hotels;if(e.todos)D.prep.todos=e.todos}else if(e.alt===BASE)localStorage.removeItem(EK);else STALE=e}}catch(x){}
 const PREP=D.prep;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -268,14 +271,14 @@ let h=`<div class="hero"><svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMa
 <g><rect x="250" y="206" width="12" height="32" fill="#F6D27A"/><circle cx="256" cy="198" r="9" fill="#F6D27A"/></g>
 </svg><div class="ttl"><h1>${esc(D.meta.title)}</h1><p>${esc(D.meta.sub)}</p></div></div>
 <div class="cdl" id="cdl">距離出發</div><div class="cd" id="cd"></div>
-<div class="h2">航班資訊</div><div class="flights">${D.meta.flights.map((f,i)=>`<div class="fl f${i%3+1}"><span class="t">${esc(f.dir)}</span><span class="who">${esc(f.who)}</span><b><i class="fd">${esc(f.date)}</i>${esc(f.time)}</b><small>${esc(f.note)}</small></div>`).join("")}</div>`;
+<div class="h2">航班資訊</div><div class="flights">${D.meta.flights.map((f,i)=>`<div class="fl f${i%3+1}" data-fi="${i}"><span class="t">${esc(f.dir)}</span><span class="who">${esc(f.who)}</span><b><i class="fd">${esc(f.date)}</i>${esc(f.time)}</b><small>${esc(f.note)}</small></div>`).join("")}</div>`;
 const reminders=PREP.reminders;
 h+=`<div class="h2">行程提醒<em>當天要記得的事</em></div><div class="remind">${reminders.map(r=>`<div class="rm"><b>第 ${r.day} 天 · ${dlabel(D.days[r.day-1])}　${esc(r.t)}</b>${esc(r.x)}</div>`).join("")}</div>`;
 h+=`<div class="h2">六日一覽<em>點選任一天查看詳細行程</em></div><div class="dcs">${D.days.map((d,k)=>{const ps=d.items.filter(i=>i.kind==="place"&&(i.photos||[]).length).slice(0,3);
 const names=[...new Set(d.items.filter(i=>i.kind==="place"&&!/酒店|飯店/.test(disp(i))&&!(!i.start&&!(i.info||[]).length)).map(disp))];
 return `<div class="dc" data-d="${k}"><div class="dh" style="background:${DCOL[k%DCOL.length]}"><span>DAY ${d.idx}</span><span>${dlabel(d)} 週${d.dow}</span></div><div class="mos">${[0,1,2].map(j=>`<div>${ps[j]?img(ps[j].photos[0].u,disp(ps[j])):""}</div>`).join("")}</div><div class="bd"><h3>${esc(d.theme)}</h3><p>${esc(d.blurb)}</p><div class="pl">${names.slice(0,8).map(n=>`<span>${esc(n)}</span>`).join("")}</div></div></div>`}).join("")}</div>`;
 const hot=n=>all.find(i=>i.name===n);
-h+=`<div class="h2">住宿</div><div class="hotels">${D.meta.hotels.map(x=>{const p=hot(x.place);return `<div class="ht"><div>${p&&p.photos&&p.photos[0]?img(p.photos[0].u,x.name):""}</div><div class="b"><b>${esc(x.name)}</b><br>${esc(x.stay)}<br><span style="color:var(--mu)">${esc(x.note)}</span></div></div>`}).join("")}</div>`;
+h+=`<div class="h2">住宿</div><div class="hotels">${D.meta.hotels.map((x,hi)=>{const p=hot(x.place);return `<div class="ht" data-hi="${hi}"><div>${p&&p.photos&&p.photos[0]?img(p.photos[0].u,x.name):""}</div><div class="b"><b>${esc(x.name)}</b><br>${esc(x.stay)}<br><span style="color:var(--mu)">${esc(x.note)}</span></div></div>`}).join("")}</div>`;
 $("#content").innerHTML=h;
 tickCd();
 document.querySelectorAll(".dc").forEach(c=>c.onclick=()=>{curDay=+c.dataset.d;go("plan")})}
@@ -363,15 +366,20 @@ function go(v){view=v;document.querySelectorAll("#nav button").forEach(x=>x.clas
 document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>go(b.dataset.v));
 /* prep */
 const PK="hk27-prep";let PS={};try{PS=JSON.parse(localStorage.getItem(PK))||{}}catch(e){}
-PS.todo=PS.todo||{};PS.pack=PS.pack||{};const psave=()=>{try{localStorage.setItem(PK,JSON.stringify(PS))}catch(e){}};
+PS.todo=PS.todo||{};PS.pack=PS.pack||{};
+const SHT=window.TODOSTATE||null,SHTH=hsh(JSON.stringify(SHT));
+{const recent=PS._tpend&&SHTH!==PS._tpend&&Date.now()-(PS._tpts||0)<15*60e3;
+if(SHT&&!PS._tdirty&&!recent)PS.todo=JSON.parse(JSON.stringify(SHT.todo||{}));
+if(!SHT&&!("_tdirty" in PS))PS._tdirty=Object.keys(PS.todo).length>0;PS._tbase=SHTH}
+const psave=()=>{try{localStorage.setItem(PK,JSON.stringify(PS))}catch(e){}};
 function vPrep(){const open=PREP.todos.filter(t=>!PS.todo[t.id]),done=PREP.todos.filter(t=>PS.todo[t.id]);
 const pk=PREP.packing;let tot=0,got=0;pk.forEach((g,gi)=>g.i.forEach((x,xi)=>{tot++;if(PS.pack[gi+"."+xi])got++}));
-const item=t=>`<label class="tdo"><input type="checkbox" data-t="${t.id}" ${PS.todo[t.id]?"checked":""}><span><b>${esc(t.p)}</b>${t.day?`<em>第 ${t.day} 天</em>`:`<em>全部</em>`}<br>${esc(t.x)}${t.link?` <a href="${esc(t.link[1])}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:#2c6e91">🔗 ${esc(t.link[0])}</a>`:""}</span></label>`;
+const item=t=>`<label class="tdo" data-tid="${t.id}"><input type="checkbox" data-t="${t.id}" ${PS.todo[t.id]?"checked":""}><span><b>${esc(t.p)}</b>${t.day?`<em>第 ${t.day} 天</em>`:`<em>全部</em>`}<br>${esc(t.x)}${t.link?` <a href="${esc(t.link[1])}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:#2c6e91">🔗 ${esc(t.link[0])}</a>`:""}</span></label>`;
 let h=`<div class="bgrid"><div><div class="h2" style="margin-top:0">待辦事項<em>還需要查證或預訂的事；勾選後移到下方「已完成」</em></div>${open.length?open.map(item).join(""):'<p class="hint">全部完成 🎉</p>'}
 ${done.length?`<details style="margin-top:14px"><summary class="hint" style="cursor:pointer">已完成（${done.length}）</summary>${done.map(item).join("")}</details>`:""}</div>
 <div><div class="h2" style="margin-top:0">行李清單<em>${got} / ${tot}</em></div>${pk.map((g,gi)=>`<div class="bd2">${esc(g.g)}</div>`+g.i.map((x,xi)=>`<label class="tdo"><input type="checkbox" data-k="${gi}.${xi}" ${PS.pack[gi+"."+xi]?"checked":""}><span>${esc(x)}</span></label>`).join("")).join("")}<p class="hint">勾選狀態只存在這部裝置的瀏覽器中。</p></div></div>`;
 $("#content").innerHTML=h;
-document.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{PS.todo[c.dataset.t]=c.checked;psave();vPrep()});
+document.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{PS.todo[c.dataset.t]=c.checked;PS._tdirty=true;psave();vPrep()});
 document.querySelectorAll("#content [data-k]").forEach(c=>c.onchange=()=>{PS.pack[c.dataset.k]=c.checked;psave();vPrep()})}
 /* tools */
 function vTool(){
@@ -432,23 +440,26 @@ $("#ap").onclick=()=>{const n=$("#np").value.trim();if(n&&!S.people.includes(n))
 document.querySelectorAll("[data-rp]").forEach(a=>a.onclick=e=>{e.preventDefault();if(S.people.length>1){S.people=S.people.filter(x=>x!==a.dataset.rp);save();renderBud()}})}
 /* ===== edit mode ===== */
 let EDIT=false;try{EDIT=localStorage.getItem("hk-edit")==="1"}catch(e){}
-const saveEd=()=>{try{localStorage.setItem(EK,JSON.stringify({base:BASE,days:D.days}))}catch(e){}};
+const edState=alt=>({base:BASE,alt,days:D.days,flights:D.meta.flights,hotels:D.meta.hotels,todos:D.prep.todos});
+const saveEd=()=>{try{localStorage.setItem(EK,JSON.stringify(edState()))}catch(e){}};
 const strip=(k,v)=>k[0]==="_"?undefined:v;
 const dump=(days)=>"window.TRIP = "+JSON.stringify({...D,days:days||D.days},strip,1)+";\n";
 function dl(txt){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/javascript"}));a.download="data.js";document.body.appendChild(a);a.click();a.remove()}
 function loc(p){for(let a=0;a<D.days.length;a++){const b=D.days[a].items.indexOf(p);if(b>=0)return[a,b]}return null}
-function refresh(){saveEd();if(view==="plan")vPlan();mapUpdate()}
+const rerender=()=>{const f={ov:vOv,plan:vPlan,prep:vPrep}[view];if(f)f()};
+function refresh(){saveEd();rerender();mapUpdate()}
 function mv(a,b){const L=D.days[curDay].items;if(b<0||b>=L.length||a===b)return;L.splice(b,0,L.splice(a,1)[0]);refresh()}
-function setEdit(on){EDIT=on;try{localStorage.setItem("hk-edit",on?"1":"0")}catch(e){}$("#editbtn").classList.toggle("on",on);document.body.classList.toggle("editing",on);if(view==="plan")vPlan();else if(on)go("plan")}
+function setEdit(on){EDIT=on;try{localStorage.setItem("hk-edit",on?"1":"0")}catch(e){}$("#editbtn").classList.toggle("on",on);document.body.classList.toggle("editing",on);if(["ov","plan","prep"].includes(view))rerender();else if(on)go("plan")}
 $("#editbtn").onclick=()=>setEdit(!EDIT);$("#editbtn").classList.toggle("on",EDIT);document.body.classList.toggle("editing",EDIT);
 const _vPlan=vPlan;vPlan=function(){_vPlan();editDecor()};
+const barHtml=x=>`<div class="ebar"><span>✏️ 編輯模式：${x}修改只存在這部裝置，按「☁ 儲存到網站」才會更新網站。</span><button id="gsave">☁ 儲存到網站</button><button id="gset">🔑 設定</button><button id="exp">💾 匯出 data.js</button><button id="rst">↩ 還原為網站版本</button><button id="edone">完成</button></div>`;
+function bindBar(){$("#exp").onclick=()=>dl(dump());$("#gsave").onclick=ghSave;$("#gset").onclick=ghSet;$("#edone").onclick=()=>setEdit(false);
+$("#rst").onclick=()=>{if(confirm("確定要捨棄這部裝置上所有編輯，還原成網站目前的版本嗎？")){try{localStorage.removeItem(EK)}catch(e){}location.reload()}}}
 function editDecor(){const d=D.days[curDay],c=$("#content");
 if(STALE)c.insertAdjacentHTML("afterbegin",`<div class="ebar"><span>⚠ 你這部裝置上有一份自己編輯過的版本，但網站內容已經更新，所以現在顯示的是最新網站版本。</span><button id="stdl">下載我的版本</button><button id="stdrop">捨棄我的版本</button></div>`);
 if(STALE){$("#stdl").onclick=()=>dl(dump(STALE.days));$("#stdrop").onclick=()=>{try{localStorage.removeItem(EK)}catch(e){}STALE=null;vPlan()}}
 if(!EDIT)return;
-c.insertAdjacentHTML("afterbegin",`<div class="ebar"><span>✏️ 編輯模式：拖曳卡片或按 ▲▼ 調整順序，按 ✎ 修改內容。修改只存在這部裝置，按「匯出」下載新的 data.js 才能更新網站。</span><button id="gsave">☁ 儲存到網站</button><button id="gset">🔑 設定</button><button id="exp">💾 匯出 data.js</button><button id="rst">↩ 還原為網站版本</button><button id="edone">完成</button></div>`);
-$("#exp").onclick=()=>dl(dump());$("#gsave").onclick=ghSave;$("#gset").onclick=ghSet;$("#edone").onclick=()=>setEdit(false);
-$("#rst").onclick=()=>{if(confirm("確定要捨棄這部裝置上所有編輯，還原成網站目前的版本嗎？")){try{localStorage.removeItem(EK)}catch(e){}location.reload()}};
+c.insertAdjacentHTML("afterbegin",barHtml("拖曳卡片或按 ▲▼ 調整順序，按 ✎ 修改內容。"));bindBar();
 const dh=c.querySelector(".dayhead h2");if(dh){dh.insertAdjacentHTML("beforeend",`<button class="dedit">✎ 編輯本日標題</button>`);dh.querySelector(".dedit").onclick=()=>editDay(curDay)}
 let drag=null;
 c.querySelectorAll(".row").forEach(row=>{const cd=row.querySelector(".card"),nt=row.nextElementSibling;
@@ -505,12 +516,12 @@ const btn=$("#gsave");btn.disabled=true;btn.textContent="儲存中…";
 try{const g=await fetch(u+"?ref="+GH.b,{headers:H,cache:"no-store"});
 if(g.status===401||g.status===403||g.status===404)throw new Error("token 無效或沒有這個 repo 的 Contents 讀寫權限（"+g.status+"）");
 if(!g.ok)throw new Error("讀取失敗 "+g.status);
-const j=await g.json();const rt=b64d(j.content);let rbase="";try{rbase=hsh(JSON.stringify(JSON.parse(rt.slice(rt.indexOf("{"),rt.lastIndexOf("}")+1)).days))}catch(e){}
+const j=await g.json();const rt=b64d(j.content);let rbase="";try{rbase=hsh(core(JSON.parse(rt.slice(rt.indexOf("{"),rt.lastIndexOf("}")+1))))}catch(e){}
 if(rbase!==BASE&&!confirm("網站上的 data.js 已經被更新過（不是你開始編輯時的版本）。照樣儲存會覆蓋那些更新，要繼續嗎？"))throw new Error("已取消");
-const txt=dump();const nb=hsh(JSON.stringify(JSON.parse(txt.slice(txt.indexOf("{"),txt.lastIndexOf("}")+1)).days));
+const txt=dump();const nb=hsh(core(JSON.parse(txt.slice(txt.indexOf("{"),txt.lastIndexOf("}")+1))));
 const p=await fetch(u,{method:"PUT",headers:{...H,"Content-Type":"application/json"},body:JSON.stringify({message:"Edit itinerary from the site",content:b64e(txt),sha:j.sha,branch:GH.b})});
 if(!p.ok){let m="";try{m=(await p.json()).message}catch(e){}throw new Error("儲存失敗 "+p.status+" "+m)}
-try{localStorage.setItem(EK,JSON.stringify({base:BASE,alt:nb,days:D.days}))}catch(e){}
+try{localStorage.setItem(EK,JSON.stringify(edState(nb)))}catch(e){}
 toast("✅ 已儲存到 GitHub，約 1–2 分鐘後網站更新（所有人重新整理就看到）")}
 catch(e){toast("❌ "+e.message)}
 btn.disabled=false;btn.textContent="☁ 儲存到網站"}
@@ -527,6 +538,44 @@ if(!p.ok){let m="";try{m=(await p.json()).message}catch(e){}throw new Error("儲
 S._dirty=false;S._pend=nh;S._pts=Date.now();S._base=nh;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
 toast("✅ 預算已儲存到 GitHub，約 1–2 分鐘後 Joyce 重新整理就看到");renderBud()}
 catch(e){toast("❌ "+e.message);const b=$("#bsave");if(b){b.disabled=false;b.textContent="☁ 儲存預算到網站"}}}
+
+const rer=()=>{saveEd();rerender()};
+let _vOv=vOv;vOv=function(){_vOv();ovDecor()};
+let _vPrep=vPrep;vPrep=function(){_vPrep();prepDecor()};
+const tb2=()=>`<span class="etb"><button data-a="ed" title="編輯">✎</button><button data-a="del" title="刪除">🗑</button></span>`;
+function ovDecor(){if(!EDIT)return;const c=$("#content");c.insertAdjacentHTML("afterbegin",barHtml("按 ✎ 修改航班或住宿，🗑 刪除，＋ 新增。"));bindBar();
+c.querySelectorAll(".fl[data-fi]").forEach(el=>{el.insertAdjacentHTML("beforeend",tb2());const i=+el.dataset.fi;el.querySelectorAll(".etb button").forEach(b=>b.onclick=e=>{e.stopPropagation();b.dataset.a==="ed"?flightSheet(i):delAny(D.meta.flights,i,"航班")})});
+c.querySelectorAll(".ht[data-hi]").forEach(el=>{el.insertAdjacentHTML("beforeend",tb2());const i=+el.dataset.hi;el.querySelectorAll(".etb button").forEach(b=>b.onclick=e=>{e.stopPropagation();b.dataset.a==="ed"?hotelSheet(i):delAny(D.meta.hotels,i,"住宿")})});
+const fl=c.querySelector(".flights"),ho=c.querySelector(".hotels");
+if(fl){fl.insertAdjacentHTML("afterend",`<div class="eadd" style="margin-left:0"><button id="addf">＋ 新增航班</button></div>`);$("#addf").onclick=()=>{D.meta.flights.push({dir:"去程",who:"",date:"",time:"",note:""});saveEd();flightSheet(D.meta.flights.length-1)}}
+if(ho){ho.insertAdjacentHTML("afterend",`<div class="eadd" style="margin-left:0"><button id="addh">＋ 新增住宿</button></div>`);$("#addh").onclick=()=>{D.meta.hotels.push({place:"",name:"",stay:"",note:""});saveEd();hotelSheet(D.meta.hotels.length-1)}}}
+function delAny(arr,i,what){if(!confirm("確定刪除這個"+what+"？"))return;arr.splice(i,1);closeSheet();rer()}
+const fld=(id,l,v,ph)=>`<label class="ef">${l}<input id="${id}" value="${esc(v)}" placeholder="${ph||""}"></label>`;
+function flightSheet(i){const f=D.meta.flights[i];openEd(`<h2>編輯航班</h2><div class="ef2">${fld("e_dir","方向（去程／回程）",f.dir)}${fld("e_who","誰",f.who)}</div><div class="ef2">${fld("e_date","日期",f.date,"1/30（六）")}${fld("e_time","時間",f.time,"09:15 抵達")}</div><label class="ef">說明<textarea id="e_note" rows="3">${esc(f.note)}</textarea></label><button class="btn" id="e_ok">儲存</button><button class="btn" id="e_del">刪除</button>`);
+$("#e_ok").onclick=()=>{const v=id=>$("#"+id).value.trim();Object.assign(f,{dir:v("e_dir"),who:v("e_who"),date:v("e_date"),time:v("e_time"),note:v("e_note")});closeSheet();rer()};$("#e_del").onclick=()=>delAny(D.meta.flights,i,"航班")}
+function hotelSheet(i){const h=D.meta.hotels[i];openEd(`<h2>編輯住宿</h2>${fld("e_name","名稱（中文）",h.name)}${fld("e_place","英文名稱（用來配對相片）",h.place)}${fld("e_stay","入住日期／位置",h.stay)}<label class="ef">備註<textarea id="e_note" rows="3">${esc(h.note)}</textarea></label><button class="btn" id="e_ok">儲存</button><button class="btn" id="e_del">刪除</button>`);
+$("#e_ok").onclick=()=>{const v=id=>$("#"+id).value.trim();Object.assign(h,{name:v("e_name"),place:v("e_place"),stay:v("e_stay"),note:v("e_note")});closeSheet();rer()};$("#e_del").onclick=()=>delAny(D.meta.hotels,i,"住宿")}
+function todoSheet(i){const o=D.prep.todos[i];openEd(`<h2>編輯待辦</h2>${fld("e_p","標題",o.p)}<div class="ef2">${fld("e_day","第幾天（全部請留空）",o.day||"","例如 4")}${fld("e_ll","連結標題",o.link?o.link[0]:"")}</div>${fld("e_lu","連結網址",o.link?o.link[1]:"","https://…")}<label class="ef">內容<textarea id="e_x" rows="4">${esc(o.x)}</textarea></label><button class="btn" id="e_ok">儲存</button><button class="btn" id="e_del">刪除</button>`);
+$("#e_ok").onclick=()=>{const v=id=>$("#"+id).value.trim();o.p=v("e_p");o.x=v("e_x");const d=parseInt(v("e_day"));o.day=isNaN(d)?0:d;if(v("e_lu"))o.link=[v("e_ll")||"連結",v("e_lu")];else delete o.link;closeSheet();rer()};$("#e_del").onclick=()=>delAny(D.prep.todos,i,"待辦")}
+function prepDecor(){const c=$("#content");
+c.insertAdjacentHTML("afterbegin",`<div class="ebar"><span>${PS._tdirty?"⚠ 待辦的剔選有尚未儲存到網站的修改（只在這部裝置）。":(SHT||PS._tpend?"✅ 待辦的剔選已與網站同步（Alvin、Joyce 看到同一份）。行李清單各自記錄。":"待辦的剔選尚未儲存到網站。行李清單各自記錄。")}</span><button id="tsave">☁ 儲存待辦到網站</button><button id="tload">↻ 載入網站版本</button><button id="gset3">🔑 設定</button></div>`);
+$("#tsave").onclick=tdSave;$("#gset3").onclick=ghSet;$("#tload").onclick=()=>{if(PS._tdirty&&!confirm("這部裝置上尚未儲存的待辦剔選會被捨棄，改為載入網站版本，確定嗎？"))return;PS._tdirty=false;PS._tpend=null;psave();location.reload()};
+if(!EDIT)return;c.insertAdjacentHTML("afterbegin",barHtml("按 ✎ 修改待辦內容，🗑 刪除，＋ 新增。"));bindBar();
+c.querySelectorAll("label.tdo[data-tid]").forEach(l=>{const i=D.prep.todos.findIndex(t=>t.id===l.dataset.tid);l.insertAdjacentHTML("beforeend",tb2());l.querySelectorAll(".etb button").forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();b.dataset.a==="ed"?todoSheet(i):delAny(D.prep.todos,i,"待辦")})});
+const first=c.querySelector(".bgrid>div");if(first)first.insertAdjacentHTML("beforeend",`<div class="eadd" style="margin-left:0"><button id="addt">＋ 新增待辦</button></div>`);
+if($("#addt"))$("#addt").onclick=()=>{D.prep.todos.push({id:"t"+Date.now(),day:0,p:"新待辦",x:"",});saveEd();todoSheet(D.prep.todos.length-1)}}
+async function tdSave(){const tok=ghTok();if(!tok){ghSet();return}
+const u=`https://api.github.com/repos/${GH.o}/${GH.r}/contents/todos.js`,H={Authorization:"Bearer "+tok,Accept:"application/vnd.github+json"};
+const btn=$("#tsave");btn.disabled=true;btn.textContent="儲存中…";
+try{const g=await fetch(u+"?ref="+GH.b,{headers:H,cache:"no-store"});let sha;
+if(g.status===404)sha=undefined;else if(g.status===401||g.status===403)throw new Error("token 無效或沒有 Contents 讀寫權限（"+g.status+"）");else if(!g.ok)throw new Error("讀取失敗 "+g.status);
+else{const j=await g.json();sha=j.sha;const rt=b64d(j.content);let rh="";try{rh=hsh(JSON.stringify(JSON.parse(rt.slice(rt.indexOf("=")+1,rt.lastIndexOf(";")))))}catch(e){}
+if(rh!==PS._tbase&&!confirm("網站上的待辦剔選已經被更新過（可能是 Joyce 改的）。照樣儲存會覆蓋對方的修改，要繼續嗎？"))throw new Error("已取消")}
+const obj={todo:PS.todo};const txt="window.TODOSTATE = "+JSON.stringify(obj)+";"+String.fromCharCode(10);const nh=hsh(JSON.stringify(obj));
+const p=await fetch(u,{method:"PUT",headers:{...H,"Content-Type":"application/json"},body:JSON.stringify({message:"Update todo checks from the site",content:b64e(txt),sha,branch:GH.b})});
+if(!p.ok){let m="";try{m=(await p.json()).message}catch(e){}throw new Error("儲存失敗 "+p.status+" "+m)}
+PS._tdirty=false;PS._tpend=nh;PS._tpts=Date.now();PS._tbase=nh;psave();toast("✅ 待辦已儲存到 GitHub，約 1–2 分鐘後 Joyce 重新整理就看到");vPrep()}
+catch(e){toast("❌ "+e.message);const b=$("#tsave");if(b){b.disabled=false;b.textContent="☁ 儲存待辦到網站"}}}
 /* init */
 let pref=null;try{pref=localStorage.getItem("hk-map")}catch(e){}
 const TD=todayIdx();if(TD>=0)curDay=TD;go(TD>=0?"plan":"ov");

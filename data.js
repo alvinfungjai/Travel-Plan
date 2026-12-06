@@ -2059,7 +2059,7 @@ window.TRIP = {
      "zh": "迪士尼好萊塢酒店",
      "tag": "寄放行李",
      "start": "09:00",
-     "end": "09:30",
+     "end": "09:15",
      "go": "迪士尼站出站後，到公共運輸交匯處搭酒店穿梭巴士（每 10–20 分鐘一班，車程約 5–7 分鐘）到好萊塢酒店。",
      "mode": "🚇",
      "region": "迪士尼",
@@ -2089,10 +2089,6 @@ window.TRIP = {
       [
        "🧳",
        "先到酒店寄放行李，再回樂園（可否提早寄存、入住時間，待向酒店確認）。"
-      ],
-      [
-       "🛍",
-       "大堂影星禮品店官網顯示 09:00 開（2/3 當日時間未核實）。"
       ]
      ],
      "links": [
@@ -2103,12 +2099,41 @@ window.TRIP = {
      ]
     },
     {
+     "name": "Celebrity Gifts",
+     "zh": "影星禮品店",
+     "tag": "逛禮品店",
+     "start": "09:15",
+     "end": "09:40",
+     "go": "寄完行李後在酒店大堂逛逛，再搭穿梭巴士回樂園。",
+     "mode": "🚶",
+     "region": "迪士尼",
+     "cat": "商場街市",
+     "lat": 22.312,
+     "lng": 114.045,
+     "n": 3,
+     "kind": "place",
+     "desc": "酒店大堂內以老荷里活電影院為主題的禮品店，有迪士尼徽章、玩具、服飾與紀念品。",
+     "photos": [],
+     "info": [
+      [
+       "⏰",
+       "官網顯示營業時間 09:00–23:00（2026-12 頁面，2/3 當日時間未核實）。"
+      ]
+     ],
+     "links": [
+      [
+       "影星禮品店官網",
+       "https://www.hongkongdisneyland.com/zh-hk/shops/celebrity-gifts/"
+      ]
+     ]
+    },
+    {
      "name": "Hong Kong Disneyland",
      "zh": "香港迪士尼樂園",
      "tag": "",
      "start": "10:00",
      "end": "20:30",
-     "go": "從酒店搭穿梭巴士回公共運輸交匯處，樂園距離數步。",
+     "go": "09:40 左右從酒店搭穿梭巴士回公共運輸交匯處，樂園距離數步。",
      "mode": "🚌",
      "region": "迪士尼",
      "cat": "觀光",
@@ -2116,7 +2141,7 @@ window.TRIP = {
      "lng": 114.0413,
      "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg",
      "photo_page": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg",
-     "n": 3,
+     "n": 4,
      "kind": "place",
      "desc": "位於大嶼山的主題樂園，有灰姑娘城堡與多個園區。",
      "photos": [
@@ -2162,7 +2187,7 @@ window.TRIP = {
      "cat": "美食",
      "lat": 22.312,
      "lng": 114.045,
-     "n": 4,
+     "n": 5,
      "kind": "place",
      "desc": "迪士尼好萊塢酒店內的國際自助餐廳，自助餐時段有迪士尼朋友出現。",
      "links": [
@@ -2188,10 +2213,39 @@ window.TRIP = {
      ]
     },
     {
+     "name": "Celebrity Gifts",
+     "zh": "影星禮品店",
+     "tag": "逛禮品店",
+     "start": "22:35",
+     "end": "23:00",
+     "go": "自助晚餐後在大堂逛，23:00 前離開（官網顯示 23:00 關門）。",
+     "mode": "🚶",
+     "region": "迪士尼",
+     "cat": "商場街市",
+     "lat": 22.312,
+     "lng": 114.045,
+     "n": 6,
+     "kind": "place",
+     "desc": "酒店大堂內以老荷里活電影院為主題的禮品店，有迪士尼徽章、玩具、服飾與紀念品。",
+     "photos": [],
+     "info": [
+      [
+       "⏰",
+       "官網顯示營業時間 09:00–23:00（2026-12 頁面，2/3 當日時間未核實）。"
+      ]
+     ],
+     "links": [
+      [
+       "影星禮品店官網",
+       "https://www.hongkongdisneyland.com/zh-hk/shops/celebrity-gifts/"
+      ]
+     ]
+    },
+    {
      "name": "Disney's Hollywood Hotel",
      "zh": "迪士尼好萊塢酒店",
      "tag": "",
-     "start": "22:40",
+     "start": "23:00",
      "end": "",
      "go": "自助晚餐後回房。",
      "mode": "🚶",
@@ -2201,7 +2255,7 @@ window.TRIP = {
      "lng": 114.045,
      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG/960px-HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
      "photo_page": "https://commons.wikimedia.org/wiki/File:HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
-     "n": 5,
+     "n": 7,
      "kind": "place",
      "desc": "以 1930 年代好萊塢為主題的園區酒店。",
      "photos": [
@@ -4253,12 +4307,12 @@ window.TRIP = {
    {
     "day": 5,
     "t": "迪士尼｜整天",
-    "x": "10:00–20:30 在園區內；20:30 星夢光影之旅（約 20 分鐘）；約 21:15 回好萊塢酒店吃藝彩廚自助晚餐（最遲入座待確認）。"
+    "x": "10:00–20:30 在園區內；20:30 星夢光影之旅（約 20 分鐘）；約 21:15 回好萊塢酒店吃藝彩廚自助晚餐（最遲入座待確認）；22:35 起逛影星禮品店，23:00 前離開。"
    },
    {
     "day": 5,
     "t": "東南樓｜退房與行李",
-    "x": "07:45 退房，帶行李到好萊塢酒店寄放後再入樂園（寄存與入住時間待向酒店確認）。"
+    "x": "07:45 退房，帶行李到好萊塢酒店寄放（09:00），順路逛影星禮品店再入樂園（寄存與入住時間待向酒店確認）。"
    },
    {
     "day": 6,

@@ -557,52 +557,36 @@ window.TRIP = {
      "links": []
     },
     {
-     "name": "Lo Tak Ct",
-     "zh": "路德圍",
-     "tag": "",
-     "start": "11:00",
-     "end": "12:15",
-     "go": "葵芳站搭荃灣線到荃灣站（3 站），步行約 10 分鐘。",
-     "mode": "🚇",
-     "region": "新界",
-     "cat": "美食",
-     "lat": 22.373,
-     "lng": 114.117,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lo_Tak_Court%2C_Tsuen_Wan_Road_sign_in_April_2022.jpg/960px-Lo_Tak_Court%2C_Tsuen_Wan_Road_sign_in_April_2022.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Lo_Tak_Court,_Tsuen_Wan_Road_sign_in_April_2022.jpg",
-     "n": 2,
      "kind": "place",
-     "desc": "荃灣的平民美食街，茶餐廳與甜品店集中。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%B7%AF%E5%BE%B7%E5%9C%8D_Lo_Tak_Court_snack_food_streets_night_February_2022_Px3_07.jpg/960px-HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%B7%AF%E5%BE%B7%E5%9C%8D_Lo_Tak_Court_snack_food_streets_night_February_2022_Px3_07.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%B7%AF%E5%BE%B7%E5%9C%8D_Lo_Tak_Court_snack_food_streets_night_February_2022_Px3_07.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%B7%AF%E5%BE%B7%E5%9C%8D_Lo_Tak_Court_Bonjour_store_night_February_2022_Px3_01.jpg/960px-HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%B7%AF%E5%BE%B7%E5%9C%8D_Lo_Tak_Court_Bonjour_store_night_February_2022_Px3_01.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_TWD_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E8%B7%AF%E5%BE%B7%E5%9C%8D_Lo_Tak_Court_Bonjour_store_night_February_2022_Px3_01.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lo_Tak_Court%2C_in_Tsuen_Wan%2C_Hong_Kong.jpg/960px-Lo_Tak_Court%2C_in_Tsuen_Wan%2C_Hong_Kong.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Lo_Tak_Court,_in_Tsuen_Wan,_Hong_Kong.jpg"
-      }
-     ],
+     "name": "與爸爸午餐",
+     "zh": "與爸爸午餐",
+     "tag": "午餐",
+     "start": "11:30",
+     "end": "13:00",
+     "go": "",
+     "mode": "",
      "info": [
       [
        "🍽",
-       "午餐：茶餐廳與甜品。"
+       "與爸爸共進午餐，地點與確切時間待確認。"
       ]
      ],
+     "desc": "",
+     "region": "",
+     "cat": "美食",
+     "lat": null,
+     "lng": null,
+     "photos": [],
      "links": []
     },
     {
      "name": "Sham Shui Po",
      "zh": "深水埗",
      "tag": "",
-     "start": "12:45",
-     "end": "14:15",
-     "go": "荃灣站搭荃灣線到深水埗站（約 20 分鐘）。",
-     "mode": "🚇",
+     "start": "13:30",
+     "end": "14:45",
+     "go": "從午餐地點前往深水埗（交通待午餐地點確定後補上）。",
+     "mode": "",
      "region": "九龍",
      "cat": "商場街市",
      "lat": 22.3303,
@@ -641,9 +625,9 @@ window.TRIP = {
     {
      "name": "Nam Shan Estate",
      "zh": "南山邨",
-     "tag": "",
-     "start": "14:30",
-     "end": "15:00",
+     "tag": "下午茶／小食",
+     "start": "15:00",
+     "end": "15:30",
      "go": "從深水埗步行約 15–20 分鐘（靠近石硤尾站）。",
      "mode": "➜",
      "region": "九龍",
@@ -672,7 +656,7 @@ window.TRIP = {
      "info": [
       [
        "🍽",
-       "為了用餐而去，不是打卡景點。"
+       "為了吃下午茶與小食而去，不是打卡景點。"
       ]
      ],
      "links": []
@@ -681,8 +665,8 @@ window.TRIP = {
      "name": "Chi Lin Nunnery",
      "zh": "志蓮淨苑",
      "tag": "",
-     "start": "15:30",
-     "end": "16:30",
+     "start": "16:00",
+     "end": "17:00",
      "go": "石硤尾站搭觀塘線到鑽石山站（約 12 分鐘），出站後步行約 2 分鐘。",
      "mode": "🚇",
      "region": "九龍",
@@ -725,8 +709,8 @@ window.TRIP = {
      "name": "Choi Hung Estate",
      "zh": "彩虹邨",
      "tag": "",
-     "start": "16:45",
-     "end": "17:30",
+     "start": "17:15",
+     "end": "18:00",
      "go": "鑽石山站搭觀塘線 1 站到彩虹站。",
      "mode": "🚇",
      "region": "九龍",
@@ -764,7 +748,7 @@ window.TRIP = {
      "name": "Kowloon Walled City Park",
      "zh": "九龍寨城公園",
      "tag": "",
-     "start": "17:45",
+     "start": "18:15",
      "end": "18:45",
      "go": "從彩虹邨搭公車或計程車，約 15 分鐘。",
      "mode": "➜",
@@ -801,7 +785,7 @@ window.TRIP = {
     },
     {
      "kind": "note",
-     "note": "如需與父親用餐，以上行程視情況可不去。",
+     "note": "午餐之後的行程可視情況縮減。",
      "go": "",
      "mode": "",
      "info": [
@@ -886,7 +870,7 @@ window.TRIP = {
      "links": []
     }
    ],
-   "blurb": "葵芳、荃灣吃早午餐，走訪深水埗、志蓮淨苑、彩虹邨，晚上到鯉魚門吃海鮮。"
+   "blurb": "葵芳吃早餐、與爸爸共進午餐，下午走訪深水埗、志蓮淨苑、彩虹邨，晚上到鯉魚門吃海鮮。"
   },
   {
    "idx": 3,
@@ -3049,8 +3033,8 @@ window.TRIP = {
    "days": [
     2
    ],
-   "status": "已排",
-   "section": "未排",
+   "status": "後備",
+   "section": "後備",
    "desc": "荃灣的平民美食街，茶餐廳與甜品店集中。",
    "photos": [
     {
@@ -3934,7 +3918,7 @@ window.TRIP = {
    {
     "day": 2,
     "t": "鯉魚門｜晚餐",
-    "x": "19:30 用餐，共 3 人（訂位已安排好）。"
+    "x": "19:30 鯉魚門用餐，共 3 人（訂位已安排好）；中午 11:30 起與爸爸午餐。"
    },
    {
     "day": 3,
@@ -3963,6 +3947,12 @@ window.TRIP = {
    }
   ],
   "todos": [
+   {
+    "id": "t-dad",
+    "day": 2,
+    "p": "與爸爸午餐",
+    "x": "確認 1/31 午餐的地點與時間，再補上前往深水埗的交通。"
+   },
    {
     "id": "t-disney-ticket",
     "day": 3,
@@ -4018,12 +4008,6 @@ window.TRIP = {
     "day": 2,
     "p": "彩虹邨",
     "x": "確認球場與彩虹牆目前是否開放。"
-   },
-   {
-    "id": "t-lotak",
-    "day": 2,
-    "p": "路德圍",
-    "x": "確認想去的店家仍在營業（2026 年 1 月有老店搬遷或結業的報導）。"
    },
    {
     "id": "t-bluehouse",

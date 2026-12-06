@@ -24,7 +24,7 @@ window.TRIP = {
     "who": "Alvin",
     "date": "2/4（四）",
     "time": "10:25 起飛",
-    "note": "香港國際機場 → 台灣，建議 07:30–07:45 離開迪士尼好萊塢酒店"
+    "note": "香港國際機場 → 台灣，約 08:00 離開迪士尼好萊塢酒店"
    },
    {
     "dir": "回程",
@@ -44,7 +44,7 @@ window.TRIP = {
    {
     "place": "Disney's Hollywood Hotel",
     "name": "迪士尼好萊塢酒店",
-    "stay": "2/3 入住（迪士尼園區內）；2/4 早上去機場",
+    "stay": "2/3 入住（迪士尼園區內）；2/4 早上在酒店周圍逛逛後去機場",
     "note": "Booking.com 查詢：2 位成人 1 晚 A$381，可免費取消；官網 Black Friday 6 折優惠 12/15 前訂。2/3 晚在藝彩廚吃自助晚餐。"
    }
   ]
@@ -1400,15 +1400,15 @@ window.TRIP = {
    "items": [
     {
      "kind": "note",
-     "note": "上午（約 07:30–12:00）目前空出：可睡晏一點、慢慢吃早餐，或從景點庫加入備選。"
+     "note": "早上約 09:30 才出發：之前可在東南樓附近吃早餐，慢慢準備；以下時間比之前放寬，下午不趕。"
     },
     {
      "name": "怪獸大廈",
      "zh": "怪獸大廈（益發大廈）",
      "tag": "",
-     "start": "12:15",
-     "end": "12:45",
-     "go": "油麻地站搭港鐵到鰂魚涌站（約 30–40 分鐘，需轉線一次），出站後步行約 5 分鐘。",
+     "start": "10:15",
+     "end": "11:00",
+     "go": "約 09:30 從東南樓出發，油麻地站搭港鐵到鰂魚涌站（約 30–40 分鐘，需轉線一次），出站後步行約 5 分鐘。",
      "mode": "🚇",
      "region": "港島",
      "cat": "打卡",
@@ -1445,8 +1445,8 @@ window.TRIP = {
      "name": "Chun Yeung St",
      "zh": "春秧街",
      "tag": "",
-     "start": "13:00",
-     "end": "14:00",
+     "start": "11:15",
+     "end": "12:45",
      "go": "鰂魚涌站搭港島線到北角站（1 站），步行約 5 分鐘。",
      "mode": "🚇",
      "region": "港島",
@@ -1484,8 +1484,8 @@ window.TRIP = {
      "name": "Victoria Park",
      "zh": "維多利亞公園（年宵市場）",
      "tag": "",
-     "start": "14:15",
-     "end": "15:15",
+     "start": "13:00",
+     "end": "14:30",
      "go": "從春秧街步行約 20 分鐘，或搭電車。",
      "mode": "🚋",
      "region": "港島",
@@ -1514,7 +1514,7 @@ window.TRIP = {
      "info": [
       [
        "ℹ",
-       "年宵市場 2027 年 1/31–2/6 舉行（食環署公布）；每日開放時間。"
+       "年宵市場 2027 年 1/31–2/6 舉行（食環署公布）；每日開放時間待確認，若下午才開市，可與藍屋對調先去藍屋。"
       ]
      ],
      "links": []
@@ -1523,8 +1523,8 @@ window.TRIP = {
      "name": "Blue House",
      "zh": "藍屋",
      "tag": "",
-     "start": "15:45",
-     "end": "16:30",
+     "start": "15:00",
+     "end": "16:00",
      "go": "從維園步行到銅鑼灣站，搭港島線 1 站到灣仔站，再步行約 10 分鐘。",
      "mode": "🚇",
      "region": "港島",
@@ -1566,8 +1566,8 @@ window.TRIP = {
      "name": "Lee Tung Avenue",
      "zh": "利東街",
      "tag": "",
-     "start": "16:30",
-     "end": "17:00",
+     "start": "16:10",
+     "end": "16:50",
      "go": "從藍屋步行約 5–10 分鐘。",
      "mode": "➜",
      "region": "港島",
@@ -1605,9 +1605,9 @@ window.TRIP = {
      "name": "Hong Kong Park",
      "zh": "香港公園",
      "tag": "",
-     "start": "17:00",
-     "end": "17:40",
-     "go": "灣仔站搭港島線到金鐘站（1 站），步行約 10 分鐘。",
+     "start": "17:15",
+     "end": "17:55",
+     "go": "灣仔站搭港島線到金鐘站（1 站），步行約 10 分鐘。之後約 17:55 離開，步行約 20 分鐘到中環碼頭（18:15 前後到，H2K 18:30 上車）。",
      "mode": "🚇",
      "region": "港島",
      "cat": "觀光",
@@ -2132,7 +2132,7 @@ window.TRIP = {
      "info": [
       [
        "🎟",
-       "門票：2/3 為星期三；官網優惠頁有「平日趣玩票」星期三入園優惠（尚未確認是否適用）。票價級別與價錢以官網為準；第三方資料成人 HK$849。"
+       "門票：2/3 為星期三。官網「平日趣玩票」（星期三 8 折）只適用於 2026-10-05 至 12-30 內的星期三，2/3 不適用；2027 年是否再推出未公布。票價級別與價錢以官網為準，第三方資料成人 HK$849。"
       ],
       [
        "✨",
@@ -2221,7 +2221,7 @@ window.TRIP = {
       ],
       [
        "🌅",
-       "2/4 早機：建議 07:30–07:45 離開酒店。"
+       "2/4 早機：早上可在酒店周圍逛逛，約 08:00 離開酒店。"
       ]
      ],
      "links": [
@@ -2242,12 +2242,64 @@ window.TRIP = {
    "theme": "飛往台灣",
    "items": [
     {
+     "name": "Disney's Hollywood Hotel",
+     "zh": "迪士尼好萊塢酒店",
+     "tag": "逛酒店",
+     "start": "07:00",
+     "end": "07:45",
+     "go": "",
+     "mode": "",
+     "region": "迪士尼",
+     "cat": "住宿",
+     "lat": 22.312,
+     "lng": 114.045,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG/960px-HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
+     "n": 1,
+     "kind": "place",
+     "desc": "以 1930 年代好萊塢為主題的園區酒店。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg/960px-Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel_(Hong_Kong).jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg/960px-Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel,_Hong_Kong_20130728.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lawn_of_Disney%27s_Hollywood_Hotel.jpg/960px-Lawn_of_Disney%27s_Hollywood_Hotel.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Lawn_of_Disney%27s_Hollywood_Hotel.jpg"
+      }
+     ],
+     "info": [
+      [
+       "🎨",
+       "官方「迪士尼光影藝遊」：酒店多個位置展出迪士尼電影與動畫啟發的藝術展品，可一路漫步欣賞。"
+      ],
+      [
+       "🛍",
+       "大堂有「影星禮品店」（營業時間待確認）；酒店有鋼琴造型的室外泳池。"
+      ],
+      [
+       "ℹ",
+       "酒店康樂活動與設施視天氣與名額，以官網最新時間表為準。"
+      ]
+     ],
+     "links": [
+      [
+       "香港迪士尼樂園官網（酒店）",
+       "https://www.hongkongdisneyland.com/"
+      ]
+     ]
+    },
+    {
      "name": "Hong Kong International Airport",
      "zh": "香港國際機場",
      "tag": "",
-     "start": "08:15",
+     "start": "08:30",
      "end": "10:25",
-     "go": "從迪士尼好萊塢酒店出發：酒店穿梭巴士（06:00 起）到公共運輸交匯處，轉搭大嶼山的士（藍色，上落站在交匯處）去機場，車程約 15–20 分鐘、車資約 HK$130–160（第三方 2026 指南，需核對）。建議 07:30–07:45 離開酒店。",
+     "go": "約 08:00 離開酒店：酒店穿梭巴士（06:00 起，每 10–20 分鐘）到公共運輸交匯處，轉搭大嶼山的士（藍色，上落站在交匯處），車程約 15–20 分鐘、車資約 HK$130–160（第三方 2026 指南，需核對）。目標 08:30 到機場。",
      "mode": "🚕",
      "region": "大嶼山",
      "cat": "交通",
@@ -2255,7 +2307,7 @@ window.TRIP = {
      "lng": 113.9185,
      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Aeropuerto_de_Hong_Kong%2C_2013-08-13%2C_DD_05.JPG/960px-Aeropuerto_de_Hong_Kong%2C_2013-08-13%2C_DD_05.JPG",
      "photo_page": "https://commons.wikimedia.org/wiki/File:Aeropuerto_de_Hong_Kong,_2013-08-13,_DD_05.JPG",
-     "n": 1,
+     "n": 2,
      "kind": "place",
      "desc": "",
      "photos": [
@@ -2267,7 +2319,7 @@ window.TRIP = {
      "info": [
       [
        "✈",
-       "Alvin 10:25 起飛、Joyce 11:10 起飛，前往台灣。建議 07:30–07:45 離開酒店，一同前往機場（約提前 2 小時到機場）。"
+       "Alvin 10:25 起飛、Joyce 11:10 起飛，前往台灣。約 08:00 離開酒店，08:30 到機場（約提前 2 小時）。"
       ]
      ],
      "links": []
@@ -2292,7 +2344,7 @@ window.TRIP = {
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hong_Kong_Harbour_Night_2019-06-11.jpg/960px-Hong_Kong_Harbour_Night_2019-06-11.jpg",
    "photo_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Night_2019-06-11.jpg",
    "days": [
-    5
+    3
    ],
    "status": "已排",
    "section": "未排",
@@ -2470,7 +2522,7 @@ window.TRIP = {
    "photo": "",
    "photo_page": "",
    "days": [
-    5
+    3
    ],
    "status": "已排",
    "section": "未排",
@@ -2621,7 +2673,7 @@ window.TRIP = {
    "photo_page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
    "days": [
     4,
-    5
+    3
    ],
    "status": "已排",
    "section": "未排",
@@ -2683,7 +2735,7 @@ window.TRIP = {
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/HK_Central_Night_Lan_Kwai_Fong_Carnival_2008_002.JPG/960px-HK_Central_Night_Lan_Kwai_Fong_Carnival_2008_002.JPG",
    "photo_page": "https://commons.wikimedia.org/wiki/File:HK_Central_Night_Lan_Kwai_Fong_Carnival_2008_002.JPG",
    "days": [
-    5
+    3
    ],
    "status": "已排",
    "section": "未排",
@@ -2753,7 +2805,7 @@ window.TRIP = {
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Pottinger_Street_2017.jpg/960px-Pottinger_Street_2017.jpg",
    "photo_page": "https://commons.wikimedia.org/wiki/File:Pottinger_Street_2017.jpg",
    "days": [
-    5
+    3
    ],
    "status": "已排",
    "section": "未排",
@@ -3075,7 +3127,7 @@ window.TRIP = {
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tai_Kwun_Parade_Ground_201806.jpg/960px-Tai_Kwun_Parade_Ground_201806.jpg",
    "photo_page": "https://commons.wikimedia.org/wiki/File:Tai_Kwun_Parade_Ground_201806.jpg",
    "days": [
-    5
+    3
    ],
    "status": "已排",
    "section": "未排",
@@ -3147,8 +3199,8 @@ window.TRIP = {
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Shing_Sai_Road_and_New_Praya%2C_Kennedy_Town_%28Hong_Kong%29.jpg/960px-Shing_Sai_Road_and_New_Praya%2C_Kennedy_Town_%28Hong_Kong%29.jpg",
    "photo_page": "https://commons.wikimedia.org/wiki/File:Shing_Sai_Road_and_New_Praya,_Kennedy_Town_(Hong_Kong).jpg",
    "days": [
-    5,
-    5
+    3,
+    3
    ],
    "status": "已排",
    "section": "未排",
@@ -3256,7 +3308,7 @@ window.TRIP = {
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Central_Market_entry_26-06-2023.jpg/960px-Central_Market_entry_26-06-2023.jpg",
    "photo_page": "https://commons.wikimedia.org/wiki/File:Central_Market_entry_26-06-2023.jpg",
    "days": [
-    5
+    3
    ],
    "status": "已排",
    "section": "未排",
@@ -4207,7 +4259,7 @@ window.TRIP = {
    {
     "day": 6,
     "t": "回程｜出發時間",
-    "x": "Alvin 10:25 起飛、Joyce 11:10 起飛，建議 07:30–07:45 離開迪士尼好萊塢酒店，一同前往機場。"
+    "x": "Alvin 10:25 起飛、Joyce 11:10 起飛；早上在酒店周圍逛逛，約 08:00 離開酒店，08:30 到機場。"
    }
   ],
   "todos": [
@@ -4317,7 +4369,7 @@ window.TRIP = {
     "id": "t-disney-ticket",
     "day": 5,
     "p": "香港迪士尼樂園",
-    "x": "到官網確認 2/3（星期三）的票價級別，並看「平日趣玩票」星期三優惠是否適用；官方日曆 2/3 樂園 10:00–20:30，星夢光影之旅 20:30。第三方資料成人 HK$849。",
+    "x": "到官網確認 2/3（星期三）的票價級別並購票。「平日趣玩票」只適用 2026 年內的星期三，2/3 不適用。官方日曆 2/3 樂園 10:00–20:30，星夢光影之旅 20:30。第三方資料成人 HK$849。",
     "link": [
      "香港迪士尼樂園官網",
      "https://www.hongkongdisneyland.com/"
@@ -4347,7 +4399,7 @@ window.TRIP = {
     "id": "t-airport-taxi",
     "day": 6,
     "p": "迪士尼去機場",
-    "x": "確認酒店能否代叫車、的士實際車資與車程（第三方估計約 15–20 分鐘、HK$130–160）。"
+    "x": "確認酒店能否代叫車、的士實際車資與車程（第三方估計約 15–20 分鐘、HK$130–160），目標 08:30 到機場。"
    },
    {
     "id": "t-transit",

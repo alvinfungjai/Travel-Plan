@@ -1538,46 +1538,12 @@ window.TRIP = {
      ]
     },
     {
-     "name": "1881 Heritage",
-     "zh": "1881 Heritage",
-     "tag": "",
-     "start": "20:15",
-     "end": "20:40",
-     "go": "從星光大道向西步行約 10 分鐘。",
-     "mode": "➜",
-     "region": "九龍",
-     "cat": "打卡",
-     "lat": 22.2955,
-     "lng": 114.1695,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1881_Heritage.JPG/960px-1881_Heritage.JPG",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:1881_Heritage.JPG",
-     "n": 14,
-     "kind": "place",
-     "desc": "前水警總部改建的古蹟商場，紅磚建築極具特色。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1881_Heritage.JPG/960px-1881_Heritage.JPG",
-       "p": "https://commons.wikimedia.org/wiki/File:1881_Heritage.JPG"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Former_Marine_Police_Headquarters_Compound_200808.jpg/960px-Former_Marine_Police_Headquarters_Compound_200808.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound_200808.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Former_Marine_Police_Headquarters_Compound.jpg/960px-Former_Marine_Police_Headquarters_Compound.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound.jpg"
-      }
-     ],
-     "info": [],
-     "links": []
-    },
-    {
      "name": "Chungking Mansions",
      "zh": "重慶大廈",
      "tag": "",
-     "start": "20:50",
-     "end": "21:50",
-     "go": "從 1881 步行到彌敦道約 10 分鐘。",
+     "start": "20:20",
+     "end": "21:20",
+     "go": "看完燈光秀後從星光大道步行約 10 分鐘到彌敦道的重慶大廈。",
      "mode": "➜",
      "region": "九龍",
      "cat": "美食",
@@ -1611,12 +1577,51 @@ window.TRIP = {
      "links": []
     },
     {
+     "name": "1881 Heritage",
+     "zh": "1881 Heritage",
+     "tag": "",
+     "start": "21:30",
+     "end": "22:00",
+     "go": "從重慶大廈步行約 10 分鐘（經梳士巴利道）。",
+     "mode": "➜",
+     "region": "九龍",
+     "cat": "打卡",
+     "lat": 22.2955,
+     "lng": 114.1695,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1881_Heritage.JPG/960px-1881_Heritage.JPG",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:1881_Heritage.JPG",
+     "n": 14,
+     "kind": "place",
+     "desc": "前水警總部改建的古蹟商場，紅磚建築極具特色。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1881_Heritage.JPG/960px-1881_Heritage.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:1881_Heritage.JPG"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Former_Marine_Police_Headquarters_Compound_200808.jpg/960px-Former_Marine_Police_Headquarters_Compound_200808.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound_200808.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Former_Marine_Police_Headquarters_Compound.jpg/960px-Former_Marine_Police_Headquarters_Compound.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound.jpg"
+      }
+     ],
+     "info": [
+      [
+       "⏰",
+       "營業時間待核對；室外古蹟建築夜晚亦可參觀。"
+      ]
+     ],
+     "links": []
+    },
+    {
      "name": "Knutsford Terrace",
      "zh": "諾士佛臺",
      "tag": "後備",
-     "start": "22:00",
+     "start": "22:10",
      "end": "23:15",
-     "go": "從重慶大廈步行約 10 分鐘。",
+     "go": "從 1881 步行約 10 分鐘。",
      "mode": "➜",
      "region": "九龍",
      "cat": "美食",
@@ -1684,7 +1689,7 @@ window.TRIP = {
      "links": []
     }
    ],
-   "blurb": "怪獸大廈、春秧街、維園年宵；傍晚搭開篷巴士夜遊，再看 20:00 幻彩詠香江，最後在重慶大廈吃晚餐。"
+   "blurb": "怪獸大廈、春秧街、維園年宵；傍晚搭開篷巴士夜遊，看 20:00 幻彩詠香江，接著在重慶大廈吃晚餐，最後逛 1881。"
   },
   {
    "idx": 5,
@@ -4132,7 +4137,7 @@ window.TRIP = {
    {
     "day": 4,
     "t": "夜遊巴士與燈光秀",
-    "x": "18:00 前到中環碼頭櫃檯取票／登車證（新年前人多，可能排隊）；只搭 18:30 之後的班次；19:55 前到星光大道看 20:00 幻彩詠香江；晚餐約 20:50 在重慶大廈。"
+    "x": "18:00 前到中環碼頭櫃檯取票／登車證（新年前人多，可能排隊）；只搭 18:30 之後的班次；19:55 前到星光大道看 20:00 幻彩詠香江；20:15 看完燈光秀後，約 20:20 在重慶大廈吃晚餐，之後再逛 1881。"
    },
    {
     "day": 4,

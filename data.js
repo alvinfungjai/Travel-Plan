@@ -24,7 +24,7 @@ window.TRIP = {
     "who": "Alvin",
     "date": "2/4（四）",
     "time": "10:25 起飛",
-    "note": "香港國際機場 → 台灣，建議 07:15–07:45 離開飯店"
+    "note": "香港國際機場 → 台灣，建議 07:30–07:45 離開迪士尼好萊塢酒店"
    },
    {
     "dir": "回程",
@@ -38,14 +38,14 @@ window.TRIP = {
    {
     "place": "Tung Nam Lou Art Hotel",
     "name": "東南樓藝術酒店",
-    "stay": "1/30、1/31、2/2、2/3 入住（油麻地）",
+    "stay": "1/30、1/31、2/1、2/2 入住（油麻地）；2/3 早上退房",
     "note": "最早 15:00 入住，最晚 12:00 退房；24 小時櫃檯。可寄放行李。"
    },
    {
     "place": "Disney's Hollywood Hotel",
     "name": "迪士尼好萊塢酒店",
-    "stay": "2/1 入住（迪士尼園區內）",
-    "note": "Booking.com 查詢：2 位成人 1 晚 A$381，可免費取消。2/2 早餐在 Ink & Plate。"
+    "stay": "2/3 入住（迪士尼園區內）；2/4 早上去機場",
+    "note": "Booking.com 查詢：2 位成人 1 晚 A$381，可免費取消；官網 Black Friday 6 折優惠 12/15 前訂。2/3 晚在藝彩廚吃自助晚餐。"
    }
   ]
  },
@@ -597,7 +597,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:Say_Yes_Hong_Kong_Dim_Sum_Restaurant.jpg"
       }
      ],
-     "links": []
+     "links": [],
+     "n": 2
     },
     {
      "name": "Sham Shui Po",
@@ -897,805 +898,6 @@ window.TRIP = {
    "date": "2027-02-01",
    "label": "Mon Feb 1",
    "dow": "一",
-   "sub": "",
-   "theme": "香港迪士尼樂園",
-   "items": [
-    {
-     "name": "Hong Kong Disneyland",
-     "zh": "香港迪士尼樂園",
-     "tag": "",
-     "start": "10:00",
-     "end": "21:00",
-     "go": "",
-     "mode": "",
-     "region": "迪士尼",
-     "cat": "觀光",
-     "lat": 22.313,
-     "lng": 114.0413,
-     "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg",
-     "n": 1,
-     "kind": "place",
-     "desc": "位於大嶼山的主題樂園，有灰姑娘城堡與多個園區。",
-     "photos": [
-      {
-       "u": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Disneyland_Hong_Kong_China_7.jpg/960px-Disneyland_Hong_Kong_China_7.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Disneyland_Hong_Kong_China_7.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Disneyland_Hong_Kong_China_5.jpg/960px-Disneyland_Hong_Kong_China_5.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Disneyland_Hong_Kong_China_5.jpg"
-      }
-     ],
-     "info": [
-      [
-       "🎟",
-       "門票：2/1、2/2 均為第 3 級，成人 HK$849（第三方資料）。"
-      ],
-      [
-       "🚕",
-       "由旺角搭計程車前往，車資約 HK$250–350。"
-      ]
-     ],
-     "links": [
-      [
-       "香港迪士尼樂園官網（購票）",
-       "https://www.hongkongdisneyland.com/"
-      ]
-     ]
-    },
-    {
-     "name": "Disney's Hollywood Hotel",
-     "zh": "迪士尼好萊塢酒店",
-     "tag": "",
-     "start": "21:15",
-     "end": "",
-     "go": "園區關閉後從樂園出口搭酒店接駁車（上車處待現場確認）或步行回酒店，約 10–15 分鐘。",
-     "mode": "🚌",
-     "region": "迪士尼",
-     "cat": "住宿",
-     "lat": 22.312,
-     "lng": 114.045,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG/960px-HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
-     "n": 2,
-     "kind": "place",
-     "desc": "以 1930 年代好萊塢為主題的園區酒店。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg/960px-Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel_(Hong_Kong).jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg/960px-Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel,_Hong_Kong_20130728.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lawn_of_Disney%27s_Hollywood_Hotel.jpg/960px-Lawn_of_Disney%27s_Hollywood_Hotel.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Lawn_of_Disney%27s_Hollywood_Hotel.jpg"
-      }
-     ],
-     "info": [
-      [
-       "🛏",
-       "Booking.com（2026-12-06 查詢，2 位成人 1 晚）：A$381，可免費取消。"
-      ]
-     ],
-     "links": [
-      [
-       "香港迪士尼樂園官網（酒店）",
-       "https://www.hongkongdisneyland.com/"
-      ]
-     ]
-    }
-   ],
-   "blurb": "整天在迪士尼，住園區內的好萊塢酒店。"
-  },
-  {
-   "idx": 4,
-   "date": "2027-02-02",
-   "label": "Tue Feb 2",
-   "dow": "二",
-   "sub": "",
-   "theme": "港島東 · 尖沙咀夜遊",
-   "items": [
-    {
-     "name": "Disney's Hollywood Hotel",
-     "zh": "迪士尼好萊塢酒店",
-     "tag": "早餐＋角色互動",
-     "start": "07:30",
-     "end": "09:45",
-     "go": "",
-     "mode": "",
-     "region": "迪士尼",
-     "cat": "住宿",
-     "lat": 22.312,
-     "lng": 114.045,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG/960px-HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
-     "n": 1,
-     "kind": "place",
-     "desc": "以 1930 年代好萊塢為主題的園區酒店。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg/960px-Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel_(Hong_Kong).jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg/960px-Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel,_Hong_Kong_20130728.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lawn_of_Disney%27s_Hollywood_Hotel.jpg/960px-Lawn_of_Disney%27s_Hollywood_Hotel.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Lawn_of_Disney%27s_Hollywood_Hotel.jpg"
-      }
-     ],
-     "info": [
-      [
-       "🍽",
-       "在 Ink & Plate 用早餐，有機會與迪士尼角色互動（酒店官方宣傳）。早餐是否含在房價內。"
-      ],
-      [
-       "⏰",
-       "約 09:45 退房。"
-      ]
-     ],
-     "links": [
-      [
-       "香港迪士尼樂園官網（酒店餐飲）",
-       "https://www.hongkongdisneyland.com/"
-      ]
-     ]
-    },
-    {
-     "name": "Tung Nam Lou Art Hotel",
-     "zh": "東南樓藝術酒店",
-     "tag": "放行李",
-     "start": "11:15",
-     "end": "11:45",
-     "go": "迪士尼站搭迪士尼線到欣澳，轉東涌線到荔景，再轉荃灣線到油麻地（約 60 分鐘）。",
-     "mode": "🚇",
-     "region": "九龍",
-     "cat": "住宿",
-     "lat": 22.3105,
-     "lng": 114.1701,
-     "photo": "",
-     "photo_page": "",
-     "n": 2,
-     "kind": "place",
-     "desc": "位於油麻地的住宿，行程期間的基地。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg/960px-thumbnail.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg/960px-thumbnail.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg/960px-HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg"
-      }
-     ],
-     "info": [
-      [
-       "🧳",
-       "從迪士尼回到飯店，先寄放行李再出門（24 小時櫃檯）。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "怪獸大廈",
-     "zh": "怪獸大廈（益發大廈）",
-     "tag": "",
-     "start": "12:15",
-     "end": "12:45",
-     "go": "油麻地站搭港鐵到鰂魚涌站（約 30–40 分鐘，需轉線一次），出站後步行約 5 分鐘。",
-     "mode": "🚇",
-     "region": "港島",
-     "cat": "打卡",
-     "lat": 22.287,
-     "lng": 114.2115,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Monster_Building_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg/960px-Monster_Building_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Monster_Building_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg",
-     "n": 3,
-     "kind": "place",
-     "desc": "鰂魚涌的密集式住宅群，仰望天井的構圖是知名打卡角度。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Montane_Mansion_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg/960px-Montane_Mansion_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Montane_Mansion_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Montane_Mansion_Quarry_Bay.A.JPG/960px-Montane_Mansion_Quarry_Bay.A.JPG",
-       "p": "https://commons.wikimedia.org/wiki/File:Montane_Mansion_Quarry_Bay.A.JPG"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Montane_Mansion_Quarry_Bay.B.JPG/960px-Montane_Mansion_Quarry_Bay.B.JPG",
-       "p": "https://commons.wikimedia.org/wiki/File:Montane_Mansion_Quarry_Bay.B.JPG"
-      }
-     ],
-     "info": [
-      [
-       "📸",
-       "拍照景點。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Chun Yeung St",
-     "zh": "春秧街",
-     "tag": "",
-     "start": "13:00",
-     "end": "14:00",
-     "go": "鰂魚涌站搭港島線到北角站（1 站），步行約 5 分鐘。",
-     "mode": "🚇",
-     "region": "港島",
-     "cat": "美食",
-     "lat": 22.2915,
-     "lng": 114.2045,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%98%A5%E7%A7%A7%E8%A1%97_Chun_Yeung_Street_%E8%8F%9C%E5%B8%82%E5%A0%B4_wet_food_market_shop_January_2026_N13P_37.jpg/960px-HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%98%A5%E7%A7%A7%E8%A1%97_Chun_Yeung_Street_%E8%8F%9C%E5%B8%82%E5%A0%B4_wet_food_market_shop_January_2026_N13P_37.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%98%A5%E7%A7%A7%E8%A1%97_Chun_Yeung_Street_%E8%8F%9C%E5%B8%82%E5%A0%B4_wet_food_market_shop_January_2026_N13P_37.jpg",
-     "n": 4,
-     "kind": "place",
-     "desc": "北角的露天街市，是少數仍有電車行駛其中的街道。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Chun_Yeung_Street_28-08-2023.jpg/960px-Chun_Yeung_Street_28-08-2023.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Chun_Yeung_Street_28-08-2023.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/HK_Tramways_120_at_Chun_Yeung_Street_%2820181215091123%29.jpg/960px-HK_Tramways_120_at_Chun_Yeung_Street_%2820181215091123%29.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_Tramways_120_at_Chun_Yeung_Street_(20181215091123).jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chun_Yeung_Street%2C_North_Point_in_June_2023.jpg/960px-Chun_Yeung_Street%2C_North_Point_in_June_2023.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Chun_Yeung_Street,_North_Point_in_June_2023.jpg"
-      }
-     ],
-     "info": [
-      [
-       "🍽",
-       "午餐：牛肉羹。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Victoria Park",
-     "zh": "維多利亞公園（年宵市場）",
-     "tag": "",
-     "start": "14:15",
-     "end": "15:15",
-     "go": "從春秧街步行約 20 分鐘，或搭電車。",
-     "mode": "🚋",
-     "region": "港島",
-     "cat": "觀光",
-     "lat": 22.2815,
-     "lng": 114.188,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lunar_New_Year_Fair_2012%2C_Victoria_Park_%28Hong_Kong%29.jpg/960px-Lunar_New_Year_Fair_2012%2C_Victoria_Park_%28Hong_Kong%29.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Lunar_New_Year_Fair_2012,_Victoria_Park_(Hong_Kong).jpg",
-     "n": 5,
-     "kind": "place",
-     "desc": "港島最大的公園，農曆新年前夕設有年宵市場。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Entrance_of_Victoria_Park_Lunar_New_Year_Fair_2021.jpg/960px-Entrance_of_Victoria_Park_Lunar_New_Year_Fair_2021.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Entrance_of_Victoria_Park_Lunar_New_Year_Fair_2021.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Booths_in_Victoria_Park_Lunar_New_Year_Fair_2015.JPG/960px-Booths_in_Victoria_Park_Lunar_New_Year_Fair_2015.JPG",
-       "p": "https://commons.wikimedia.org/wiki/File:Booths_in_Victoria_Park_Lunar_New_Year_Fair_2015.JPG"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E5%85%AC%E5%9C%92_Victoria_Park_CNY_%E5%B9%B4%E5%AE%B5%E8%8A%B1%E5%B8%82_Lunar_New_Year_Fair_Market_purple_flower_%E7%89%A1%E4%B8%B9_mudan_n_flying_bee_January_2020_SS2_03.jpg/960px-thumbnail.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E5%85%AC%E5%9C%92_Victoria_Park_CNY_%E5%B9%B4%E5%AE%B5%E8%8A%B1%E5%B8%82_Lunar_New_Year_Fair_Market_purple_flower_%E7%89%A1%E4%B8%B9_mudan_n_flying_bee_January_2020_SS2_03.jpg"
-      }
-     ],
-     "info": [
-      [
-       "ℹ",
-       "年宵市場 2027 年 1/31–2/6 舉行（食環署公布）；每日開放時間。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Blue House",
-     "zh": "藍屋",
-     "tag": "",
-     "start": "15:45",
-     "end": "16:30",
-     "go": "從維園步行到銅鑼灣站，搭港島線 1 站到灣仔站，再步行約 10 分鐘。",
-     "mode": "🚇",
-     "region": "港島",
-     "cat": "文化",
-     "lat": 22.2745,
-     "lng": 114.173,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Stone_Nullah_Lane_in_June_2025.jpg/960px-Stone_Nullah_Lane_in_June_2025.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Stone_Nullah_Lane_in_June_2025.jpg",
-     "n": 6,
-     "kind": "place",
-     "desc": "灣仔的藍色唐樓，屬一級歷史建築，是活化保育的代表。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Wan_Chai_Blue_House.JPG/960px-Wan_Chai_Blue_House.JPG",
-       "p": "https://commons.wikimedia.org/wiki/File:Wan_Chai_Blue_House.JPG"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_Wooden_Stairs_1.JPG/960px-HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_Wooden_Stairs_1.JPG",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_Wooden_Stairs_1.JPG"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_SR.JPG/960px-HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_SR.JPG",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_SR.JPG"
-      }
-     ],
-     "info": [
-      [
-       "⏰",
-       "館內（香港故事館）10:00–18:00，逢星期三休館。2/2 為星期二，有開放。"
-      ],
-      [
-       "ℹ",
-       "可入內參觀，也可只在外面看。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Lee Tung Avenue",
-     "zh": "利東街",
-     "tag": "",
-     "start": "16:30",
-     "end": "17:00",
-     "go": "從藍屋步行約 5–10 分鐘。",
-     "mode": "➜",
-     "region": "港島",
-     "cat": "商場街市",
-     "lat": 22.2765,
-     "lng": 114.1715,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E5%88%A9%E6%9D%B1%E8%A1%97_Lee_Tung_Avenue_shop_%E9%87%91%E5%B7%A5_Japanese_restaurant_January_2026_N13P.jpg/960px-HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E5%88%A9%E6%9D%B1%E8%A1%97_Lee_Tung_Avenue_shop_%E9%87%91%E5%B7%A5_Japanese_restaurant_January_2026_N13P.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E5%88%A9%E6%9D%B1%E8%A1%97_Lee_Tung_Avenue_shop_%E9%87%91%E5%B7%A5_Japanese_restaurant_January_2026_N13P.jpg",
-     "n": 7,
-     "kind": "place",
-     "desc": "灣仔的步行街，保留舊式喜帖街的風貌，現有餐飲與店舖。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lee_Tung_Avenue_201608.jpg/960px-Lee_Tung_Avenue_201608.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Lee_Tung_Avenue_201608.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Lee_Tung_Avenue_Basement_Lobby_201604.jpg/960px-Lee_Tung_Avenue_Basement_Lobby_201604.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Lee_Tung_Avenue_Basement_Lobby_201604.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lee_Tung_Avenue_Sculpture.jpg/960px-Lee_Tung_Avenue_Sculpture.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Lee_Tung_Avenue_Sculpture.jpg"
-      }
-     ],
-     "info": [
-      [
-       "ℹ",
-       "快速逛逛即可。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Hong Kong Park",
-     "zh": "香港公園",
-     "tag": "",
-     "start": "17:00",
-     "end": "17:40",
-     "go": "灣仔站搭港島線到金鐘站（1 站），步行約 10 分鐘。",
-     "mode": "🚇",
-     "region": "港島",
-     "cat": "觀光",
-     "lat": 22.2775,
-     "lng": 114.162,
-     "photo": "",
-     "photo_page": "",
-     "n": 8,
-     "kind": "place",
-     "desc": "金鐘的城市公園，有大型鳥舍、溫室與茶具文物館。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Edward_Youde_Aviary_Jan_2015_01.jpg/960px-Edward_Youde_Aviary_Jan_2015_01.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Edward_Youde_Aviary_Jan_2015_01.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/HK_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_July_2022_Px3_water_pool_waterfall_02.jpg/960px-HK_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_July_2022_Px3_water_pool_waterfall_02.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_July_2022_Px3_water_pool_waterfall_02.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/HK_%E4%B8%AD%E7%92%B0_Central_%E9%87%91%E9%90%98_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_waterfall_November_2022_Px3_02.jpg/960px-HK_%E4%B8%AD%E7%92%B0_Central_%E9%87%91%E9%90%98_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_waterfall_November_2022_Px3_02.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E9%87%91%E9%90%98_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_waterfall_November_2022_Px3_02.jpg"
-      }
-     ],
-     "info": [
-      [
-       "ℹ",
-       "快速參觀。開放時間。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "HK City Sightseeing",
-     "zh": "H2K 開篷觀光巴士",
-     "tag": "必搭",
-     "start": "18:30",
-     "end": "19:45",
-     "go": "從香港公園步行到中環碼頭約 20 分鐘，抵達後先到 6 號碼頭旁的櫃檯取票。",
-     "mode": "🚇",
-     "region": "港島",
-     "cat": "觀光",
-     "lat": 22.2864,
-     "lng": 114.16,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(4).jpg",
-     "n": 9,
-     "kind": "place",
-     "desc": "從中環碼頭出發的開篷巴士夜遊路線，沿途經過維港兩岸。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(4).jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%283%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%283%29.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(3).jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%281%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%281%29.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(1).jpg"
-      }
-     ],
-     "info": [
-      [
-       "🎟",
-       "只搭日落後的夜遊班次。2 月初日落約 18:10，18:30 上車時天空是藍調時刻，城市燈光已亮起；約 19:00 全黑。"
-      ],
-      [
-       "⏳",
-       "2/2 是農曆新年（2/6）前一星期，排隊可能很長。建議：提前上網購票（可提前 30 天），並在 18:00 前到櫃檯向站長詢問「Advance Boarding Pass」，可減少排隊。"
-      ],
-      [
-       "🎟",
-       "售票櫃檯在中環 6、7 號碼頭之間，約 10:30–22:00；末班約 22:30。"
-      ],
-      [
-       "ℹ",
-       "路線：中環碼頭 → 佐敦 → 西九文化區 → 尖沙咀 → 尖東 → 纜車總站 → 中環碼頭。預計 19:45 前後在尖沙咀下車，趕得上 20:00 的燈光秀；下車後再上車需重新排隊。"
-      ]
-     ],
-     "links": [
-      [
-       "H2K 夜遊資訊與購票（香港旅發局）",
-       "https://www.discoverhongkong.com/ca/deals/hong-kong-night-bus-tour.html"
-      ]
-     ]
-    },
-    {
-     "name": "Tsim Sha Tsui",
-     "zh": "尖沙咀",
-     "tag": "",
-     "start": "",
-     "end": "",
-     "go": "",
-     "mode": "",
-     "region": "九龍",
-     "cat": "觀光",
-     "lat": 22.2975,
-     "lng": 114.1722,
-     "photo": "",
-     "photo_page": "",
-     "n": 10,
-     "kind": "place",
-     "desc": "",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/International_Commerce_Centre_on_Victoria_Harbour.jpg/960px-International_Commerce_Centre_on_Victoria_Harbour.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_on_Victoria_Harbour.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg"
-      }
-     ],
-     "info": [
-      [
-       "ℹ",
-       "H2K 的下車點（尖沙咀）。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Tsim Sha Tsui Waterfront Park",
-     "zh": "尖沙咀海濱花園",
-     "tag": "",
-     "start": "",
-     "end": "",
-     "go": "",
-     "mode": "",
-     "region": "九龍",
-     "cat": "觀光",
-     "lat": 22.2938,
-     "lng": 114.174,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsim_Sha_Tsui_Promenade_201508.jpg/960px-Tsim_Sha_Tsui_Promenade_201508.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_201508.jpg",
-     "n": 11,
-     "kind": "place",
-     "desc": "尖沙咀海濱長廊，正對港島天際線。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsim_Sha_Tsui_Promenade_201508.jpg/960px-Tsim_Sha_Tsui_Promenade_201508.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_201508.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tsim_Sha_Tsui_Promenade_View1_2009.jpg/960px-Tsim_Sha_Tsui_Promenade_View1_2009.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_View1_2009.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tsim_Sha_Tsui_Promenade_View2.jpg/960px-Tsim_Sha_Tsui_Promenade_View2.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_View2.jpg"
-      }
-     ],
-     "info": [
-      [
-       "ℹ",
-       "必去。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Avenue of Stars HK",
-     "zh": "星光大道",
-     "tag": "",
-     "start": "19:55",
-     "end": "20:15",
-     "go": "H2K 在尖沙咀下車後，步行到海旁。",
-     "mode": "➜",
-     "region": "九龍",
-     "cat": "觀光",
-     "lat": 22.293,
-     "lng": 114.1745,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Hong_Kong_China_Avenue-of-stars-02.jpg/960px-Hong_Kong_China_Avenue-of-stars-02.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Avenue-of-stars-02.jpg",
-     "n": 12,
-     "kind": "place",
-     "desc": "維多利亞港畔的星光大道，設有電影明星手印與雕像。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Hong_Kong_China_Avenue-of-stars-02.jpg/960px-Hong_Kong_China_Avenue-of-stars-02.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Avenue-of-stars-02.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Avenue_of_Stars_in_Hong_Kong%282%29.jpg/960px-Avenue_of_Stars_in_Hong_Kong%282%29.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Avenue_of_Stars_in_Hong_Kong(2).jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Avenue_of_Stars_Hong_Kong_Bruce_Lee_Statue.jpg/960px-Avenue_of_Stars_Hong_Kong_Bruce_Lee_Statue.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Avenue_of_Stars_Hong_Kong_Bruce_Lee_Statue.jpg"
-      }
-     ],
-     "info": [
-      [
-       "✨",
-       "必看：20:00 幻彩詠香江燈光秀（每晚一場，約 10 分鐘），請在 19:55 前就位。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Tsim Sha Tsui Star Ferry Pier",
-     "zh": "尖沙咀天星碼頭",
-     "tag": "",
-     "start": "",
-     "end": "",
-     "go": "",
-     "mode": "",
-     "region": "九龍",
-     "cat": "交通",
-     "lat": 22.294,
-     "lng": 114.1685,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
-     "n": 13,
-     "kind": "place",
-     "desc": "",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg"
-      }
-     ],
-     "info": [
-      [
-       "⏰",
-       "天星小輪尖沙咀→中環約 06:30–23:30（第三方資料）；颱風時會提早收班。"
-      ]
-     ],
-     "links": [
-      [
-       "天星小輪官網",
-       "https://www.starferry.com.hk/"
-      ]
-     ]
-    },
-    {
-     "name": "Chungking Mansions",
-     "zh": "重慶大廈",
-     "tag": "",
-     "start": "20:20",
-     "end": "21:20",
-     "go": "看完燈光秀後從星光大道步行約 10 分鐘到彌敦道的重慶大廈。",
-     "mode": "➜",
-     "region": "九龍",
-     "cat": "美食",
-     "lat": 22.2985,
-     "lng": 114.173,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/13-08-11-hongkong-chungking-mansions-25.jpg/960px-13-08-11-hongkong-chungking-mansions-25.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:13-08-11-hongkong-chungking-mansions-25.jpg",
-     "n": 15,
-     "kind": "place",
-     "desc": "尖沙咀的多元文化大樓，以印度、巴基斯坦與非洲風味餐廳著名。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chungking_Mansions_-_facade_from_Nathan_Road_%282026_JUN%29_-_img_01.jpg/960px-Chungking_Mansions_-_facade_from_Nathan_Road_%282026_JUN%29_-_img_01.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Chungking_Mansions_-_facade_from_Nathan_Road_(2026_JUN)_-_img_01.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E5%BD%8C%E6%95%A6%E9%81%93_Nathan_Road_%E9%87%8D%E6%85%B6%E5%A4%A7%E5%BB%88_ChungKing_Mansions_October_2024_R12S_01.jpg/960px-HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E5%BD%8C%E6%95%A6%E9%81%93_Nathan_Road_%E9%87%8D%E6%85%B6%E5%A4%A7%E5%BB%88_ChungKing_Mansions_October_2024_R12S_01.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E5%BD%8C%E6%95%A6%E9%81%93_Nathan_Road_%E9%87%8D%E6%85%B6%E5%A4%A7%E5%BB%88_ChungKing_Mansions_October_2024_R12S_01.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Chungking_Mansions_Entrance_%282013%29.jpg/960px-Chungking_Mansions_Entrance_%282013%29.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Chungking_Mansions_Entrance_(2013).jpg"
-      }
-     ],
-     "info": [
-      [
-       "🍽",
-       "晚餐：在重慶大廈用餐。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "1881 Heritage",
-     "zh": "1881 Heritage",
-     "tag": "",
-     "start": "21:30",
-     "end": "22:00",
-     "go": "從重慶大廈步行約 10 分鐘（經梳士巴利道）。",
-     "mode": "➜",
-     "region": "九龍",
-     "cat": "打卡",
-     "lat": 22.2955,
-     "lng": 114.1695,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1881_Heritage.JPG/960px-1881_Heritage.JPG",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:1881_Heritage.JPG",
-     "n": 14,
-     "kind": "place",
-     "desc": "前水警總部改建的古蹟商場，紅磚建築極具特色。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1881_Heritage.JPG/960px-1881_Heritage.JPG",
-       "p": "https://commons.wikimedia.org/wiki/File:1881_Heritage.JPG"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Former_Marine_Police_Headquarters_Compound_200808.jpg/960px-Former_Marine_Police_Headquarters_Compound_200808.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound_200808.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Former_Marine_Police_Headquarters_Compound.jpg/960px-Former_Marine_Police_Headquarters_Compound.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound.jpg"
-      }
-     ],
-     "info": [
-      [
-       "⏰",
-       "營業時間待核對；室外古蹟建築夜晚亦可參觀。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Knutsford Terrace",
-     "zh": "諾士佛臺",
-     "tag": "後備",
-     "start": "22:10",
-     "end": "23:15",
-     "go": "從 1881 步行約 10 分鐘。",
-     "mode": "➜",
-     "region": "九龍",
-     "cat": "美食",
-     "lat": 22.2975,
-     "lng": 114.1745,
-     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Knutsford_Terrace_201007.jpg/960px-Knutsford_Terrace_201007.jpg",
-     "photo_page": "https://commons.wikimedia.org/wiki/File:Knutsford_Terrace_201007.jpg",
-     "n": 16,
-     "kind": "place",
-     "desc": "尖沙咀的酒吧街，夜晚熱鬧。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Knutsford_Terrace_201007.jpg/960px-Knutsford_Terrace_201007.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Knutsford_Terrace_201007.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Knutsford_Terrace.jpg/960px-Knutsford_Terrace.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Knutsford_Terrace.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Knutsford_Terrace_2.jpg/960px-Knutsford_Terrace_2.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:Knutsford_Terrace_2.jpg"
-      }
-     ],
-     "info": [
-      [
-       "ℹ",
-       "酒吧街，有時間再去（備案）。"
-      ]
-     ],
-     "links": []
-    },
-    {
-     "name": "Tung Nam Lou Art Hotel",
-     "zh": "東南樓藝術酒店",
-     "tag": "",
-     "start": "23:30",
-     "end": "",
-     "go": "從諾士佛臺步行約 5 分鐘到尖沙咀站，搭荃灣線經佐敦到油麻地站（共 2 站，約 5 分鐘），A1 出口再步行約 3 分鐘。這天是「觀光開篷巴士 + 港鐵」的路線。",
-     "mode": "🚇",
-     "region": "九龍",
-     "cat": "住宿",
-     "lat": 22.3105,
-     "lng": 114.1701,
-     "photo": "",
-     "photo_page": "",
-     "n": 17,
-     "kind": "place",
-     "desc": "位於油麻地的住宿，行程期間的基地。",
-     "photos": [
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg/960px-thumbnail.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg/960px-thumbnail.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg"
-      },
-      {
-       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg/960px-HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg",
-       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg"
-      }
-     ],
-     "info": [],
-     "links": []
-    }
-   ],
-   "blurb": "怪獸大廈、春秧街、維園年宵；傍晚搭開篷巴士夜遊，看 20:00 幻彩詠香江，接著在重慶大廈吃晚餐，最後逛 1881。"
-  },
-  {
-   "idx": 5,
-   "date": "2027-02-03",
-   "label": "Wed Feb 3",
-   "dow": "三",
    "sub": "",
    "theme": "長洲 · 山頂夜景",
    "items": [
@@ -2036,7 +1238,7 @@ window.TRIP = {
       ],
       [
        "⚠",
-       "農曆新年前夕人潮可能很多。下山可比較纜車、15 號公車（中環交易廣場公車總站，約 30–40 分鐘）或計程車，看哪個排隊較短。"
+       "農曆新年（2/6）前一週，人潮可能很多。下山可比較纜車、15 號公車（中環交易廣場公車總站，約 30–40 分鐘）或計程車，看哪個排隊較短。"
       ]
      ],
      "links": [
@@ -2189,6 +1391,849 @@ window.TRIP = {
    "blurb": "早上出海到長洲，傍晚看堅尼地城日落，夜晚登太平山看夜景，最後搭天星小輪過海回尖沙咀。"
   },
   {
+   "idx": 4,
+   "date": "2027-02-02",
+   "label": "Tue Feb 2",
+   "dow": "二",
+   "sub": "",
+   "theme": "港島東 · 尖沙咀夜遊",
+   "items": [
+    {
+     "kind": "note",
+     "note": "上午（約 07:30–12:00）目前空出：可睡晏一點、慢慢吃早餐，或從景點庫加入備選。"
+    },
+    {
+     "name": "怪獸大廈",
+     "zh": "怪獸大廈（益發大廈）",
+     "tag": "",
+     "start": "12:15",
+     "end": "12:45",
+     "go": "油麻地站搭港鐵到鰂魚涌站（約 30–40 分鐘，需轉線一次），出站後步行約 5 分鐘。",
+     "mode": "🚇",
+     "region": "港島",
+     "cat": "打卡",
+     "lat": 22.287,
+     "lng": 114.2115,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Monster_Building_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg/960px-Monster_Building_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:Monster_Building_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg",
+     "n": 1,
+     "kind": "place",
+     "desc": "鰂魚涌的密集式住宅群，仰望天井的構圖是知名打卡角度。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Montane_Mansion_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg/960px-Montane_Mansion_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Montane_Mansion_courtyard_upward_view_Quarry_Bay_Hong_Kong_2024_dllu.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Montane_Mansion_Quarry_Bay.A.JPG/960px-Montane_Mansion_Quarry_Bay.A.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:Montane_Mansion_Quarry_Bay.A.JPG"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Montane_Mansion_Quarry_Bay.B.JPG/960px-Montane_Mansion_Quarry_Bay.B.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:Montane_Mansion_Quarry_Bay.B.JPG"
+      }
+     ],
+     "info": [
+      [
+       "📸",
+       "拍照景點。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Chun Yeung St",
+     "zh": "春秧街",
+     "tag": "",
+     "start": "13:00",
+     "end": "14:00",
+     "go": "鰂魚涌站搭港島線到北角站（1 站），步行約 5 分鐘。",
+     "mode": "🚇",
+     "region": "港島",
+     "cat": "美食",
+     "lat": 22.2915,
+     "lng": 114.2045,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%98%A5%E7%A7%A7%E8%A1%97_Chun_Yeung_Street_%E8%8F%9C%E5%B8%82%E5%A0%B4_wet_food_market_shop_January_2026_N13P_37.jpg/960px-HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%98%A5%E7%A7%A7%E8%A1%97_Chun_Yeung_Street_%E8%8F%9C%E5%B8%82%E5%A0%B4_wet_food_market_shop_January_2026_N13P_37.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%98%A5%E7%A7%A7%E8%A1%97_Chun_Yeung_Street_%E8%8F%9C%E5%B8%82%E5%A0%B4_wet_food_market_shop_January_2026_N13P_37.jpg",
+     "n": 2,
+     "kind": "place",
+     "desc": "北角的露天街市，是少數仍有電車行駛其中的街道。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Chun_Yeung_Street_28-08-2023.jpg/960px-Chun_Yeung_Street_28-08-2023.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Chun_Yeung_Street_28-08-2023.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/HK_Tramways_120_at_Chun_Yeung_Street_%2820181215091123%29.jpg/960px-HK_Tramways_120_at_Chun_Yeung_Street_%2820181215091123%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_Tramways_120_at_Chun_Yeung_Street_(20181215091123).jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chun_Yeung_Street%2C_North_Point_in_June_2023.jpg/960px-Chun_Yeung_Street%2C_North_Point_in_June_2023.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Chun_Yeung_Street,_North_Point_in_June_2023.jpg"
+      }
+     ],
+     "info": [
+      [
+       "🍽",
+       "午餐：牛肉羹。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Victoria Park",
+     "zh": "維多利亞公園（年宵市場）",
+     "tag": "",
+     "start": "14:15",
+     "end": "15:15",
+     "go": "從春秧街步行約 20 分鐘，或搭電車。",
+     "mode": "🚋",
+     "region": "港島",
+     "cat": "觀光",
+     "lat": 22.2815,
+     "lng": 114.188,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lunar_New_Year_Fair_2012%2C_Victoria_Park_%28Hong_Kong%29.jpg/960px-Lunar_New_Year_Fair_2012%2C_Victoria_Park_%28Hong_Kong%29.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:Lunar_New_Year_Fair_2012,_Victoria_Park_(Hong_Kong).jpg",
+     "n": 3,
+     "kind": "place",
+     "desc": "港島最大的公園，農曆新年前夕設有年宵市場。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Entrance_of_Victoria_Park_Lunar_New_Year_Fair_2021.jpg/960px-Entrance_of_Victoria_Park_Lunar_New_Year_Fair_2021.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Entrance_of_Victoria_Park_Lunar_New_Year_Fair_2021.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Booths_in_Victoria_Park_Lunar_New_Year_Fair_2015.JPG/960px-Booths_in_Victoria_Park_Lunar_New_Year_Fair_2015.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:Booths_in_Victoria_Park_Lunar_New_Year_Fair_2015.JPG"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E5%85%AC%E5%9C%92_Victoria_Park_CNY_%E5%B9%B4%E5%AE%B5%E8%8A%B1%E5%B8%82_Lunar_New_Year_Fair_Market_purple_flower_%E7%89%A1%E4%B8%B9_mudan_n_flying_bee_January_2020_SS2_03.jpg/960px-thumbnail.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E5%85%AC%E5%9C%92_Victoria_Park_CNY_%E5%B9%B4%E5%AE%B5%E8%8A%B1%E5%B8%82_Lunar_New_Year_Fair_Market_purple_flower_%E7%89%A1%E4%B8%B9_mudan_n_flying_bee_January_2020_SS2_03.jpg"
+      }
+     ],
+     "info": [
+      [
+       "ℹ",
+       "年宵市場 2027 年 1/31–2/6 舉行（食環署公布）；每日開放時間。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Blue House",
+     "zh": "藍屋",
+     "tag": "",
+     "start": "15:45",
+     "end": "16:30",
+     "go": "從維園步行到銅鑼灣站，搭港島線 1 站到灣仔站，再步行約 10 分鐘。",
+     "mode": "🚇",
+     "region": "港島",
+     "cat": "文化",
+     "lat": 22.2745,
+     "lng": 114.173,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Stone_Nullah_Lane_in_June_2025.jpg/960px-Stone_Nullah_Lane_in_June_2025.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:Stone_Nullah_Lane_in_June_2025.jpg",
+     "n": 4,
+     "kind": "place",
+     "desc": "灣仔的藍色唐樓，屬一級歷史建築，是活化保育的代表。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Wan_Chai_Blue_House.JPG/960px-Wan_Chai_Blue_House.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:Wan_Chai_Blue_House.JPG"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_Wooden_Stairs_1.JPG/960px-HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_Wooden_Stairs_1.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_Wooden_Stairs_1.JPG"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_SR.JPG/960px-HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_SR.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Stone_Nullah_Lane_Blue_House_SR.JPG"
+      }
+     ],
+     "info": [
+      [
+       "⏰",
+       "館內（香港故事館）10:00–18:00，逢星期三休館。2/2 為星期二，有開放。"
+      ],
+      [
+       "ℹ",
+       "可入內參觀，也可只在外面看。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Lee Tung Avenue",
+     "zh": "利東街",
+     "tag": "",
+     "start": "16:30",
+     "end": "17:00",
+     "go": "從藍屋步行約 5–10 分鐘。",
+     "mode": "➜",
+     "region": "港島",
+     "cat": "商場街市",
+     "lat": 22.2765,
+     "lng": 114.1715,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E5%88%A9%E6%9D%B1%E8%A1%97_Lee_Tung_Avenue_shop_%E9%87%91%E5%B7%A5_Japanese_restaurant_January_2026_N13P.jpg/960px-HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E5%88%A9%E6%9D%B1%E8%A1%97_Lee_Tung_Avenue_shop_%E9%87%91%E5%B7%A5_Japanese_restaurant_January_2026_N13P.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E5%88%A9%E6%9D%B1%E8%A1%97_Lee_Tung_Avenue_shop_%E9%87%91%E5%B7%A5_Japanese_restaurant_January_2026_N13P.jpg",
+     "n": 5,
+     "kind": "place",
+     "desc": "灣仔的步行街，保留舊式喜帖街的風貌，現有餐飲與店舖。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lee_Tung_Avenue_201608.jpg/960px-Lee_Tung_Avenue_201608.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Lee_Tung_Avenue_201608.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Lee_Tung_Avenue_Basement_Lobby_201604.jpg/960px-Lee_Tung_Avenue_Basement_Lobby_201604.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Lee_Tung_Avenue_Basement_Lobby_201604.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lee_Tung_Avenue_Sculpture.jpg/960px-Lee_Tung_Avenue_Sculpture.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Lee_Tung_Avenue_Sculpture.jpg"
+      }
+     ],
+     "info": [
+      [
+       "ℹ",
+       "快速逛逛即可。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Hong Kong Park",
+     "zh": "香港公園",
+     "tag": "",
+     "start": "17:00",
+     "end": "17:40",
+     "go": "灣仔站搭港島線到金鐘站（1 站），步行約 10 分鐘。",
+     "mode": "🚇",
+     "region": "港島",
+     "cat": "觀光",
+     "lat": 22.2775,
+     "lng": 114.162,
+     "photo": "",
+     "photo_page": "",
+     "n": 6,
+     "kind": "place",
+     "desc": "金鐘的城市公園，有大型鳥舍、溫室與茶具文物館。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Edward_Youde_Aviary_Jan_2015_01.jpg/960px-Edward_Youde_Aviary_Jan_2015_01.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Edward_Youde_Aviary_Jan_2015_01.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/HK_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_July_2022_Px3_water_pool_waterfall_02.jpg/960px-HK_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_July_2022_Px3_water_pool_waterfall_02.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_July_2022_Px3_water_pool_waterfall_02.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/HK_%E4%B8%AD%E7%92%B0_Central_%E9%87%91%E9%90%98_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_waterfall_November_2022_Px3_02.jpg/960px-HK_%E4%B8%AD%E7%92%B0_Central_%E9%87%91%E9%90%98_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_waterfall_November_2022_Px3_02.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E9%87%91%E9%90%98_Admiralty_%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park_waterfall_November_2022_Px3_02.jpg"
+      }
+     ],
+     "info": [
+      [
+       "ℹ",
+       "快速參觀。開放時間。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "HK City Sightseeing",
+     "zh": "H2K 開篷觀光巴士",
+     "tag": "必搭",
+     "start": "18:30",
+     "end": "19:45",
+     "go": "從香港公園步行到中環碼頭約 20 分鐘，抵達後先到 6 號碼頭旁的櫃檯取票。",
+     "mode": "🚇",
+     "region": "港島",
+     "cat": "觀光",
+     "lat": 22.2864,
+     "lng": 114.16,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(4).jpg",
+     "n": 7,
+     "kind": "place",
+     "desc": "從中環碼頭出發的開篷巴士夜遊路線，沿途經過維港兩岸。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(4).jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%283%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%283%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(3).jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%281%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%281%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(1).jpg"
+      }
+     ],
+     "info": [
+      [
+       "🎟",
+       "只搭日落後的夜遊班次。2 月初日落約 18:10，18:30 上車時天空是藍調時刻，城市燈光已亮起；約 19:00 全黑。"
+      ],
+      [
+       "⏳",
+       "2/2 是農曆新年（2/6）前一星期，排隊可能很長。建議：提前上網購票（可提前 30 天），並在 18:00 前到櫃檯向站長詢問「Advance Boarding Pass」，可減少排隊。"
+      ],
+      [
+       "🎟",
+       "售票櫃檯在中環 6、7 號碼頭之間，約 10:30–22:00；末班約 22:30。"
+      ],
+      [
+       "ℹ",
+       "路線：中環碼頭 → 佐敦 → 西九文化區 → 尖沙咀 → 尖東 → 纜車總站 → 中環碼頭。預計 19:45 前後在尖沙咀下車，趕得上 20:00 的燈光秀；下車後再上車需重新排隊。"
+      ]
+     ],
+     "links": [
+      [
+       "H2K 夜遊資訊與購票（香港旅發局）",
+       "https://www.discoverhongkong.com/ca/deals/hong-kong-night-bus-tour.html"
+      ]
+     ]
+    },
+    {
+     "name": "Tsim Sha Tsui",
+     "zh": "尖沙咀",
+     "tag": "",
+     "start": "",
+     "end": "",
+     "go": "",
+     "mode": "",
+     "region": "九龍",
+     "cat": "觀光",
+     "lat": 22.2975,
+     "lng": 114.1722,
+     "photo": "",
+     "photo_page": "",
+     "n": 8,
+     "kind": "place",
+     "desc": "",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/International_Commerce_Centre_on_Victoria_Harbour.jpg/960px-International_Commerce_Centre_on_Victoria_Harbour.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_on_Victoria_Harbour.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg"
+      }
+     ],
+     "info": [
+      [
+       "ℹ",
+       "H2K 的下車點（尖沙咀）。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Tsim Sha Tsui Waterfront Park",
+     "zh": "尖沙咀海濱花園",
+     "tag": "",
+     "start": "",
+     "end": "",
+     "go": "",
+     "mode": "",
+     "region": "九龍",
+     "cat": "觀光",
+     "lat": 22.2938,
+     "lng": 114.174,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsim_Sha_Tsui_Promenade_201508.jpg/960px-Tsim_Sha_Tsui_Promenade_201508.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_201508.jpg",
+     "n": 9,
+     "kind": "place",
+     "desc": "尖沙咀海濱長廊，正對港島天際線。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsim_Sha_Tsui_Promenade_201508.jpg/960px-Tsim_Sha_Tsui_Promenade_201508.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_201508.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tsim_Sha_Tsui_Promenade_View1_2009.jpg/960px-Tsim_Sha_Tsui_Promenade_View1_2009.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_View1_2009.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tsim_Sha_Tsui_Promenade_View2.jpg/960px-Tsim_Sha_Tsui_Promenade_View2.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_View2.jpg"
+      }
+     ],
+     "info": [
+      [
+       "ℹ",
+       "必去。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Avenue of Stars HK",
+     "zh": "星光大道",
+     "tag": "",
+     "start": "19:55",
+     "end": "20:15",
+     "go": "H2K 在尖沙咀下車後，步行到海旁。",
+     "mode": "➜",
+     "region": "九龍",
+     "cat": "觀光",
+     "lat": 22.293,
+     "lng": 114.1745,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Hong_Kong_China_Avenue-of-stars-02.jpg/960px-Hong_Kong_China_Avenue-of-stars-02.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Avenue-of-stars-02.jpg",
+     "n": 10,
+     "kind": "place",
+     "desc": "維多利亞港畔的星光大道，設有電影明星手印與雕像。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Hong_Kong_China_Avenue-of-stars-02.jpg/960px-Hong_Kong_China_Avenue-of-stars-02.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Avenue-of-stars-02.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Avenue_of_Stars_in_Hong_Kong%282%29.jpg/960px-Avenue_of_Stars_in_Hong_Kong%282%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Avenue_of_Stars_in_Hong_Kong(2).jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Avenue_of_Stars_Hong_Kong_Bruce_Lee_Statue.jpg/960px-Avenue_of_Stars_Hong_Kong_Bruce_Lee_Statue.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Avenue_of_Stars_Hong_Kong_Bruce_Lee_Statue.jpg"
+      }
+     ],
+     "info": [
+      [
+       "✨",
+       "必看：20:00 幻彩詠香江燈光秀（每晚一場，約 10 分鐘），請在 19:55 前就位。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Tsim Sha Tsui Star Ferry Pier",
+     "zh": "尖沙咀天星碼頭",
+     "tag": "",
+     "start": "",
+     "end": "",
+     "go": "",
+     "mode": "",
+     "region": "九龍",
+     "cat": "交通",
+     "lat": 22.294,
+     "lng": 114.1685,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
+     "n": 11,
+     "kind": "place",
+     "desc": "",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg"
+      }
+     ],
+     "info": [
+      [
+       "⏰",
+       "天星小輪尖沙咀→中環約 06:30–23:30（第三方資料）；颱風時會提早收班。"
+      ]
+     ],
+     "links": [
+      [
+       "天星小輪官網",
+       "https://www.starferry.com.hk/"
+      ]
+     ]
+    },
+    {
+     "name": "Chungking Mansions",
+     "zh": "重慶大廈",
+     "tag": "",
+     "start": "20:20",
+     "end": "21:20",
+     "go": "看完燈光秀後從星光大道步行約 10 分鐘到彌敦道的重慶大廈。",
+     "mode": "➜",
+     "region": "九龍",
+     "cat": "美食",
+     "lat": 22.2985,
+     "lng": 114.173,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/13-08-11-hongkong-chungking-mansions-25.jpg/960px-13-08-11-hongkong-chungking-mansions-25.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:13-08-11-hongkong-chungking-mansions-25.jpg",
+     "n": 12,
+     "kind": "place",
+     "desc": "尖沙咀的多元文化大樓，以印度、巴基斯坦與非洲風味餐廳著名。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chungking_Mansions_-_facade_from_Nathan_Road_%282026_JUN%29_-_img_01.jpg/960px-Chungking_Mansions_-_facade_from_Nathan_Road_%282026_JUN%29_-_img_01.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Chungking_Mansions_-_facade_from_Nathan_Road_(2026_JUN)_-_img_01.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E5%BD%8C%E6%95%A6%E9%81%93_Nathan_Road_%E9%87%8D%E6%85%B6%E5%A4%A7%E5%BB%88_ChungKing_Mansions_October_2024_R12S_01.jpg/960px-HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E5%BD%8C%E6%95%A6%E9%81%93_Nathan_Road_%E9%87%8D%E6%85%B6%E5%A4%A7%E5%BB%88_ChungKing_Mansions_October_2024_R12S_01.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E5%BD%8C%E6%95%A6%E9%81%93_Nathan_Road_%E9%87%8D%E6%85%B6%E5%A4%A7%E5%BB%88_ChungKing_Mansions_October_2024_R12S_01.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Chungking_Mansions_Entrance_%282013%29.jpg/960px-Chungking_Mansions_Entrance_%282013%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Chungking_Mansions_Entrance_(2013).jpg"
+      }
+     ],
+     "info": [
+      [
+       "🍽",
+       "晚餐：在重慶大廈用餐。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "1881 Heritage",
+     "zh": "1881 Heritage",
+     "tag": "",
+     "start": "21:30",
+     "end": "22:00",
+     "go": "從重慶大廈步行約 10 分鐘（經梳士巴利道）。",
+     "mode": "➜",
+     "region": "九龍",
+     "cat": "打卡",
+     "lat": 22.2955,
+     "lng": 114.1695,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1881_Heritage.JPG/960px-1881_Heritage.JPG",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:1881_Heritage.JPG",
+     "n": 13,
+     "kind": "place",
+     "desc": "前水警總部改建的古蹟商場，紅磚建築極具特色。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1881_Heritage.JPG/960px-1881_Heritage.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:1881_Heritage.JPG"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Former_Marine_Police_Headquarters_Compound_200808.jpg/960px-Former_Marine_Police_Headquarters_Compound_200808.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound_200808.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Former_Marine_Police_Headquarters_Compound.jpg/960px-Former_Marine_Police_Headquarters_Compound.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound.jpg"
+      }
+     ],
+     "info": [
+      [
+       "⏰",
+       "營業時間待核對；室外古蹟建築夜晚亦可參觀。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Knutsford Terrace",
+     "zh": "諾士佛臺",
+     "tag": "後備",
+     "start": "22:10",
+     "end": "23:15",
+     "go": "從 1881 步行約 10 分鐘。",
+     "mode": "➜",
+     "region": "九龍",
+     "cat": "美食",
+     "lat": 22.2975,
+     "lng": 114.1745,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Knutsford_Terrace_201007.jpg/960px-Knutsford_Terrace_201007.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:Knutsford_Terrace_201007.jpg",
+     "n": 14,
+     "kind": "place",
+     "desc": "尖沙咀的酒吧街，夜晚熱鬧。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Knutsford_Terrace_201007.jpg/960px-Knutsford_Terrace_201007.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Knutsford_Terrace_201007.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Knutsford_Terrace.jpg/960px-Knutsford_Terrace.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Knutsford_Terrace.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Knutsford_Terrace_2.jpg/960px-Knutsford_Terrace_2.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Knutsford_Terrace_2.jpg"
+      }
+     ],
+     "info": [
+      [
+       "ℹ",
+       "酒吧街，有時間再去（備案）。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Tung Nam Lou Art Hotel",
+     "zh": "東南樓藝術酒店",
+     "tag": "",
+     "start": "23:30",
+     "end": "",
+     "go": "從諾士佛臺步行約 5 分鐘到尖沙咀站，搭荃灣線經佐敦到油麻地站（共 2 站，約 5 分鐘），A1 出口再步行約 3 分鐘。這天是「觀光開篷巴士 + 港鐵」的路線。",
+     "mode": "🚇",
+     "region": "九龍",
+     "cat": "住宿",
+     "lat": 22.3105,
+     "lng": 114.1701,
+     "photo": "",
+     "photo_page": "",
+     "n": 15,
+     "kind": "place",
+     "desc": "位於油麻地的住宿，行程期間的基地。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg/960px-thumbnail.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg/960px-thumbnail.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg/960px-HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg"
+      }
+     ],
+     "info": [],
+     "links": []
+    }
+   ],
+   "blurb": "怪獸大廈、春秧街、維園年宵；傍晚搭開篷巴士夜遊，看 20:00 幻彩詠香江，接著在重慶大廈吃晚餐，最後逛 1881。"
+  },
+  {
+   "idx": 5,
+   "date": "2027-02-03",
+   "label": "Wed Feb 3",
+   "dow": "三",
+   "theme": "香港迪士尼樂園",
+   "blurb": "早上從東南樓退房去迪士尼，整天在園區內，晚上看 20:30 星夢光影之旅，再回好萊塢酒店吃自助晚餐。",
+   "items": [
+    {
+     "name": "Tung Nam Lou Art Hotel",
+     "zh": "東南樓藝術酒店",
+     "tag": "退房",
+     "start": "07:45",
+     "end": "08:15",
+     "go": "",
+     "mode": "",
+     "region": "九龍",
+     "cat": "住宿",
+     "lat": 22.3105,
+     "lng": 114.1701,
+     "photo": "",
+     "photo_page": "",
+     "n": 1,
+     "kind": "place",
+     "desc": "位於油麻地的住宿，行程期間的基地。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg/960px-thumbnail.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg/960px-thumbnail.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg/960px-HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg"
+      }
+     ],
+     "info": [
+      [
+       "🧳",
+       "退房，帶行李前往迪士尼（最晚 12:00 退房；24 小時櫃檯）。"
+      ],
+      [
+       "🚇",
+       "由油麻地去迪士尼：港鐵約 60 分鐘（荃灣線到荔景，轉東涌線到欣澳，再轉迪士尼線）；或計程車，約 HK$250–350（第三方估計）。"
+      ]
+     ],
+     "links": []
+    },
+    {
+     "name": "Disney's Hollywood Hotel",
+     "zh": "迪士尼好萊塢酒店",
+     "tag": "寄放行李",
+     "start": "09:00",
+     "end": "09:30",
+     "go": "迪士尼站出站後，到公共運輸交匯處搭酒店穿梭巴士（每 10–20 分鐘一班，車程約 5–7 分鐘）到好萊塢酒店。",
+     "mode": "🚇",
+     "region": "迪士尼",
+     "cat": "住宿",
+     "lat": 22.312,
+     "lng": 114.045,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG/960px-HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
+     "n": 2,
+     "kind": "place",
+     "desc": "以 1930 年代好萊塢為主題的園區酒店。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg/960px-Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel_(Hong_Kong).jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg/960px-Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel,_Hong_Kong_20130728.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lawn_of_Disney%27s_Hollywood_Hotel.jpg/960px-Lawn_of_Disney%27s_Hollywood_Hotel.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Lawn_of_Disney%27s_Hollywood_Hotel.jpg"
+      }
+     ],
+     "info": [
+      [
+       "🧳",
+       "先到酒店寄放行李，再回樂園（可否提早寄存、入住時間，待向酒店確認）。"
+      ]
+     ],
+     "links": [
+      [
+       "香港迪士尼樂園官網（酒店）",
+       "https://www.hongkongdisneyland.com/"
+      ]
+     ]
+    },
+    {
+     "name": "Hong Kong Disneyland",
+     "zh": "香港迪士尼樂園",
+     "tag": "",
+     "start": "10:00",
+     "end": "20:30",
+     "go": "從酒店搭穿梭巴士回公共運輸交匯處，樂園距離數步。",
+     "mode": "🚌",
+     "region": "迪士尼",
+     "cat": "觀光",
+     "lat": 22.313,
+     "lng": 114.0413,
+     "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg",
+     "n": 3,
+     "kind": "place",
+     "desc": "位於大嶼山的主題樂園，有灰姑娘城堡與多個園區。",
+     "photos": [
+      {
+       "u": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_at_Hong_Kong_Disneyland_200705.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Disneyland_Hong_Kong_China_7.jpg/960px-Disneyland_Hong_Kong_China_7.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Disneyland_Hong_Kong_China_7.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Disneyland_Hong_Kong_China_5.jpg/960px-Disneyland_Hong_Kong_China_5.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Disneyland_Hong_Kong_China_5.jpg"
+      }
+     ],
+     "info": [
+      [
+       "🎟",
+       "門票：2/3 為星期三；官網優惠頁有「平日趣玩票」星期三入園優惠（尚未確認是否適用）。票價級別與價錢以官網為準；第三方資料成人 HK$849。"
+      ],
+      [
+       "✨",
+       "官方日曆：2/3 樂園 10:00–20:30，「迪士尼星夢光影之旅」20:30，約 20 分鐘。"
+      ]
+     ],
+     "links": [
+      [
+       "香港迪士尼樂園官網（購票）",
+       "https://www.hongkongdisneyland.com/"
+      ]
+     ]
+    },
+    {
+     "name": "Ink & Plate",
+     "zh": "藝彩廚",
+     "tag": "晚餐",
+     "start": "21:15",
+     "end": "22:30",
+     "go": "星夢光影之旅約 20:50 完，從樂園搭酒店穿梭巴士回好萊塢酒店（候車加車程約 15–30 分鐘），約 21:15 前後到。",
+     "mode": "🚌",
+     "region": "迪士尼",
+     "cat": "美食",
+     "lat": 22.312,
+     "lng": 114.045,
+     "n": 4,
+     "kind": "place",
+     "desc": "迪士尼好萊塢酒店內的國際自助餐廳，自助餐時段有迪士尼朋友出現。",
+     "links": [
+      [
+       "藝彩廚官網",
+       "https://www.hongkongdisneyland.com/zh-hk/dining/disneys-hollywood-hotel/ink-plate/"
+      ]
+     ],
+     "photos": [],
+     "info": [
+      [
+       "🍽",
+       "自助晚餐（星期一至四）成人 HK$598 起，另加一服務費（官方價目表，更新日 2026-10-16）。"
+      ],
+      [
+       "⏰",
+       "營業至 22:30。最遲入座時間與用餐限時待確認（電話 +852 3510-5000）；訂座頁曾見最遲 21:00 入座。"
+      ],
+      [
+       "🎟",
+       "住客可提前 120 日訂座，訂房後盡早訂。"
+      ]
+     ]
+    },
+    {
+     "name": "Disney's Hollywood Hotel",
+     "zh": "迪士尼好萊塢酒店",
+     "tag": "",
+     "start": "22:40",
+     "end": "",
+     "go": "自助晚餐後回房。",
+     "mode": "🚶",
+     "region": "迪士尼",
+     "cat": "住宿",
+     "lat": 22.312,
+     "lng": 114.045,
+     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG/960px-HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
+     "photo_page": "https://commons.wikimedia.org/wiki/File:HK_Disney%27s_Hollywood_Hotel_Swimming_Pool_01.JPG",
+     "n": 5,
+     "kind": "place",
+     "desc": "以 1930 年代好萊塢為主題的園區酒店。",
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg/960px-Disney%27s_Hollywood_Hotel_%28Hong_Kong%29.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel_(Hong_Kong).jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg/960px-Disney%27s_Hollywood_Hotel%2C_Hong_Kong_20130728.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Disney%27s_Hollywood_Hotel,_Hong_Kong_20130728.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lawn_of_Disney%27s_Hollywood_Hotel.jpg/960px-Lawn_of_Disney%27s_Hollywood_Hotel.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Lawn_of_Disney%27s_Hollywood_Hotel.jpg"
+      }
+     ],
+     "info": [
+      [
+       "🛏",
+       "官網 Black Friday 優惠：標準／豪華客房連住 2 晚起 6 折；海景客房 1 晚起 6 折（12/15 前訂，入住 2027/1/3 起）。實際價格與房型以訂房頁為準。"
+      ],
+      [
+       "🌅",
+       "2/4 早機：建議 07:30–07:45 離開酒店。"
+      ]
+     ],
+     "links": [
+      [
+       "香港迪士尼樂園官網（酒店）",
+       "https://www.hongkongdisneyland.com/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "idx": 6,
    "date": "2027-02-04",
    "label": "Thu Feb 4",
@@ -2202,7 +2247,7 @@ window.TRIP = {
      "tag": "",
      "start": "08:15",
      "end": "10:25",
-     "go": "從飯店搭計程車直達機場（約 40 分鐘）；或搭 A21 機場巴士（油麻地彌敦道有站，車資待核對）。建議 07:15–07:45 離開飯店。",
+     "go": "從迪士尼好萊塢酒店出發：酒店穿梭巴士（06:00 起）到公共運輸交匯處，轉搭大嶼山的士（藍色，上落站在交匯處）去機場，車程約 15–20 分鐘、車資約 HK$130–160（第三方 2026 指南，需核對）。建議 07:30–07:45 離開酒店。",
      "mode": "🚕",
      "region": "大嶼山",
      "cat": "交通",
@@ -2222,7 +2267,7 @@ window.TRIP = {
      "info": [
       [
        "✈",
-       "Alvin 10:25 起飛、Joyce 11:10 起飛，前往台灣。建議 07:15–07:45 離開飯店，一同前往機場。"
+       "Alvin 10:25 起飛、Joyce 11:10 起飛，前往台灣。建議 07:30–07:45 離開酒店，一同前往機場（約提前 2 小時到機場）。"
       ]
      ],
      "links": []
@@ -3941,31 +3986,9 @@ window.TRIP = {
     ]
    },
    {
-    "id": "d3-ticket",
+    "id": "d5-ferry",
     "day": 3,
-    "label": "迪士尼門票 2 位（第 3 級成人，第三方資料）",
-    "est": 1698,
-    "cur": "HKD",
-    "split": [
-     "Alvin",
-     "Joyce"
-    ]
-   },
-   {
-    "id": "d3-hotel",
-    "day": 3,
-    "label": "迪士尼好萊塢酒店 1 晚（Booking.com 預估）",
-    "est": 381,
-    "cur": "AUD",
-    "split": [
-     "Alvin",
-     "Joyce"
-    ]
-   },
-   {
-    "id": "d3-food",
-    "day": 3,
-    "label": "迪士尼園內飲食",
+    "label": "長洲船票來回",
     "est": null,
     "cur": "HKD",
     "split": [
@@ -3974,9 +3997,9 @@ window.TRIP = {
     ]
    },
    {
-    "id": "d3-taxi",
+    "id": "d5-lunch",
     "day": 3,
-    "label": "去迪士尼（計程車估 HK$250–350）",
+    "label": "長洲午餐／小食",
     "est": null,
     "cur": "HKD",
     "split": [
@@ -3985,9 +4008,20 @@ window.TRIP = {
     ]
    },
    {
-    "id": "d4-bf",
-    "day": 4,
-    "label": "迪士尼酒店早餐",
+    "id": "d5-peak",
+    "day": 3,
+    "label": "山頂纜車",
+    "est": null,
+    "cur": "HKD",
+    "split": [
+     "Alvin",
+     "Joyce"
+    ]
+   },
+   {
+    "id": "d5-dinner",
+    "day": 3,
+    "label": "堅尼地城晚餐",
     "est": null,
     "cur": "HKD",
     "split": [
@@ -4040,9 +4074,31 @@ window.TRIP = {
     ]
    },
    {
-    "id": "d5-ferry",
+    "id": "d3-ticket",
     "day": 5,
-    "label": "長洲船票來回",
+    "label": "迪士尼門票 2 位（第三方資料成人 HK$849，以官網為準）",
+    "est": 1698,
+    "cur": "HKD",
+    "split": [
+     "Alvin",
+     "Joyce"
+    ]
+   },
+   {
+    "id": "d3-hotel",
+    "day": 5,
+    "label": "迪士尼好萊塢酒店 1 晚（Booking.com 預估）",
+    "est": 381,
+    "cur": "AUD",
+    "split": [
+     "Alvin",
+     "Joyce"
+    ]
+   },
+   {
+    "id": "d3-food",
+    "day": 5,
+    "label": "迪士尼園內飲食",
     "est": null,
     "cur": "HKD",
     "split": [
@@ -4051,9 +4107,9 @@ window.TRIP = {
     ]
    },
    {
-    "id": "d5-lunch",
+    "id": "d3-taxi",
     "day": 5,
-    "label": "長洲午餐／小食",
+    "label": "去迪士尼（港鐵約 60 分鐘，或計程車估 HK$250–350）",
     "est": null,
     "cur": "HKD",
     "split": [
@@ -4062,21 +4118,10 @@ window.TRIP = {
     ]
    },
    {
-    "id": "d5-peak",
+    "id": "d3-ink",
     "day": 5,
-    "label": "山頂纜車",
-    "est": null,
-    "cur": "HKD",
-    "split": [
-     "Alvin",
-     "Joyce"
-    ]
-   },
-   {
-    "id": "d5-dinner",
-    "day": 5,
-    "label": "堅尼地城晚餐",
-    "est": null,
+    "label": "藝彩廚自助晚餐 2 位（HK$598 起／位，另加一服務費）",
+    "est": 1196,
     "cur": "HKD",
     "split": [
      "Alvin",
@@ -4086,7 +4131,7 @@ window.TRIP = {
    {
     "id": "d6-air",
     "day": 6,
-    "label": "返機場交通",
+    "label": "迪士尼酒店 → 機場（的士估 HK$130–160）",
     "est": null,
     "cur": "HKD",
     "split": [
@@ -4126,13 +4171,18 @@ window.TRIP = {
    },
    {
     "day": 3,
-    "t": "迪士尼｜整天",
-    "x": "10:00–21:00 在園區內，住園內的好萊塢酒店。"
+    "t": "長洲｜船班",
+    "x": "約 09:00 從中環 5 號碼頭出發，需趕在傍晚前回到中環。"
    },
    {
-    "day": 4,
-    "t": "迪士尼酒店｜早餐與退房",
-    "x": "07:30 在 Ink & Plate 用早餐，約 09:45 退房，再回東南樓寄放行李。"
+    "day": 3,
+    "t": "山頂｜夜景",
+    "x": "晚上山頂纜車會排隊，農曆新年（2/6）前一週，人潮可能很多。"
+   },
+   {
+    "day": 3,
+    "t": "回程｜天星小輪",
+    "x": "山頂與蘭桂坊後，23:30 前在中環碼頭登上天星小輪回尖沙咀（末班約 23:30）。"
    },
    {
     "day": 4,
@@ -4146,52 +4196,21 @@ window.TRIP = {
    },
    {
     "day": 5,
-    "t": "長洲｜船班",
-    "x": "約 09:00 從中環 5 號碼頭出發，需趕在傍晚前回到中環。"
+    "t": "迪士尼｜整天",
+    "x": "10:00–20:30 在園區內；20:30 星夢光影之旅（約 20 分鐘）；約 21:15 回好萊塢酒店吃藝彩廚自助晚餐（最遲入座待確認）。"
    },
    {
     "day": 5,
-    "t": "山頂｜夜景",
-    "x": "晚上山頂纜車會排隊，農曆新年前夕人潮可能很多。"
-   },
-   {
-    "day": 5,
-    "t": "回程｜天星小輪",
-    "x": "山頂與蘭桂坊後，23:30 前在中環碼頭登上天星小輪回尖沙咀（末班約 23:30）。"
+    "t": "東南樓｜退房與行李",
+    "x": "07:45 退房，帶行李到好萊塢酒店寄放後再入樂園（寄存與入住時間待向酒店確認）。"
    },
    {
     "day": 6,
     "t": "回程｜出發時間",
-    "x": "Alvin 10:25 起飛、Joyce 11:10 起飛，建議 07:15–07:45 離開飯店，一同前往機場。"
+    "x": "Alvin 10:25 起飛、Joyce 11:10 起飛，建議 07:30–07:45 離開迪士尼好萊塢酒店，一同前往機場。"
    }
   ],
   "todos": [
-   {
-    "id": "t-dad",
-    "day": 2,
-    "p": "與爸爸午餐",
-    "x": "確認 1/31 午餐的地點與時間，再補上前往深水埗的交通。"
-   },
-   {
-    "id": "t-disney-ticket",
-    "day": 3,
-    "p": "香港迪士尼樂園",
-    "x": "到官網確認 2/1 的票價級別（目前第三方資料為第 3 級，成人 HK$849），並購票；同時查開園時間與入園名額。",
-    "link": [
-     "香港迪士尼樂園官網",
-     "https://www.hongkongdisneyland.com/"
-    ]
-   },
-   {
-    "id": "t-disney-bf",
-    "day": 4,
-    "p": "迪士尼好萊塢酒店",
-    "x": "確認早餐是否含在房價內，以及與迪士尼角色互動的安排。",
-    "link": [
-     "香港迪士尼樂園官網",
-     "https://www.hongkongdisneyland.com/"
-    ]
-   },
    {
     "id": "t-360",
     "day": 1,
@@ -4213,6 +4232,12 @@ window.TRIP = {
     ]
    },
    {
+    "id": "t-dad",
+    "day": 2,
+    "p": "與爸爸午餐",
+    "x": "確認 1/31 午餐的地點與時間，再補上前往深水埗的交通。"
+   },
+   {
     "id": "t-chilin",
     "day": 2,
     "p": "志蓮淨苑／南蓮園池",
@@ -4227,6 +4252,32 @@ window.TRIP = {
     "day": 2,
     "p": "彩虹邨",
     "x": "確認球場與彩虹牆目前是否開放。"
+   },
+   {
+    "id": "t-cc-ferry",
+    "day": 3,
+    "p": "長洲",
+    "x": "查新渡輪來回的首末班船時間，確認趕得及回中環。",
+    "link": [
+     "新渡輪官網",
+     "https://www.nwff.com.hk/"
+    ]
+   },
+   {
+    "id": "t-taikwun",
+    "day": 3,
+    "p": "大館／中環街市",
+    "x": "查開放時間與美食街營業時間。"
+   },
+   {
+    "id": "t-peak",
+    "day": 3,
+    "p": "山頂",
+    "x": "確認山頂纜車與凌霄閣的營運時間，並決定下山方式（纜車／15 號公車／計程車）。",
+    "link": [
+     "山頂纜車官網",
+     "https://www.thepeak.com.hk/"
+    ]
    },
    {
     "id": "t-bluehouse",
@@ -4263,30 +4314,40 @@ window.TRIP = {
     "x": "查每日開放時間（2027 年 1/31–2/6 舉行）。"
    },
    {
-    "id": "t-cc-ferry",
+    "id": "t-disney-ticket",
     "day": 5,
-    "p": "長洲",
-    "x": "查新渡輪來回的首末班船時間，確認趕得及回中環。",
+    "p": "香港迪士尼樂園",
+    "x": "到官網確認 2/3（星期三）的票價級別，並看「平日趣玩票」星期三優惠是否適用；官方日曆 2/3 樂園 10:00–20:30，星夢光影之旅 20:30。第三方資料成人 HK$849。",
     "link": [
-     "新渡輪官網",
-     "https://www.nwff.com.hk/"
+     "香港迪士尼樂園官網",
+     "https://www.hongkongdisneyland.com/"
     ]
    },
    {
-    "id": "t-taikwun",
+    "id": "t-hotel-book",
     "day": 5,
-    "p": "大館／中環街市",
-    "x": "查開放時間與美食街營業時間。"
+    "p": "迪士尼好萊塢酒店訂房",
+    "x": "Black Friday 6 折 12/15 前訂；確認 2/3 入住 1 晚的房型與價錢、可否取消、可否提早寄放行李。",
+    "link": [
+     "香港迪士尼樂園官網",
+     "https://www.hongkongdisneyland.com/"
+    ]
    },
    {
-    "id": "t-peak",
+    "id": "t-ink-dinner",
     "day": 5,
-    "p": "山頂",
-    "x": "確認山頂纜車與凌霄閣的營運時間，並決定下山方式（纜車／15 號公車／計程車）。",
+    "p": "藝彩廚自助晚餐訂座",
+    "x": "訂房後訂 2/3 晚餐；致電 +852 3510-5000 問最遲入座（希望 21:15 左右）、用餐限時、離開樂園後再回來的安排。",
     "link": [
-     "山頂纜車官網",
-     "https://www.thepeak.com.hk/"
+     "藝彩廚官網",
+     "https://www.hongkongdisneyland.com/zh-hk/dining/disneys-hollywood-hotel/ink-plate/"
     ]
+   },
+   {
+    "id": "t-airport-taxi",
+    "day": 6,
+    "p": "迪士尼去機場",
+    "x": "確認酒店能否代叫車、的士實際車資與車程（第三方估計約 15–20 分鐘、HK$130–160）。"
    },
    {
     "id": "t-transit",

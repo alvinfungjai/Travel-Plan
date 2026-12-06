@@ -189,6 +189,8 @@ input,select{color:var(--tx)}
 .tool .f{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .tool li{margin:4px 0 4px 18px}
 .fl .who{font-weight:800;margin-left:8px}.fl.f3{background:var(--okbg)}.fl.f3 .t{background:var(--g)}
+.lks{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}.lk{font-size:13px;font-weight:700;padding:3px 12px;border:2px solid var(--bd);border-radius:999px;background:var(--c);color:#3E3A39;text-decoration:none}.lk:hover{background:var(--b)}
+.cmp{width:fit-content;max-width:100%;flex-wrap:wrap;border-radius:22px;gap:8px 10px;margin-top:2px}.cmp b{font-size:12.5px;background:var(--b);color:#3E3A39;border:2px solid var(--bd);border-radius:999px;padding:0 10px}.stop{display:inline-flex;align-items:center;gap:6px;cursor:pointer}.stop img{width:30px;height:30px;border-radius:50%;border:2px solid var(--bd)}.ar{font-style:normal;color:var(--mu)}.row:has(.cmp) .rail:after{top:50%;transform:translateY(-50%)}
 </style></head><body>
 <header><div class="brand">🚋 <span>香港之旅</span></div>
 <nav id="nav"><button data-v="ov" class="on">總覽</button><button data-v="plan">逐日行程</button><button data-v="lib">景點庫</button><button data-v="prep">出發準備</button><button data-v="tool">工具</button><button data-v="bud">預算</button></nav>
@@ -270,16 +272,17 @@ if(LV){const c=LV.cur>=0?d.items[LV.cur]:null,x=LV.nxt>=0?d.items[LV.nxt]:null;h
 d.items.forEach((it,i)=>{
 if(it.kind==="note"){h+=`<div class="note">${esc(it.note)}</div>`;return}
 if(it.go){const M={"🚇":["港鐵","m1"],"🚌":["公車","m2"],"🚕":["計程車","m3"],"⛴":["船","m1"],"🚋":["電車","m4"],"🚠":["纜車","m4"],"🚶":["步行","m5"]}[it.mode]||["移動","m5"];h+=`<div class="go"><span class="tgm ${M[1]}">${M[0]}</span><span>${esc(it.go)}</span></div>`}
-if(isCompact(it)){h+=`<div class="row"><div class="rail"></div><div class="cmp" data-i="${i}">${(it.photos||[])[0]?img(it.photos[0].u):""}<span>${esc(disp(it))}</span></div></div>`;return}
+if(isCompact(it)){if(i>0&&d.items[i-1].kind==="place"&&isCompact(d.items[i-1]))return;const g=[];for(let j=i;j<d.items.length&&d.items[j].kind==="place"&&isCompact(d.items[j]);j++)g.push(d.items[j]);const home=g.some(x=>/酒店|飯店/.test(disp(x)));
+h+=`<div class="row"><div class="rail"></div><div class="cmp"><b>${home?"回飯店路線":"途經"}</b>${g.map(x=>`<span class="stop" data-st="${d.items.indexOf(x)}">${(x.photos||[])[0]?img(x.photos[0].u):""}${esc(disp(x))}</span>`).join('<i class="ar">→</i>')}</div></div>`;return}
 n++;it._n=n;
 const t=it.start?`${it.start}${it.end?`<small>至 ${it.end}</small>`:""}`:"";
 h+=`<div class="row"><div class="rail">${t}</div><div class="card${LV&&LV.cur===i?" now":""}${LV&&LV.nxt===i?" next":""}" data-i="${i}" id="c${i}">${gal(it)}<div class="cb"><div class="top"><div class="num">${n}</div><h3>${esc(disp(it))}</h3>${/必去|必搭|重點/.test(it.tag||"")?`<span class="must">必去</span>`:""}</div>${en(it)?`<div class="en">${esc(en(it))}</div>`:""}
 <div class="tags">${it.tag&&!/必去|必搭|重點/.test(it.tag)?`<span class="tg t">${esc(it.tag)}</span>`:""}${it.cat?`<span class="tg k">${ICON[it.cat]||""} ${it.cat}</span>`:""}${it.region?`<span class="tg r">${it.region}</span>`:""}</div>
 ${it.desc?`<p class="desc">${esc(it.desc)}</p>`:""}
-${(it.info||[]).length?`<div class="info">${it.info.map(x=>`<div class="${x[0]==="⚠"?"w":""}"><i>${x[0]}</i><span>${esc(x[1])}</span></div>`).join("")}</div>`:""}</div></div></div>`});
+${(it.info||[]).length?`<div class="info">${it.info.map(x=>`<div class="${x[0]==="⚠"?"w":""}"><i>${x[0]}</i><span>${esc(x[1])}</span></div>`).join("")}</div>`:""}${(it.links||[]).length?`<div class="lks">${it.links.map(l=>`<a class="lk" target="_blank" rel="noopener" href="${esc(l[1])}" onclick="event.stopPropagation()">🔗 ${esc(l[0])}</a>`).join("")}</div>`:""}</div></div></div>`});
 $("#content").innerHTML=h;
 document.querySelectorAll(".dt").forEach(b=>b.onclick=()=>{curDay=+b.dataset.i;vPlan();mapUpdate();window.scrollTo(0,0)});
-document.querySelectorAll("#content [data-i].card,#content [data-i].cmp").forEach(c=>c.onclick=()=>openSheet(d.items[+c.dataset.i]))}
+document.querySelectorAll("#content [data-i].card").forEach(c=>c.onclick=()=>openSheet(d.items[+c.dataset.i]));document.querySelectorAll(".stop").forEach(c=>c.onclick=()=>openSheet(d.items[+c.dataset.st]))}
 function libList(){const seen=new Set(),L=[];
 D.days.forEach(d=>d.items.forEach(it=>{if(it.kind==="note"||seen.has(it.name))return;seen.add(it.name);L.push({...it,status:"已排",days:[d.idx]})}));
 D.days.forEach(d=>d.items.forEach(it=>{if(it.kind!=="note"){const q=L.find(x=>x.name===it.name);if(q&&!q.days.includes(d.idx))q.days.push(d.idx)}}));
@@ -300,7 +303,7 @@ ${p.desc?`<p class="desc">${esc(p.desc)}</p>`:""}
 ${p.start?`<div class="info"><div><i>⏰</i><span>${p.start}${p.end?" – "+p.end:""}</span></div></div>`:""}
 ${p.go?`<div class="info"><div><i>${p.mode||"➜"}</i><span>${esc(p.go)}</span></div></div>`:""}
 ${(p.info||[]).length?`<div class="info">${p.info.map(x=>`<div class="${x[0]==="⚠"?"w":""}"><i>${x[0]}</i><span>${esc(x[1])}</span></div>`).join("")}</div>`:""}
-${p.lat?`<button class="btn" id="sm">🗺 在地圖上查看</button>`:""}<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">Google 地圖 ↗</a>
+${(p.links||[]).map(l=>`<a class="btn" target="_blank" rel="noopener" href="${esc(l[1])}">🔗 ${esc(l[0])}</a>`).join("")}${p.lat?`<button class="btn" id="sm">🗺 在地圖上查看</button>`:""}<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">Google 地圖 ↗</a>
 ${ph.length?`<div class="cr">相片來源：${ph.map((x,i)=>`<a target="_blank" rel="noopener" href="${esc(x.p)}">${i+1}</a>`).join(" · ")}（Wikimedia Commons，各作者授權；部分相片與實景可能略有出入）</div>`:""}</div>`;
 $("#ov").style.display="block";$("#sheet").style.display="block";$("#sheet").scrollTop=0;
 $("#sx").onclick=closeSheet;$("#ov").onclick=closeSheet;
@@ -337,7 +340,7 @@ const PK="hk27-prep";let PS={};try{PS=JSON.parse(localStorage.getItem(PK))||{}}c
 PS.todo=PS.todo||{};PS.pack=PS.pack||{};const psave=()=>{try{localStorage.setItem(PK,JSON.stringify(PS))}catch(e){}};
 function vPrep(){const open=PREP.todos.filter(t=>!PS.todo[t.id]),done=PREP.todos.filter(t=>PS.todo[t.id]);
 const pk=PREP.packing;let tot=0,got=0;pk.forEach((g,gi)=>g.i.forEach((x,xi)=>{tot++;if(PS.pack[gi+"."+xi])got++}));
-const item=t=>`<label class="tdo"><input type="checkbox" data-t="${t.id}" ${PS.todo[t.id]?"checked":""}><span><b>${esc(t.p)}</b>${t.day?`<em>第 ${t.day} 天</em>`:`<em>全部</em>`}<br>${esc(t.x)}</span></label>`;
+const item=t=>`<label class="tdo"><input type="checkbox" data-t="${t.id}" ${PS.todo[t.id]?"checked":""}><span><b>${esc(t.p)}</b>${t.day?`<em>第 ${t.day} 天</em>`:`<em>全部</em>`}<br>${esc(t.x)}${t.link?` <a href="${esc(t.link[1])}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:#2c6e91">🔗 ${esc(t.link[0])}</a>`:""}</span></label>`;
 let h=`<div class="bgrid"><div><div class="h2" style="margin-top:0">待辦事項<em>還需要查證或預訂的事；勾選後移到下方「已完成」</em></div>${open.length?open.map(item).join(""):'<p class="hint">全部完成 🎉</p>'}
 ${done.length?`<details style="margin-top:14px"><summary class="hint" style="cursor:pointer">已完成（${done.length}）</summary>${done.map(item).join("")}</details>`:""}</div>
 <div><div class="h2" style="margin-top:0">行李清單<em>${got} / ${tot}</em></div>${pk.map((g,gi)=>`<div class="bd2">${esc(g.g)}</div>`+g.i.map((x,xi)=>`<label class="tdo"><input type="checkbox" data-k="${gi}.${xi}" ${PS.pack[gi+"."+xi]?"checked":""}><span>${esc(x)}</span></label>`).join("")).join("")}<p class="hint">勾選狀態只存在這部裝置的瀏覽器中。</p></div></div>`;

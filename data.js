@@ -79,7 +79,8 @@ window.TRIP = {
        "⏰",
        "Alvin 06:45 抵達香港國際機場（從澳洲出發）"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "昂坪360纜車站",
@@ -125,6 +126,12 @@ window.TRIP = {
        "ℹ",
        "若纜車停駛，可改搭 23 號公車。"
       ]
+     ],
+     "links": [
+      [
+       "昂坪 360 官網（購票、營運公告）",
+       "https://www.np360.com.hk/"
+      ]
      ]
     },
     {
@@ -163,7 +170,8 @@ window.TRIP = {
        "ℹ",
        "本日主要景點。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Po Lin Monastery",
@@ -200,6 +208,12 @@ window.TRIP = {
       [
        "ℹ",
        "與天壇大佛相鄰。"
+      ]
+     ],
+     "links": [
+      [
+       "寶蓮禪寺官網",
+       "https://www.plm.org.hk/"
       ]
      ]
     },
@@ -243,6 +257,12 @@ window.TRIP = {
        "🍽",
        "寶蓮寺齋堂供應素齋（第三方資料：約 11:30–17:00，需先購票，約 HK$98 起）。"
       ]
+     ],
+     "links": [
+      [
+       "寶蓮禪寺官網（素齋資訊）",
+       "https://www.plm.org.hk/"
+      ]
      ]
     },
     {
@@ -281,7 +301,8 @@ window.TRIP = {
        "🧳",
        "憑寄存單領回 2 件行李，再搭港鐵回飯店。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Tung Nam Lou Art Hotel",
@@ -319,7 +340,8 @@ window.TRIP = {
        "🛏",
        "最早 15:00 可入住，最晚 12:00 退房；24 小時櫃檯。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Kowloon Park",
@@ -356,7 +378,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:Pond_in_Kowloon_Park.jpg"
       }
      ],
-     "info": []
+     "info": [],
+     "links": []
     },
     {
      "name": "Temple St",
@@ -394,7 +417,8 @@ window.TRIP = {
        "🍽",
        "夜市與晚餐。營業時間。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Ladies' Market",
@@ -432,7 +456,8 @@ window.TRIP = {
        "ℹ",
        "通常晚上都有營業。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Tung Nam Lou Art Hotel",
@@ -470,14 +495,16 @@ window.TRIP = {
        "ℹ",
        "可約朋友宵夜。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "kind": "note",
      "note": "",
      "go": "",
      "mode": "",
-     "info": []
+     "info": [],
+     "links": []
     }
    ],
    "blurb": "清晨抵港，先上大嶼山：纜車、天壇大佛、寶蓮寺，傍晚回九龍逛夜市。"
@@ -526,7 +553,8 @@ window.TRIP = {
        "🍽",
        "早餐：在葵芳廣場用餐。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Lo Tak Ct",
@@ -564,7 +592,8 @@ window.TRIP = {
        "🍽",
        "午餐：茶餐廳與甜品。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Sham Shui Po",
@@ -606,7 +635,8 @@ window.TRIP = {
        "ℹ",
        "逛街舖、黃金電腦商場與鴨寮街一帶。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Nam Shan Estate",
@@ -639,7 +669,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:Nam_Shan_Estate_Podium_Playground_2015.jpg"
       }
      ],
-     "info": []
+     "info": [],
+     "links": []
     },
     {
      "name": "Chi Lin Nunnery",
@@ -676,6 +707,12 @@ window.TRIP = {
       [
        "ℹ",
        "旁邊就是南蓮園池，可順道參觀。"
+      ]
+     ],
+     "links": [
+      [
+       "志蓮淨苑官網",
+       "https://www.chilin.org/"
       ]
      ]
     },
@@ -715,7 +752,8 @@ window.TRIP = {
        "ℹ",
        "2027 年仍在，重建第一期最快 2028–29 年才拆除。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Kowloon Walled City Park",
@@ -753,7 +791,8 @@ window.TRIP = {
        "⏰",
        "公園每日 06:30–23:00；園內展覽室 10:00–18:00，逢星期三休館。1/31 為星期日，可入內。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "kind": "note",
@@ -765,12 +804,13 @@ window.TRIP = {
        "ℹ",
        "如需與父親用餐，以上行程視情況可不去。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Lei Yue Mun",
      "zh": "鯉魚門海鮮街",
-     "tag": "要訂位",
+     "tag": "已安排",
      "start": "19:30",
      "end": "23:30",
      "go": "從寨城公園搭計程車約 20–25 分鐘最方便；或搭港鐵到油塘站再步行。",
@@ -800,10 +840,11 @@ window.TRIP = {
      ],
      "info": [
       [
-       "🎟",
-       "需訂位：1/31 晚共 3 人。"
+       "🍽",
+       "共 3 人，訂位已安排好。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Tung Nam Lou Art Hotel",
@@ -836,7 +877,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg"
       }
      ],
-     "info": []
+     "info": [],
+     "links": []
     }
    ],
    "blurb": "葵芳、荃灣吃早午餐，走訪深水埗、志蓮淨苑、彩虹邨，晚上到鯉魚門吃海鮮。"
@@ -889,6 +931,12 @@ window.TRIP = {
        "🚕",
        "由旺角搭計程車前往，車資約 HK$250–350。"
       ]
+     ],
+     "links": [
+      [
+       "香港迪士尼樂園官網（購票）",
+       "https://www.hongkongdisneyland.com/"
+      ]
      ]
     },
     {
@@ -926,6 +974,12 @@ window.TRIP = {
       [
        "🛏",
        "Booking.com（2026-12-06 查詢，2 位成人 1 晚）：A$381，可免費取消。"
+      ]
+     ],
+     "links": [
+      [
+       "香港迪士尼樂園官網（酒店）",
+       "https://www.hongkongdisneyland.com/"
       ]
      ]
     }
@@ -980,6 +1034,12 @@ window.TRIP = {
        "⏰",
        "約 09:45 退房。"
       ]
+     ],
+     "links": [
+      [
+       "香港迪士尼樂園官網（酒店餐飲）",
+       "https://www.hongkongdisneyland.com/"
+      ]
      ]
     },
     {
@@ -1018,7 +1078,8 @@ window.TRIP = {
        "🧳",
        "從迪士尼回到飯店，先寄放行李再出門（24 小時櫃檯）。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "怪獸大廈",
@@ -1056,7 +1117,8 @@ window.TRIP = {
        "📸",
        "拍照景點。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Chun Yeung St",
@@ -1094,7 +1156,8 @@ window.TRIP = {
        "🍽",
        "午餐：牛肉羹。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Victoria Park",
@@ -1132,7 +1195,8 @@ window.TRIP = {
        "ℹ",
        "年宵市場 2027 年 1/31–2/6 舉行（食環署公布）；每日開放時間。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Blue House",
@@ -1174,7 +1238,8 @@ window.TRIP = {
        "ℹ",
        "可入內參觀，也可只在外面看。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Lee Tung Avenue",
@@ -1212,7 +1277,8 @@ window.TRIP = {
        "ℹ",
        "快速逛逛即可。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Hong Kong Park",
@@ -1250,7 +1316,8 @@ window.TRIP = {
        "ℹ",
        "快速參觀。開放時間。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "HK City Sightseeing",
@@ -1286,11 +1353,17 @@ window.TRIP = {
      "info": [
       [
        "🎟",
-       "H2K 夜遊：中環碼頭出發，約每 30 分鐘一班，末班約 22:30。"
+       "H2K 夜遊（Citybus 營運）：約 18:30–22:30，約每 6–30 分鐘一班。售票櫃檯在中環 6、7 號碼頭之間，每日約 10:30–22:00。"
       ],
       [
        "ℹ",
        "路線：中環碼頭 → 佐敦 → 西九文化區 → 尖沙咀 → 尖東 → 纜車總站 → 中環碼頭。"
+      ]
+     ],
+     "links": [
+      [
+       "H2K 夜遊資訊與購票（香港旅發局）",
+       "https://www.discoverhongkong.com/ca/deals/hong-kong-night-bus-tour.html"
       ]
      ]
     },
@@ -1317,7 +1390,8 @@ window.TRIP = {
        "ℹ",
        "H2K 的下車點（尖沙咀）。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Tsim Sha Tsui Waterfront Park",
@@ -1355,7 +1429,8 @@ window.TRIP = {
        "ℹ",
        "必去。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Avenue of Stars HK",
@@ -1393,7 +1468,8 @@ window.TRIP = {
        "✨",
        "必去。約 20:00 有「幻彩詠香江」燈光秀。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Tsim Sha Tsui Star Ferry Pier",
@@ -1422,6 +1498,12 @@ window.TRIP = {
       [
        "⏰",
        "天星小輪尖沙咀→中環約 06:30–23:30（第三方資料）；颱風時會提早收班。"
+      ]
+     ],
+     "links": [
+      [
+       "天星小輪官網",
+       "https://www.starferry.com.hk/"
       ]
      ]
     },
@@ -1456,7 +1538,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:Former_Marine_Police_Headquarters_Compound.jpg"
       }
      ],
-     "info": []
+     "info": [],
+     "links": []
     },
     {
      "name": "Chungking Mansions",
@@ -1494,7 +1577,8 @@ window.TRIP = {
        "🍽",
        "晚餐：在重慶大廈用餐。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Knutsford Terrace",
@@ -1532,7 +1616,8 @@ window.TRIP = {
        "ℹ",
        "酒吧街，有時間再去（備案）。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Tung Nam Lou Art Hotel",
@@ -1565,7 +1650,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg"
       }
      ],
-     "info": []
+     "info": [],
+     "links": []
     }
    ],
    "blurb": "怪獸大廈、春秧街、維園年宵，晚上搭開篷巴士夜遊，再逛星光大道。"
@@ -1622,6 +1708,12 @@ window.TRIP = {
        "ℹ",
        "建議約 09:00 在中環 5 號碼頭出發，約 09:45 抵達長洲，約 14:30 返回；以吃東西、四處走走為主。"
       ]
+     ],
+     "links": [
+      [
+       "新渡輪官網（船班）",
+       "https://www.nwff.com.hk/"
+      ]
      ]
     },
     {
@@ -1647,7 +1739,8 @@ window.TRIP = {
        "ℹ",
        "太安樓美食，有餘裕再去（備案，未排時間）。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Stone Slab Street",
@@ -1685,7 +1778,8 @@ window.TRIP = {
        "ℹ",
        "快速參觀。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Tai Kwun",
@@ -1723,7 +1817,8 @@ window.TRIP = {
        "ℹ",
        "快速參觀。開放時間。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Central Market",
@@ -1765,7 +1860,8 @@ window.TRIP = {
        "🍽",
        "順路逛逛，有餐廳與小吃攤（二樓美食街等）。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Kennedy Town",
@@ -1803,7 +1899,8 @@ window.TRIP = {
        "🌇",
        "拍攝電車與日落。2 月初日落約 18:10（估計）。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "kind": "note",
@@ -1815,7 +1912,8 @@ window.TRIP = {
        "ℹ",
        "以上行程可視情況縮減。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Kennedy Town",
@@ -1853,7 +1951,8 @@ window.TRIP = {
        "🍽",
        "晚餐：到時在堅尼地城附近選擇，不需訂位。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Victoria Peak",
@@ -1895,6 +1994,12 @@ window.TRIP = {
        "⚠",
        "農曆新年前夕人潮可能很多。下山可比較纜車、15 號公車（中環交易廣場公車總站，約 30–40 分鐘）或計程車，看哪個排隊較短。"
       ]
+     ],
+     "links": [
+      [
+       "山頂纜車官網（購票）",
+       "https://www.thepeak.com.hk/"
+      ]
      ]
     },
     {
@@ -1933,7 +2038,8 @@ window.TRIP = {
        "ℹ",
        "不一定排在這天，有時間再去，其他日子也可以（備案）。"
       ]
-     ]
+     ],
+     "links": []
     },
     {
      "name": "Central Star Ferry Pier",
@@ -1958,7 +2064,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:Far_view_of_Central_Star_Ferry_Pier_and_Hong_Kong_Observation_Wheel.JPG"
       }
      ],
-     "info": []
+     "info": [],
+     "links": []
     },
     {
      "name": "Tsim Sha Tsui Star Ferry Pier",
@@ -1983,7 +2090,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg"
       }
      ],
-     "info": []
+     "info": [],
+     "links": []
     },
     {
      "name": "Tung Nam Lou Art Hotel",
@@ -2016,7 +2124,8 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg"
       }
      ],
-     "info": []
+     "info": [],
+     "links": []
     }
    ],
    "blurb": "早上出海到長洲，傍晚看堅尼地城日落，夜晚登太平山看夜景。"
@@ -2057,7 +2166,8 @@ window.TRIP = {
        "✈",
        "10:25 起飛，前往台灣。建議 07:15–07:45 離開飯店。"
       ]
-     ]
+     ],
+     "links": []
     }
    ],
    "blurb": "早班機飛往台灣，接續台灣行程。"
@@ -3819,7 +3929,7 @@ window.TRIP = {
    {
     "day": 2,
     "t": "鯉魚門｜晚餐",
-    "x": "19:30 用餐，共 3 人（需先訂位）。"
+    "x": "19:30 用餐，共 3 人（訂位已安排好）。"
    },
    {
     "day": 3,
@@ -3849,40 +3959,54 @@ window.TRIP = {
   ],
   "todos": [
    {
-    "id": "t-lym",
-    "day": 2,
-    "p": "鯉魚門海鮮街",
-    "x": "訂 1/31 晚的位子（共 3 人），並確認星期日當晚有座位。"
-   },
-   {
     "id": "t-disney-ticket",
     "day": 3,
     "p": "香港迪士尼樂園",
-    "x": "到官網確認 2/1 的票價級別（目前第三方資料為第 3 級，成人 HK$849），並購票；同時查開園時間與入園名額。"
+    "x": "到官網確認 2/1 的票價級別（目前第三方資料為第 3 級，成人 HK$849），並購票；同時查開園時間與入園名額。",
+    "link": [
+     "香港迪士尼樂園官網",
+     "https://www.hongkongdisneyland.com/"
+    ]
    },
    {
     "id": "t-disney-bf",
     "day": 4,
     "p": "迪士尼好萊塢酒店",
-    "x": "確認早餐是否含在房價內，以及與迪士尼角色互動的安排。"
+    "x": "確認早餐是否含在房價內，以及與迪士尼角色互動的安排。",
+    "link": [
+     "香港迪士尼樂園官網",
+     "https://www.hongkongdisneyland.com/"
+    ]
    },
    {
     "id": "t-360",
     "day": 1,
     "p": "昂坪 360",
-    "x": "出發前查官網的特別公告與檢修日；備案：纜車停駛時改搭 23 號公車。"
+    "x": "出發前查官網的特別公告與檢修日；備案：纜車停駛時改搭 23 號公車。",
+    "link": [
+     "昂坪 360 官網",
+     "https://www.np360.com.hk/"
+    ]
    },
    {
     "id": "t-polin",
     "day": 1,
     "p": "寶蓮禪寺素齋",
-    "x": "確認素齋的供應時間與票價（第三方資料：約 11:30–17:00，HK$98 起）。"
+    "x": "確認素齋的供應時間與票價（第三方資料：約 11:30–17:00，HK$98 起）。",
+    "link": [
+     "寶蓮禪寺官網",
+     "https://www.plm.org.hk/"
+    ]
    },
    {
     "id": "t-chilin",
     "day": 2,
     "p": "志蓮淨苑／南蓮園池",
-    "x": "查官方開放時間。"
+    "x": "查官方開放時間。",
+    "link": [
+     "志蓮淨苑官網",
+     "https://www.chilin.org/"
+    ]
    },
    {
     "id": "t-choihung",
@@ -3906,7 +4030,11 @@ window.TRIP = {
     "id": "t-h2k",
     "day": 4,
     "p": "H2K 開篷觀光巴士",
-    "x": "核對夜遊班次（官網常見問題寫 17:05，夜遊票寫 18:30）並訂票。"
+    "x": "核對夜遊班次（官網常見問題寫 17:05，夜遊票寫 18:30）並訂票。",
+    "link": [
+     "H2K 夜遊資訊（旅發局）",
+     "https://www.discoverhongkong.com/ca/deals/hong-kong-night-bus-tour.html"
+    ]
    },
    {
     "id": "t-symphony",
@@ -3930,7 +4058,11 @@ window.TRIP = {
     "id": "t-cc-ferry",
     "day": 5,
     "p": "長洲",
-    "x": "查新渡輪來回的首末班船時間，確認趕得及回中環。"
+    "x": "查新渡輪來回的首末班船時間，確認趕得及回中環。",
+    "link": [
+     "新渡輪官網",
+     "https://www.nwff.com.hk/"
+    ]
    },
    {
     "id": "t-taikwun",
@@ -3942,7 +4074,11 @@ window.TRIP = {
     "id": "t-peak",
     "day": 5,
     "p": "山頂",
-    "x": "確認山頂纜車與凌霄閣的營運時間，並決定下山方式（纜車／15 號公車／計程車）。"
+    "x": "確認山頂纜車與凌霄閣的營運時間，並決定下山方式（纜車／15 號公車／計程車）。",
+    "link": [
+     "山頂纜車官網",
+     "https://www.thepeak.com.hk/"
+    ]
    },
    {
     "id": "t-transit",

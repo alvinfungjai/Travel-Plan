@@ -191,16 +191,27 @@ input,select{color:var(--tx)}
 .fl .who{font-weight:800;margin-left:8px}.fl.f3{background:var(--okbg)}.fl.f3 .t{background:var(--g)}
 .lks{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}.lk{font-size:13px;font-weight:700;padding:3px 12px;border:2px solid var(--bd);border-radius:999px;background:var(--c);color:#3E3A39;text-decoration:none}.lk:hover{background:var(--b)}
 .cmp{width:fit-content;max-width:100%;flex-wrap:wrap;border-radius:22px;gap:8px 10px;margin-top:2px}.cmp b{font-size:12.5px;background:var(--b);color:#3E3A39;border:2px solid var(--bd);border-radius:999px;padding:0 10px}.stop{display:inline-flex;align-items:center;gap:6px;cursor:pointer}.stop img{width:30px;height:30px;border-radius:50%;border:2px solid var(--bd)}.ar{font-style:normal;color:var(--mu)}.row:has(.cmp) .rail:after{top:50%;transform:translateY(-50%)}
+#editbtn.on{background:var(--b)!important;color:#3E3A39}
+.ebar{background:var(--b);border:var(--bw) solid var(--bd);border-radius:18px;padding:10px 14px;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;font-weight:700;color:#3E3A39}.ebar span{flex:1 1 260px}
+.ebar button,.eadd button,.etb button,.dedit{border:2px solid var(--bd);background:var(--c);border-radius:12px;padding:3px 12px;font:inherit;font-size:13px;font-weight:700;color:#3E3A39;cursor:pointer}
+.eadd{display:flex;gap:10px;margin:6px 0 20px 78px}.etb{margin-left:auto;display:flex;gap:4px}.etb button{padding:0 8px;border-radius:9px}
+.dedit{margin-left:10px;vertical-align:middle}.editing .row[draggable=true] .card{cursor:grab}.row.over{outline:3px dashed var(--bd);outline-offset:3px}
+.ef{display:block;margin:12px 0 0;font-size:13px;font-weight:700;color:var(--mu)}.ef input,.ef textarea,.ef select{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:8px 10px;border:2px solid var(--bd);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+.ef2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 </style></head><body>
 <header><div class="brand">🚋 <span>香港之旅</span></div>
 <nav id="nav"><button data-v="ov" class="on">總覽</button><button data-v="plan">逐日行程</button><button data-v="lib">景點庫</button><button data-v="prep">出發準備</button><button data-v="tool">工具</button><button data-v="bud">預算</button></nav>
-<div class="mt"><span id="sizes"><button data-w="30">小</button><button data-w="42">中</button><button data-w="58">大</button></span><button id="thm" title="切換淺色／深色">🌙</button><button id="mapbtn">🗺 地圖</button></div></header>
+<div class="mt"><span id="sizes"><button data-w="30">小</button><button data-w="42">中</button><button data-w="58">大</button></span><button id="thm" title="切換淺色／深色">🌙</button><button id="editbtn">✏️ 編輯</button><button id="mapbtn">🗺 地圖</button></div></header>
 <div id="app"><main id="main"><div class="sec" id="content"></div></main><aside id="mapcol"><div id="map"></div></aside></div>
 <div id="ov"></div><div id="sheet"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="data.js"></script>
 <script>
-const D=window.TRIP;const PREP=D.prep;
+const D=window.TRIP;
+const EK="hk27-edits";const hsh=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return String(h)};
+const BASE=hsh(JSON.stringify(D.days));let STALE=null;
+try{const e=JSON.parse(localStorage.getItem(EK));if(e&&e.days){if(e.base===BASE)D.days=e.days;else STALE=e}}catch(x){}
+const PREP=D.prep;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const disp=p=>p.zh||p.name;
@@ -270,7 +281,7 @@ let h=`<div class="dtabs">${D.days.map((x,i)=>`<button class="dt ${i==curDay?"on
 let n=0;const LV=liveFor(d);
 if(LV){const c=LV.cur>=0?d.items[LV.cur]:null,x=LV.nxt>=0?d.items[LV.nxt]:null;h+=`<div class="live">🕒 現在 ${LV.h.hm}（香港時間）${c?`<small>目前：${esc(disp(c))}（${c.start}–${c.end||""}）</small>`:""}${x?`<small>下一站：${esc(disp(x))} ${x.start}，還有 ${tmin(x.start)-LV.h.min} 分鐘</small>`:`<small>今天已經沒有下一個行程</small>`}</div>`}
 d.items.forEach((it,i)=>{
-if(it.kind==="note"){h+=`<div class="note">${esc(it.note)}</div>`;return}
+if(it.kind==="note"){h+=`<div class="note" data-n="${i}">${esc(it.note)}</div>`;return}
 if(it.go){const M={"🚇":["港鐵","m1"],"🚌":["公車","m2"],"🚕":["計程車","m3"],"⛴":["船","m1"],"🚋":["電車","m4"],"🚠":["纜車","m4"],"🚶":["步行","m5"]}[it.mode]||["移動","m5"];h+=`<div class="go"><span class="tgm ${M[1]}">${M[0]}</span><span>${esc(it.go)}</span></div>`}
 if(isCompact(it)){if(i>0&&d.items[i-1].kind==="place"&&isCompact(d.items[i-1]))return;const g=[];for(let j=i;j<d.items.length&&d.items[j].kind==="place"&&isCompact(d.items[j]);j++)g.push(d.items[j]);const home=g.some(x=>/酒店|飯店/.test(disp(x)));
 h+=`<div class="row"><div class="rail"></div><div class="cmp"><b>${home?"回飯店路線":"途經"}</b>${g.map(x=>`<span class="stop" data-st="${d.items.indexOf(x)}">${(x.photos||[])[0]?img(x.photos[0].u):""}${esc(disp(x))}</span>`).join('<i class="ar">→</i>')}</div></div>`;return}
@@ -303,11 +314,11 @@ ${p.desc?`<p class="desc">${esc(p.desc)}</p>`:""}
 ${p.start?`<div class="info"><div><i>⏰</i><span>${p.start}${p.end?" – "+p.end:""}</span></div></div>`:""}
 ${p.go?`<div class="info"><div><i>${p.mode||"➜"}</i><span>${esc(p.go)}</span></div></div>`:""}
 ${(p.info||[]).length?`<div class="info">${p.info.map(x=>`<div class="${x[0]==="⚠"?"w":""}"><i>${x[0]}</i><span>${esc(x[1])}</span></div>`).join("")}</div>`:""}
-${(p.links||[]).map(l=>`<a class="btn" target="_blank" rel="noopener" href="${esc(l[1])}">🔗 ${esc(l[0])}</a>`).join("")}${p.lat?`<button class="btn" id="sm">🗺 在地圖上查看</button>`:""}<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">Google 地圖 ↗</a>
+${(p.links||[]).map(l=>`<a class="btn" target="_blank" rel="noopener" href="${esc(l[1])}">🔗 ${esc(l[0])}</a>`).join("")}${EDIT&&loc(p)?`<button class="btn" id="se">✎ 編輯這個地點</button>`:""}${p.lat?`<button class="btn" id="sm">🗺 在地圖上查看</button>`:""}<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">Google 地圖 ↗</a>
 ${ph.length?`<div class="cr">相片來源：${ph.map((x,i)=>`<a target="_blank" rel="noopener" href="${esc(x.p)}">${i+1}</a>`).join(" · ")}（Wikimedia Commons，各作者授權；部分相片與實景可能略有出入）</div>`:""}</div>`;
 $("#ov").style.display="block";$("#sheet").style.display="block";$("#sheet").scrollTop=0;
 $("#sx").onclick=closeSheet;$("#ov").onclick=closeSheet;
-if($("#sm"))$("#sm").onclick=()=>{closeSheet();if(!document.body.classList.contains("mapopen"))setMap(true);setTimeout(()=>focusMap(p),350)}}
+if($("#se"))$("#se").onclick=()=>{const l=loc(p);editSheet(l[0],l[1])};if($("#sm"))$("#sm").onclick=()=>{closeSheet();if(!document.body.classList.contains("mapopen"))setMap(true);setTimeout(()=>focusMap(p),350)}}
 function closeSheet(){$("#ov").style.display="none";$("#sheet").style.display="none"}
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 /* map */
@@ -394,6 +405,65 @@ document.querySelectorAll("#content [data-p]").forEach(b=>b.onclick=()=>{const i
 $("#ca").onclick=()=>{const l=$("#cl").value.trim();if(!l)return;S.custom.push({id:"c"+Date.now(),day:+$("#cd").value,label:l,est:null,cur:"HKD",split:S.people.slice()});save();renderBud()};
 $("#ap").onclick=()=>{const n=$("#np").value.trim();if(n&&!S.people.includes(n)){S.people.push(n);save();renderBud()}};
 document.querySelectorAll("[data-rp]").forEach(a=>a.onclick=e=>{e.preventDefault();if(S.people.length>1){S.people=S.people.filter(x=>x!==a.dataset.rp);save();renderBud()}})}
+/* ===== edit mode ===== */
+let EDIT=false;try{EDIT=localStorage.getItem("hk-edit")==="1"}catch(e){}
+const saveEd=()=>{try{localStorage.setItem(EK,JSON.stringify({base:BASE,days:D.days}))}catch(e){}};
+const strip=(k,v)=>k[0]==="_"?undefined:v;
+const dump=(days)=>"window.TRIP = "+JSON.stringify({...D,days:days||D.days},strip,1)+";\n";
+function dl(txt){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/javascript"}));a.download="data.js";document.body.appendChild(a);a.click();a.remove()}
+function loc(p){for(let a=0;a<D.days.length;a++){const b=D.days[a].items.indexOf(p);if(b>=0)return[a,b]}return null}
+function refresh(){saveEd();if(view==="plan")vPlan();mapUpdate()}
+function mv(a,b){const L=D.days[curDay].items;if(b<0||b>=L.length||a===b)return;L.splice(b,0,L.splice(a,1)[0]);refresh()}
+function setEdit(on){EDIT=on;try{localStorage.setItem("hk-edit",on?"1":"0")}catch(e){}$("#editbtn").classList.toggle("on",on);document.body.classList.toggle("editing",on);if(view==="plan")vPlan();else if(on)go("plan")}
+$("#editbtn").onclick=()=>setEdit(!EDIT);$("#editbtn").classList.toggle("on",EDIT);document.body.classList.toggle("editing",EDIT);
+const _vPlan=vPlan;vPlan=function(){_vPlan();editDecor()};
+function editDecor(){const d=D.days[curDay],c=$("#content");
+if(STALE)c.insertAdjacentHTML("afterbegin",`<div class="ebar"><span>⚠ 你這部裝置上有一份自己編輯過的版本，但網站內容已經更新，所以現在顯示的是最新網站版本。</span><button id="stdl">下載我的版本</button><button id="stdrop">捨棄我的版本</button></div>`);
+if(STALE){$("#stdl").onclick=()=>dl(dump(STALE.days));$("#stdrop").onclick=()=>{try{localStorage.removeItem(EK)}catch(e){}STALE=null;vPlan()}}
+if(!EDIT)return;
+c.insertAdjacentHTML("afterbegin",`<div class="ebar"><span>✏️ 編輯模式：拖曳卡片或按 ▲▼ 調整順序，按 ✎ 修改內容。修改只存在這部裝置，按「匯出」下載新的 data.js 才能更新網站。</span><button id="exp">💾 匯出 data.js</button><button id="rst">↩ 還原為網站版本</button><button id="edone">完成</button></div>`);
+$("#exp").onclick=()=>dl(dump());$("#edone").onclick=()=>setEdit(false);
+$("#rst").onclick=()=>{if(confirm("確定要捨棄這部裝置上所有編輯，還原成網站目前的版本嗎？")){try{localStorage.removeItem(EK)}catch(e){}location.reload()}};
+const dh=c.querySelector(".dayhead h2");if(dh){dh.insertAdjacentHTML("beforeend",`<button class="dedit">✎ 編輯本日標題</button>`);dh.querySelector(".dedit").onclick=()=>editDay(curDay)}
+let drag=null;
+c.querySelectorAll(".row").forEach(row=>{const cd=row.querySelector(".card"),nt=row.nextElementSibling;
+let idx=cd?+cd.dataset.i:null;if(idx===null)return;
+row.draggable=true;
+row.addEventListener("dragstart",e=>{drag=idx;e.dataTransfer.effectAllowed="move";try{e.dataTransfer.setData("text/plain",String(idx))}catch(x){}});
+row.addEventListener("dragover",e=>{if(drag===null)return;e.preventDefault();row.classList.add("over")});
+row.addEventListener("dragleave",()=>row.classList.remove("over"));
+row.addEventListener("drop",e=>{e.preventDefault();row.classList.remove("over");const a=drag;drag=null;if(a!==null)mv(a,idx)});
+const top=cd.querySelector(".top");top.insertAdjacentHTML("beforeend",tb());bindTb(top,idx)});
+c.querySelectorAll(".note").forEach(n=>{const idx=+n.dataset.n;n.insertAdjacentHTML("beforeend",tb());bindTb(n,idx);n.style.display="flex";n.style.alignItems="center";n.firstChild.textContent&&0});
+c.insertAdjacentHTML("beforeend",`<div class="eadd"><button id="addp">＋ 新增地點</button><button id="addn">＋ 新增備註</button></div>`);
+$("#addp").onclick=()=>{d.items.push({kind:"place",name:"新地點",zh:"新地點",start:"",end:"",go:"",mode:"",tag:"",region:"",cat:"",desc:"",info:[],links:[],photos:[]});saveEd();editSheet(curDay,d.items.length-1)};
+$("#addn").onclick=()=>{d.items.push({kind:"note",note:"新備註"});saveEd();editSheet(curDay,d.items.length-1)}}
+const tb=()=>`<span class="etb"><button data-a="up" title="上移">▲</button><button data-a="dn" title="下移">▼</button><button data-a="ed" title="編輯">✎</button><button data-a="del" title="刪除">🗑</button></span>`;
+function bindTb(el,idx){el.querySelectorAll(".etb button").forEach(b=>b.onclick=e=>{e.stopPropagation();const a=b.dataset.a;
+if(a==="up")mv(idx,idx-1);else if(a==="dn")mv(idx,idx+1);else if(a==="ed")editSheet(curDay,idx);else delItem(curDay,idx)})}
+function delItem(di,i){const it=D.days[di].items[i];if(!confirm("確定要刪除「"+(it.note||disp(it))+"」嗎？（可用「還原為網站版本」救回）"))return;D.days[di].items.splice(i,1);closeSheet();refresh()}
+const MODES=[["","（不顯示）"],["🚇","港鐵"],["🚌","公車"],["🚕","計程車"],["⛴","船"],["🚋","電車"],["🚠","纜車"],["🚶","步行"],["➜","其他步行／移動"]];
+const pl=(s,sep)=>String(s||"").split("\n").map(x=>x.trim()).filter(Boolean).map(x=>{const k=x.search(/[｜|]/);return k<0?(sep?["ℹ",x]:[x,""]):[x.slice(0,k).trim(),x.slice(k+1).trim()]});
+function openEd(html){$("#sheet").innerHTML=`<button id="sx">✕</button><div class="sb">${html}</div>`;$("#ov").style.display="block";$("#sheet").style.display="block";$("#sheet").scrollTop=0;$("#sx").onclick=closeSheet;$("#ov").onclick=closeSheet}
+function editSheet(di,i){const it=D.days[di].items[i];
+if(it.kind==="note"){openEd(`<h2>編輯備註</h2><label class="ef">內容<textarea id="e_note" rows="4">${esc(it.note)}</textarea></label><button class="btn" id="e_ok">儲存</button><button class="btn" id="e_del">刪除</button>`);
+$("#e_ok").onclick=()=>{it.note=$("#e_note").value.trim();closeSheet();refresh()};$("#e_del").onclick=()=>delItem(di,i);return}
+const inp=(id,l,v,ph)=>`<label class="ef">${l}<input id="${id}" value="${esc(v)}" placeholder="${ph||""}"></label>`;
+const ta=(id,l,v,r,ph)=>`<label class="ef">${l}<textarea id="${id}" rows="${r}" placeholder="${ph||""}">${esc(v)}</textarea></label>`;
+openEd(`<h2>編輯地點</h2>${inp("e_zh","顯示名稱（中文）",it.zh||"")}${inp("e_name","英文／搜尋名稱",it.name||"")}
+<div class="ef2">${inp("e_start","開始時間",it.start||"","例如 10:00")}${inp("e_end","結束時間",it.end||"","例如 11:30")}</div>
+<label class="ef">交通方式<select id="e_mode">${MODES.map(m=>`<option value="${m[0]}" ${m[0]===(it.mode||"")?"selected":""}>${m[0]} ${m[1]}</option>`).join("")}</select></label>
+${ta("e_go","怎麼去",it.go||"",2)}${ta("e_desc","簡介",it.desc||"",2)}
+<div class="ef2">${inp("e_tag","標籤（例如 必去、後備）",it.tag||"")}${inp("e_cat","分類（觀光、美食…）",it.cat||"")}</div>${inp("e_region","地區",it.region||"")}
+${ta("e_info","資訊（每行一項，格式：圖示｜文字）",(it.info||[]).map(x=>x[0]+"｜"+x[1]).join("\n"),5,"🎟｜需要預約")}
+${ta("e_links","連結（每行一項，格式：標題｜網址）",(it.links||[]).map(x=>x[0]+"｜"+x[1]).join("\n"),2,"官網｜https://…")}
+<button class="btn" id="e_ok">儲存</button><button class="btn" id="e_del">刪除</button><div class="cr">地圖座標與相片不能在這裡修改；需要時請改 data.js。</div>`);
+$("#e_ok").onclick=()=>{const v=id=>$("#"+id).value.trim();
+it.zh=v("e_zh");it.name=v("e_name")||it.zh;it.start=v("e_start");it.end=v("e_end");it.mode=$("#e_mode").value;it.go=v("e_go");it.desc=v("e_desc");it.tag=v("e_tag");it.cat=v("e_cat");it.region=v("e_region");
+it.info=pl($("#e_info").value,true);it.links=pl($("#e_links").value,false).filter(x=>x[1]);closeSheet();refresh()};
+$("#e_del").onclick=()=>delItem(di,i)}
+function editDay(di){const d=D.days[di];openEd(`<h2>編輯本日標題</h2><label class="ef">主題<input id="e_th" value="${esc(d.theme)}"></label><label class="ef">一句話簡介<textarea id="e_bl" rows="3">${esc(d.blurb)}</textarea></label><button class="btn" id="e_ok">儲存</button>`);
+$("#e_ok").onclick=()=>{d.theme=$("#e_th").value.trim();d.blurb=$("#e_bl").value.trim();closeSheet();refresh()}}
 /* init */
 let pref=null;try{pref=localStorage.getItem("hk-map")}catch(e){}
 const TD=todayIdx();if(TD>=0)curDay=TD;go(TD>=0?"plan":"ov");

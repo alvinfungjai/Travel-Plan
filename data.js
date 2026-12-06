@@ -88,7 +88,7 @@ window.TRIP = {
      "tag": "寄存行李",
      "start": "08:30",
      "end": "09:45",
-     "go": "從機場搭 S1 公車到東涌（約 20–30 分鐘），再步行到纜車站。",
+     "go": "從機場搭 S1 公車到東涌（約 20–30 分鐘，車資約 HK$4，可用八達通），再步行到纜車站。",
      "mode": "➜",
      "region": "大嶼山",
      "cat": "觀光",
@@ -576,7 +576,16 @@ window.TRIP = {
      "cat": "美食",
      "lat": null,
      "lng": null,
-     "photos": [],
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jade_Seafood_Shumai_from_THW_Dim_Sum_Restaurant_in_Olympian_City.jpg/960px-Jade_Seafood_Shumai_from_THW_Dim_Sum_Restaurant_in_Olympian_City.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Jade_Seafood_Shumai_from_THW_Dim_Sum_Restaurant_in_Olympian_City.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Say_Yes_Hong_Kong_Dim_Sum_Restaurant.jpg/960px-Say_Yes_Hong_Kong_Dim_Sum_Restaurant.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Say_Yes_Hong_Kong_Dim_Sum_Restaurant.jpg"
+      }
+     ],
      "links": []
     },
     {
@@ -1373,7 +1382,20 @@ window.TRIP = {
      "n": 10,
      "kind": "place",
      "desc": "",
-     "photos": [],
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/International_Commerce_Centre_on_Victoria_Harbour.jpg/960px-International_Commerce_Centre_on_Victoria_Harbour.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_on_Victoria_Harbour.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg"
+      }
+     ],
      "info": [
       [
        "ℹ",
@@ -1722,7 +1744,16 @@ window.TRIP = {
      "n": 2,
      "kind": "place",
      "desc": "",
-     "photos": [],
+     "photos": [
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/HK_SWH_Tai_On_Street_Oi_Shun_Road_Island_Eastern_Corridor_bridge_Tai_On_Building_June_2024_R12S.jpg/960px-HK_SWH_Tai_On_Street_Oi_Shun_Road_Island_Eastern_Corridor_bridge_Tai_On_Building_June_2024_R12S.jpg",
+       "p": "https://commons.wikimedia.org/wiki/File:HK_SWH_Tai_On_Street_Oi_Shun_Road_Island_Eastern_Corridor_bridge_Tai_On_Building_June_2024_R12S.jpg"
+      },
+      {
+       "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Offal%40Tai_On_Building.JPG/960px-Offal%40Tai_On_Building.JPG",
+       "p": "https://commons.wikimedia.org/wiki/File:Offal@Tai_On_Building.JPG"
+      }
+     ],
      "info": [
       [
        "ℹ",
@@ -2399,7 +2430,20 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Disneyland_MTR%2C_Disneyland_Station.JPG/960px-Disneyland_MTR%2C_Disneyland_Station.JPG",
+     "p": "https://commons.wikimedia.org/wiki/File:Disneyland_MTR,_Disneyland_Station.JPG"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Disneyland_Resort_Station_at_night.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Disneyland_Resort_Station_at_night.jpg"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/7/7b/2_MTR_Disneyland_Resort_Line.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:2_MTR_Disneyland_Resort_Line.jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -2525,7 +2569,20 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%284%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(4).jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%283%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%283%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(3).jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%281%29.jpg/960px-8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021%281%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:8_Big_Bus_Hong_Kong_Open_Top_Bus_Day_Tour_08-08-2021(1).jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -2582,7 +2639,20 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/West_Kowloon_Cultural_District_201801.jpg/960px-West_Kowloon_Cultural_District_201801.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:West_Kowloon_Cultural_District_201801.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/West_Kowloon_Cultural_District_03-01-2023%282%29.jpg/960px-West_Kowloon_Cultural_District_03-01-2023%282%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:West_Kowloon_Cultural_District_03-01-2023(2).jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/West_Kowloon_Cultural_District_03-01-2023%281%29.jpg/960px-West_Kowloon_Cultural_District_03-01-2023%281%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:West_Kowloon_Cultural_District_03-01-2023(1).jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -3182,7 +3252,20 @@ window.TRIP = {
    "status": "後備",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Woo_Cheong_Pawn_Shop_20220117.jpg/960px-Woo_Cheong_Pawn_Shop_20220117.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Woo_Cheong_Pawn_Shop_20220117.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Woo_Cheong_Pawn_Shop_%28rooftop%29_01.jpg/960px-Woo_Cheong_Pawn_Shop_%28rooftop%29_01.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Woo_Cheong_Pawn_Shop_(rooftop)_01.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Woo_Cheong_Pawn_Shop_%28rooftop%29_03.jpg/960px-Woo_Cheong_Pawn_Shop_%28rooftop%29_03.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Woo_Cheong_Pawn_Shop_(rooftop)_03.jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -3422,7 +3505,16 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Human_chain_on_the_top_of_Lion_Rock._Hong_Kong._20190823.jpg/960px-Human_chain_on_the_top_of_Lion_Rock._Hong_Kong._20190823.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Human_chain_on_the_top_of_Lion_Rock._Hong_Kong._20190823.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Lion_Rock_from_HKBU.jpg/960px-Lion_Rock_from_HKBU.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Lion_Rock_from_HKBU.jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -3443,7 +3535,16 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/West_Kowloon_Cultural_District_201801.jpg/960px-West_Kowloon_Cultural_District_201801.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:West_Kowloon_Cultural_District_201801.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/West_Kowloon_Cultural_District_03-01-2023%282%29.jpg/960px-West_Kowloon_Cultural_District_03-01-2023%282%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:West_Kowloon_Cultural_District_03-01-2023(2).jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -3464,7 +3565,16 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Fortune_Hong_Kong_Seafood_Restaurant_05.jpg/960px-Fortune_Hong_Kong_Seafood_Restaurant_05.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Fortune_Hong_Kong_Seafood_Restaurant_05.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Fortune_Hong_Kong_Seafood_Restaurant_04.jpg/960px-Fortune_Hong_Kong_Seafood_Restaurant_04.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Fortune_Hong_Kong_Seafood_Restaurant_04.jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -3485,7 +3595,20 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Old_Yau_Ma_Tei_Police_Station_%28full_blue_sky%29.jpg/960px-Old_Yau_Ma_Tei_Police_Station_%28full_blue_sky%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Old_Yau_Ma_Tei_Police_Station_(full_blue_sky).jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Old_Yau_Ma_Tei_Police_Station.jpg/960px-Old_Yau_Ma_Tei_Police_Station.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Old_Yau_Ma_Tei_Police_Station.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/202502_Yau_Ma_Tei_Police_Station_-_Exterior.jpg/960px-202502_Yau_Ma_Tei_Police_Station_-_Exterior.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:202502_Yau_Ma_Tei_Police_Station_-_Exterior.jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -3542,7 +3665,16 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Busy_Mong_Kok._Hong_Kong._%2839703519610%29.jpg/960px-Busy_Mong_Kok._Hong_Kong._%2839703519610%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Busy_Mong_Kok._Hong_Kong._(39703519610).jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/HK_Mong_Kok_night_Dundas_Street_Tung_Choi_Street_Oct-2012.JPG/960px-HK_Mong_Kok_night_Dundas_Street_Tung_Choi_Street_Oct-2012.JPG",
+     "p": "https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_night_Dundas_Street_Tung_Choi_Street_Oct-2012.JPG"
+    }
+   ],
    "info": []
   },
   {
@@ -3563,7 +3695,20 @@ window.TRIP = {
    "status": "未排",
    "section": "未排",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/1_mong_kok_hong_kong_night_2011.JPG/960px-1_mong_kok_hong_kong_night_2011.JPG",
+     "p": "https://commons.wikimedia.org/wiki/File:1_mong_kok_hong_kong_night_2011.JPG"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Busy_Mong_Kok._Hong_Kong._%2839703519610%29.jpg/960px-Busy_Mong_Kok._Hong_Kong._%2839703519610%29.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Busy_Mong_Kok._Hong_Kong._(39703519610).jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/HK_Mong_Kok_night_Dundas_Street_Tung_Choi_Street_Oct-2012.JPG/960px-HK_Mong_Kok_night_Dundas_Street_Tung_Choi_Street_Oct-2012.JPG",
+     "p": "https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_night_Dundas_Street_Tung_Choi_Street_Oct-2012.JPG"
+    }
+   ],
    "info": []
   },
   {
@@ -3584,7 +3729,20 @@ window.TRIP = {
    "status": "住宿",
    "section": "住宿",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg/960px-thumbnail.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_night_July_2022_Px3_03.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg/960px-thumbnail.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_%E7%A2%A7%E8%A1%97_Pitt_Street_%E6%9D%B1%E5%8D%97%E6%A8%93_Tung_Nam_Lou_Art_Hotel_%E6%9D%B1%E5%8D%97%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Commercial_Centre_shop_King_Bakery_night_July_2022_Px3.jpg"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg/960px-HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E6%B2%B9%E9%BA%BB%E5%9C%B0_Yau_Ma_Tei_%E7%A0%B5%E8%98%AD%E8%A1%97_Portland_Street_Tung_Nam_Lou_Art_Hotel_Commercial_Centre_n_Cheong_Wai_Building_night_July_2022_Px3.jpg"
+    }
+   ],
    "info": []
   },
   {
@@ -3605,7 +3763,16 @@ window.TRIP = {
    "status": "餐廳",
    "section": "餐廳",
    "desc": "",
-   "photos": [],
+   "photos": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cha_Chaan_Teng_7267.JPG/960px-Cha_Chaan_Teng_7267.JPG",
+     "p": "https://commons.wikimedia.org/wiki/File:Cha_Chaan_Teng_7267.JPG"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Typical_breakfast_of_Cha_Chaan_Teng_with_Hong_Kong_Style_Milk_Tea.jpg/960px-Typical_breakfast_of_Cha_Chaan_Teng_with_Hong_Kong_Style_Milk_Tea.jpg",
+     "p": "https://commons.wikimedia.org/wiki/File:Typical_breakfast_of_Cha_Chaan_Teng_with_Hong_Kong_Style_Milk_Tea.jpg"
+    }
+   ],
    "info": []
   }
  ],
@@ -3618,12 +3785,11 @@ window.TRIP = {
    {
     "id": "d1-s1",
     "day": 1,
-    "label": "機場 → 東涌 S1 公車",
-    "est": null,
+    "label": "機場 → 東涌 S1 公車（Alvin）",
+    "est": 4,
     "cur": "HKD",
     "split": [
-     "Alvin",
-     "Joyce"
+     "Alvin"
     ]
    },
    {

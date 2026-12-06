@@ -49,7 +49,7 @@ nav button.on{background:var(--b);box-shadow:0 3px 0 var(--bd)}
 .flights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
 .fl{padding:14px 18px;background:var(--card);border:var(--bw) solid var(--bd);border-radius:var(--r)}
 .fl .t{display:inline-block;padding:1px 12px;border:2px solid var(--bd);border-radius:999px;font-weight:800;font-size:13px}
-.fl b{display:block;font-size:30px;margin-top:6px;line-height:1.2}.fl small{color:var(--mu)}
+.fl b{display:block;font-size:30px;margin-top:6px;line-height:1.2}.fl b{white-space:nowrap}.fl b .fd{display:block;font-style:normal;font-size:15px;font-weight:700;color:var(--mu);margin-bottom:2px}.fl small{color:var(--mu)}
 .remind{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:12px}
 .rm{padding:12px 15px;border-radius:18px;background:var(--card);border:var(--bw) solid var(--bd);font-size:14px;box-shadow:4px 4px 0 var(--b)}
 .rm b{display:block;font-size:13px;margin-bottom:2px}
@@ -254,7 +254,7 @@ let h=`<div class="hero"><svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMa
 <g><rect x="250" y="206" width="12" height="32" fill="#F6D27A"/><circle cx="256" cy="198" r="9" fill="#F6D27A"/></g>
 </svg><div class="ttl"><h1>${esc(D.meta.title)}</h1><p>${esc(D.meta.sub)}</p></div></div>
 <div class="cdl" id="cdl">距離出發</div><div class="cd" id="cd"></div>
-<div class="h2">航班資訊</div><div class="flights">${D.meta.flights.map((f,i)=>`<div class="fl f${i%3+1}"><span class="t">${esc(f.dir)}</span><span class="who">${esc(f.who)}</span><b>${esc(f.date)} ${esc(f.time)}</b><small>${esc(f.note)}</small></div>`).join("")}</div>`;
+<div class="h2">航班資訊</div><div class="flights">${D.meta.flights.map((f,i)=>`<div class="fl f${i%3+1}"><span class="t">${esc(f.dir)}</span><span class="who">${esc(f.who)}</span><b><i class="fd">${esc(f.date)}</i>${esc(f.time)}</b><small>${esc(f.note)}</small></div>`).join("")}</div>`;
 const reminders=PREP.reminders;
 h+=`<div class="h2">行程提醒<em>當天要記得的事</em></div><div class="remind">${reminders.map(r=>`<div class="rm"><b>第 ${r.day} 天 · ${dlabel(D.days[r.day-1])}　${esc(r.t)}</b>${esc(r.x)}</div>`).join("")}</div>`;
 h+=`<div class="h2">六日一覽<em>點選任一天查看詳細行程</em></div><div class="dcs">${D.days.map((d,k)=>{const ps=d.items.filter(i=>i.kind==="place"&&(i.photos||[]).length).slice(0,3);

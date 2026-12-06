@@ -210,7 +210,7 @@ input,select{color:var(--tx)}
 const D=window.TRIP;
 const EK="hk27-edits";const hsh=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return String(h)};
 const BASE=hsh(JSON.stringify(D.days));let STALE=null;
-try{const e=JSON.parse(localStorage.getItem(EK));if(e&&e.days){if(e.base===BASE)D.days=e.days;else STALE=e}}catch(x){}
+try{const e=JSON.parse(localStorage.getItem(EK));if(e&&e.days){if(e.base===BASE)D.days=e.days;else if(e.alt===BASE)localStorage.removeItem(EK);else STALE=e}}catch(x){}
 const PREP=D.prep;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -421,8 +421,8 @@ function editDecor(){const d=D.days[curDay],c=$("#content");
 if(STALE)c.insertAdjacentHTML("afterbegin",`<div class="ebar"><span>⚠ 你這部裝置上有一份自己編輯過的版本，但網站內容已經更新，所以現在顯示的是最新網站版本。</span><button id="stdl">下載我的版本</button><button id="stdrop">捨棄我的版本</button></div>`);
 if(STALE){$("#stdl").onclick=()=>dl(dump(STALE.days));$("#stdrop").onclick=()=>{try{localStorage.removeItem(EK)}catch(e){}STALE=null;vPlan()}}
 if(!EDIT)return;
-c.insertAdjacentHTML("afterbegin",`<div class="ebar"><span>✏️ 編輯模式：拖曳卡片或按 ▲▼ 調整順序，按 ✎ 修改內容。修改只存在這部裝置，按「匯出」下載新的 data.js 才能更新網站。</span><button id="exp">💾 匯出 data.js</button><button id="rst">↩ 還原為網站版本</button><button id="edone">完成</button></div>`);
-$("#exp").onclick=()=>dl(dump());$("#edone").onclick=()=>setEdit(false);
+c.insertAdjacentHTML("afterbegin",`<div class="ebar"><span>✏️ 編輯模式：拖曳卡片或按 ▲▼ 調整順序，按 ✎ 修改內容。修改只存在這部裝置，按「匯出」下載新的 data.js 才能更新網站。</span><button id="gsave">☁ 儲存到網站</button><button id="gset">🔑 設定</button><button id="exp">💾 匯出 data.js</button><button id="rst">↩ 還原為網站版本</button><button id="edone">完成</button></div>`);
+$("#exp").onclick=()=>dl(dump());$("#gsave").onclick=ghSave;$("#gset").onclick=ghSet;$("#edone").onclick=()=>setEdit(false);
 $("#rst").onclick=()=>{if(confirm("確定要捨棄這部裝置上所有編輯，還原成網站目前的版本嗎？")){try{localStorage.removeItem(EK)}catch(e){}location.reload()}};
 const dh=c.querySelector(".dayhead h2");if(dh){dh.insertAdjacentHTML("beforeend",`<button class="dedit">✎ 編輯本日標題</button>`);dh.querySelector(".dedit").onclick=()=>editDay(curDay)}
 let drag=null;
@@ -464,6 +464,31 @@ it.info=pl($("#e_info").value,true);it.links=pl($("#e_links").value,false).filte
 $("#e_del").onclick=()=>delItem(di,i)}
 function editDay(di){const d=D.days[di];openEd(`<h2>編輯本日標題</h2><label class="ef">主題<input id="e_th" value="${esc(d.theme)}"></label><label class="ef">一句話簡介<textarea id="e_bl" rows="3">${esc(d.blurb)}</textarea></label><button class="btn" id="e_ok">儲存</button>`);
 $("#e_ok").onclick=()=>{d.theme=$("#e_th").value.trim();d.blurb=$("#e_bl").value.trim();closeSheet();refresh()}}
+const GH={o:"alvinfungjai",r:"Travel-Plan",b:"main",f:"data.js"};
+const ghTok=()=>{try{return localStorage.getItem("hk-gh")||""}catch(e){return""}};
+const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(escape(atob(s.replace(/\s/g,""))));
+function ghSet(){openEd(`<h2>🔑 儲存到網站的設定</h2><p class="desc">要讓「☁ 儲存到網站」運作，需要一個只能修改這個 repo 的 GitHub token。token 只存在這部裝置的瀏覽器，不會寫進網頁或 data.js。</p>
+<ol class="desc" style="padding-left:20px;line-height:1.9"><li>用電腦或手機開 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained token</a>。</li><li>Repository access 選「Only select repositories」→ ${GH.o}/${GH.r}。</li><li>Permissions → Repository permissions → <b>Contents</b> 選「Read and write」。</li><li>有效期建議 90 天，建立後複製 token，貼在下面。</li></ol>
+<label class="ef">Token<input id="e_tok" type="password" autocomplete="off" value="${esc(ghTok())}" placeholder="github_pat_…"></label>
+<button class="btn" id="e_ok">儲存</button><button class="btn" id="e_clr">清除 token</button>`);
+$("#e_ok").onclick=()=>{try{localStorage.setItem("hk-gh",$("#e_tok").value.trim())}catch(e){}closeSheet();toast("token 已儲存在這部裝置")};
+$("#e_clr").onclick=()=>{try{localStorage.removeItem("hk-gh")}catch(e){}closeSheet();toast("token 已清除")}}
+function toast(m){let x=$("#toast");if(!x){document.body.insertAdjacentHTML("beforeend",'<div id="toast" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99;background:var(--card);color:var(--ink);border:var(--bw) solid var(--bd);border-radius:16px;padding:10px 18px;font-weight:700;max-width:90vw"></div>');x=$("#toast")}x.textContent=m;x.style.display="block";clearTimeout(x._t);x._t=setTimeout(()=>x.style.display="none",6000)}
+async function ghSave(){const tok=ghTok();if(!tok){ghSet();return}
+const u=`https://api.github.com/repos/${GH.o}/${GH.r}/contents/${GH.f}`,H={Authorization:"Bearer "+tok,Accept:"application/vnd.github+json"};
+const btn=$("#gsave");btn.disabled=true;btn.textContent="儲存中…";
+try{const g=await fetch(u+"?ref="+GH.b,{headers:H,cache:"no-store"});
+if(g.status===401||g.status===403||g.status===404)throw new Error("token 無效或沒有這個 repo 的 Contents 讀寫權限（"+g.status+"）");
+if(!g.ok)throw new Error("讀取失敗 "+g.status);
+const j=await g.json();const rt=b64d(j.content);let rbase="";try{rbase=hsh(JSON.stringify(JSON.parse(rt.slice(rt.indexOf("{"),rt.lastIndexOf("}")+1)).days))}catch(e){}
+if(rbase!==BASE&&!confirm("網站上的 data.js 已經被更新過（不是你開始編輯時的版本）。照樣儲存會覆蓋那些更新，要繼續嗎？"))throw new Error("已取消");
+const txt=dump();const nb=hsh(JSON.stringify(JSON.parse(txt.slice(txt.indexOf("{"),txt.lastIndexOf("}")+1)).days));
+const p=await fetch(u,{method:"PUT",headers:{...H,"Content-Type":"application/json"},body:JSON.stringify({message:"Edit itinerary from the site",content:b64e(txt),sha:j.sha,branch:GH.b})});
+if(!p.ok){let m="";try{m=(await p.json()).message}catch(e){}throw new Error("儲存失敗 "+p.status+" "+m)}
+try{localStorage.setItem(EK,JSON.stringify({base:BASE,alt:nb,days:D.days}))}catch(e){}
+toast("✅ 已儲存到 GitHub，約 1–2 分鐘後網站更新（所有人重新整理就看到）")}
+catch(e){toast("❌ "+e.message)}
+btn.disabled=false;btn.textContent="☁ 儲存到網站"}
 /* init */
 let pref=null;try{pref=localStorage.getItem("hk-map")}catch(e){}
 const TD=todayIdx();if(TD>=0)curDay=TD;go(TD>=0?"plan":"ov");

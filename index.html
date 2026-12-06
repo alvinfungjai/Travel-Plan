@@ -199,6 +199,7 @@ input,select{color:var(--tx)}
 .ef{display:block;margin:12px 0 0;font-size:13px;font-weight:700;color:var(--mu)}.ef input,.ef textarea,.ef select{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:8px 10px;border:2px solid var(--bd);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:15px}
 .ef2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(max-width:700px){:root{--hh:96px}header{height:auto;min-height:var(--hh);flex-wrap:wrap;align-content:center;gap:6px 8px;padding:6px 12px}.brand{order:1}.mt{order:2;margin-left:auto}nav{order:3;flex:1 1 100%;min-width:0}.mt button{padding:4px 10px}}
+.bx2{display:flex;gap:4px}.bx2 button{border:2px solid var(--bd);background:var(--c);border-radius:9px;padding:0 7px;font-size:12px;font-weight:700;color:#3E3A39}
 </style></head><body>
 <header><div class="brand">🚋 <span>香港之旅</span></div>
 <nav id="nav"><button data-v="ov" class="on">總覽</button><button data-v="plan">逐日行程</button><button data-v="lib">景點庫</button><button data-v="prep">出發準備</button><button data-v="tool">工具</button><button data-v="bud">預算</button></nav>
@@ -388,9 +389,9 @@ fetch("https://api.open-meteo.com/v1/forecast?latitude=22.3&longitude=114.17&dai
 }
 /* budget */
 const KEY="hk27-budget-v2";let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-S.e=S.e||{};S.people=S.people||D.budget.people.slice();S.custom=S.custom||[];
+S.e=S.e||{};S.people=S.people||D.budget.people.slice();S.custom=S.custom||[];S.hidden=S.hidden||[];S.ren=S.ren||{};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const allItems=()=>[...D.budget.items,...S.custom];
+const allItems=()=>[...D.budget.items,...S.custom].filter(i=>!S.hidden.includes(i.id));
 function renderBud(){const P=S.people,items=allItems();
 const E=id=>S.e[id]||{};const splitOf=it=>(E(it.id).split||it.split).filter(x=>P.includes(x));
 const tot={},paid={},share={};P.forEach(p=>{paid[p]={};share[p]={}});
@@ -408,13 +409,17 @@ let h=`<div class="bgrid"><div><div class="h2" style="margin-top:0">逐日支出
 const dt={};xs.forEach(i=>{const e=E(i.id);if(e.amt>0){const c=e.cur||i.cur;dt[c]=(dt[c]||0)+e.amt}});
 h+=`<div class="bd2">${esc(name)}<em>${Object.keys(dt).map(c=>c+" "+f(dt[c])).join(" + ")}</em></div>`;
 xs.forEach(it=>{const e=E(it.id),c=e.cur||it.cur,sp=splitOf(it);
-h+=`<div class="bi ${e.amt>0?"done":""}"><div class="l"><span>${esc(it.label)}</span><small>${it.est?"預估 "+it.cur+" "+f(it.est):""}</small></div>
+h+=`<div class="bi ${e.amt>0?"done":""}"><div class="l"><span>${esc(S.ren[it.id]||it.label)}</span><small>${it.est?"預估 "+it.cur+" "+f(it.est):""}</small><span class="bx2"><button data-ren="${it.id}" title="改名">✎</button><button data-del="${it.id}" title="${it.id[0]==="c"?"刪除":"隱藏"}">✕</button></span></div>
 <div class="f"><input type="number" inputmode="decimal" placeholder="實付金額" value="${e.amt||""}" data-id="${it.id}" data-k="amt"><select data-id="${it.id}" data-k="cur">${["HKD","AUD","TWD"].map(x=>`<option ${x===c?"selected":""}>${x}</option>`).join("")}</select><select data-id="${it.id}" data-k="payer"><option value="">誰付款？</option>${P.map(p=>`<option ${e.payer===p?"selected":""}>${esc(p)}</option>`).join("")}</select></div>
 <div class="f"><small style="color:var(--mu);align-self:center">分攤：</small>${P.map(p=>`<button class="pp ${sp.includes(p)?"on":""}" data-id="${it.id}" data-p="${esc(p)}">${esc(p)}</button>`).join("")}</div></div>`})});
-h+=`<div class="bd2">新增項目</div><div class="add"><input id="cl" placeholder="項目名稱"><select id="cd">${[0,...D.days.map(d=>d.idx)].map(x=>`<option value="${x}">${x?"第 "+x+" 天":"住宿"}</option>`).join("")}</select><button class="pp on" id="ca">＋新增</button></div></div>${side}</div>`;
+const nh=D.budget.items.filter(i=>S.hidden.includes(i.id)).length;
+h+=`<div class="bd2">新增項目</div><p class="hint">輸入名稱，揀這項屬於哪一天，再按「＋新增」。新增後每項右上角可用 ✎ 改名、✕ 刪除。</p><div class="add"><input id="cl" placeholder="項目名稱"><select id="cd" title="歸入哪一天">${[0,...D.days.map(d=>d.idx)].map(x=>`<option value="${x}">${x?"第 "+x+" 天":"住宿"}</option>`).join("")}</select><button class="pp on" id="ca">＋新增</button></div>${nh?`<p class="hint">已隱藏 ${nh} 個預設項目。<a href="#" id="unh">全部還原</a></p>`:""}</div>${side}</div>`;
 $("#content").innerHTML=h;
 document.querySelectorAll("#content [data-k]").forEach(el=>el.onchange=()=>{const e=S.e[el.dataset.id]=S.e[el.dataset.id]||{};e[el.dataset.k]=el.dataset.k==="amt"?(parseFloat(el.value)||0):el.value;save();renderBud()});
 document.querySelectorAll("#content [data-p]").forEach(b=>b.onclick=()=>{const it=allItems().find(i=>i.id===b.dataset.id);const e=S.e[it.id]=S.e[it.id]||{};let sp=(e.split||it.split).filter(x=>S.people.includes(x));sp=sp.includes(b.dataset.p)?sp.filter(x=>x!==b.dataset.p):[...sp,b.dataset.p];e.split=sp;save();renderBud()});
+document.querySelectorAll("[data-ren]").forEach(b=>b.onclick=()=>{const it=[...D.budget.items,...S.custom].find(i=>i.id===b.dataset.ren);const n=prompt("項目名稱",S.ren[it.id]||it.label);if(n&&n.trim()){if(it.id[0]==="c")it.label=n.trim();else S.ren[it.id]=n.trim();save();renderBud()}});
+document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{const id=b.dataset.del,c=id[0]==="c";if(!confirm(c?"確定刪除這個項目？":"隱藏這個預設項目？（之後可在頁尾「全部還原」）"))return;if(c)S.custom=S.custom.filter(i=>i.id!==id);else S.hidden.push(id);delete S.e[id];save();renderBud()});
+if($("#unh"))$("#unh").onclick=e=>{e.preventDefault();S.hidden=[];save();renderBud()};
 $("#ca").onclick=()=>{const l=$("#cl").value.trim();if(!l)return;S.custom.push({id:"c"+Date.now(),day:+$("#cd").value,label:l,est:null,cur:"HKD",split:S.people.slice()});save();renderBud()};
 $("#ap").onclick=()=>{const n=$("#np").value.trim();if(n&&!S.people.includes(n)){S.people.push(n);save();renderBud()}};
 document.querySelectorAll("[data-rp]").forEach(a=>a.onclick=e=>{e.preventDefault();if(S.people.length>1){S.people=S.people.filter(x=>x!==a.dataset.rp);save();renderBud()}})}

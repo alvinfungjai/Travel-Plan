@@ -647,14 +647,14 @@ window.TRIP = {
      "go": "從深水埗步行約 15–20 分鐘（靠近石硤尾站）。",
      "mode": "➜",
      "region": "九龍",
-     "cat": "打卡",
+     "cat": "美食",
      "lat": 22.337,
      "lng": 114.17,
      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Photo_of_Nam_Shan_Estate_at_June_2021.png/960px-Photo_of_Nam_Shan_Estate_at_June_2021.png",
      "photo_page": "https://commons.wikimedia.org/wiki/File:Photo_of_Nam_Shan_Estate_at_June_2021.png",
      "n": 4,
      "kind": "place",
-     "desc": "石硤尾的公共屋邨，俯拍呈圓形的建築是熱門打卡點。",
+     "desc": "石硤尾的公共屋邨，這次是為了在邨內用餐而去。",
      "photos": [
       {
        "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nam_Shan_Estate_2015.jpg/960px-Nam_Shan_Estate_2015.jpg",
@@ -669,7 +669,12 @@ window.TRIP = {
        "p": "https://commons.wikimedia.org/wiki/File:Nam_Shan_Estate_Podium_Playground_2015.jpg"
       }
      ],
-     "info": [],
+     "info": [
+      [
+       "🍽",
+       "為了用餐而去，不是打卡景點。"
+      ]
+     ],
      "links": []
     },
     {
@@ -2819,7 +2824,7 @@ window.TRIP = {
    "go": "",
    "mode": "",
    "region": "九龍",
-   "cat": "打卡",
+   "cat": "美食",
    "lat": 22.337,
    "lng": 114.17,
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Photo_of_Nam_Shan_Estate_at_June_2021.png/960px-Photo_of_Nam_Shan_Estate_at_June_2021.png",
@@ -2829,7 +2834,7 @@ window.TRIP = {
    ],
    "status": "已排",
    "section": "未排",
-   "desc": "石硤尾的公共屋邨，俯拍呈圓形的建築是熱門打卡點。",
+   "desc": "石硤尾的公共屋邨，這次是為了在邨內用餐而去。",
    "photos": [
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nam_Shan_Estate_2015.jpg/960px-Nam_Shan_Estate_2015.jpg",

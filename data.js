@@ -1,5 +1,47 @@
-{
+window.TRIP = {
  "title": "香港 · 30/1–4/2/2027",
+ "meta": {
+  "title": "香港之旅",
+  "sub": "2027/1/30 – 2/4 · 6 天 5 夜",
+  "target": "2027-01-30T06:45:00+08:00",
+  "flights": [
+   {
+    "dir": "去程",
+    "who": "Alvin",
+    "date": "1/30（六）",
+    "time": "06:45 抵達",
+    "note": "澳洲出發 → 香港國際機場，接著前往東涌、昂坪"
+   },
+   {
+    "dir": "去程",
+    "who": "Joyce",
+    "date": "1/30（六）",
+    "time": "（待補）",
+    "note": "台灣出發 → 香港國際機場（請 Joyce 補上班機時間）"
+   },
+   {
+    "dir": "回程",
+    "who": "Alvin、Joyce",
+    "date": "2/4（四）",
+    "time": "10:25 起飛",
+    "note": "香港國際機場 → 台灣，建議 07:15–07:45 離開飯店"
+   }
+  ],
+  "hotels": [
+   {
+    "place": "Tung Nam Lou Art Hotel",
+    "name": "東南樓藝術酒店",
+    "stay": "1/30、1/31、2/2、2/3 入住（油麻地）",
+    "note": "最早 15:00 入住，最晚 12:00 退房；24 小時櫃檯。可寄放行李。"
+   },
+   {
+    "place": "Disney's Hollywood Hotel",
+    "name": "迪士尼好萊塢酒店",
+    "stay": "2/1 入住（迪士尼園區內）",
+    "note": "Booking.com 查詢：2 位成人 1 晚 A$381，可免費取消。2/2 早餐在 Ink & Plate。"
+   }
+  ]
+ },
  "days": [
   {
    "idx": 1,
@@ -35,7 +77,7 @@
      "info": [
       [
        "⏰",
-       "06:45 抵達香港國際機場"
+       "Alvin 06:45 抵達香港國際機場（從澳洲出發）"
       ]
      ]
     },
@@ -1985,7 +2027,7 @@
    "label": "Thu Feb 4",
    "dow": "四",
    "sub": "",
-   "theme": "回程",
+   "theme": "飛往台灣",
    "items": [
     {
      "name": "Hong Kong International Airport",
@@ -2013,12 +2055,12 @@
      "info": [
       [
        "✈",
-       "10:25 起飛。建議 07:15–07:45 離開飯店。"
+       "10:25 起飛，前往台灣。建議 07:15–07:45 離開飯店。"
       ]
      ]
     }
    ],
-   "blurb": "早班機返程。"
+   "blurb": "早班機飛往台灣，接續台灣行程。"
   }
  ],
  "library": [
@@ -3470,8 +3512,8 @@
  ],
  "budget": {
   "people": [
-   "我",
-   "女朋友"
+   "Alvin",
+   "Joyce"
   ],
   "items": [
    {
@@ -3481,8 +3523,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3492,8 +3534,8 @@
     "est": 200,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3503,8 +3545,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3514,8 +3556,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3525,8 +3567,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3536,8 +3578,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3547,8 +3589,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3558,8 +3600,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3569,8 +3611,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3580,8 +3622,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3591,8 +3633,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3602,8 +3644,8 @@
     "est": 1698,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3613,8 +3655,8 @@
     "est": 381,
     "cur": "AUD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3624,8 +3666,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3635,8 +3677,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3646,8 +3688,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3657,8 +3699,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3668,8 +3710,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3679,8 +3721,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3690,8 +3732,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3701,8 +3743,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3712,8 +3754,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3723,8 +3765,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3734,8 +3776,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3745,8 +3787,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    },
    {
@@ -3756,8 +3798,8 @@
     "est": null,
     "cur": "HKD",
     "split": [
-     "我",
-     "女朋友"
+     "Alvin",
+     "Joyce"
     ]
    }
   ]
@@ -3955,4 +3997,4 @@
    }
   ]
  }
-}
+};

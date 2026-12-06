@@ -208,6 +208,7 @@ input,select{color:var(--tx)}
 <div id="ov"></div><div id="sheet"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="data.js"></script>
+<script src="budget.js"></script>
 <script>
 const D=window.TRIP;
 const EK="hk27-edits";const hsh=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return String(h)};
@@ -388,9 +389,14 @@ const WC=c=>c==0?"☀️晴":c<=3?"⛅多雲":c<=48?"🌫霧":c<=67?"🌧雨":c<
 fetch("https://api.open-meteo.com/v1/forecast?latitude=22.3&longitude=114.17&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FHong_Kong&start_date=2027-01-30&end_date=2027-02-04").then(r=>r.json()).then(j=>{if(!j.daily){throw 0}const x=j.daily;$("#wx").innerHTML=x.time.map((d,i)=>`<div class="info" style="margin:6px 0"><div><i>${WC(x.weather_code[i]).slice(0,2)}</i><span>${d.slice(5)}　${x.temperature_2m_min[i]}–${x.temperature_2m_max[i]}°C　降雨機率 ${x.precipitation_probability_max[i]??"—"}%</span></div></div>`).join("")}).catch(()=>{$("#wx").textContent="出發前約 16 天才會有每日預報，屆時這裡會自動顯示。2 月香港一般偏涼，約 14–19°C，建議帶薄外套。"});
 }
 /* budget */
-const KEY="hk27-budget-v2";let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-S.e=S.e||{};S.people=S.people||D.budget.people.slice();S.custom=S.custom||[];S.hidden=S.hidden||[];S.ren=S.ren||{};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const KEY="hk27-budget-v2";let S={};
+const SH=window.BUDGET||null,SHH=hsh(JSON.stringify(SH));
+{let loc0=null;try{loc0=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+const recent=loc0&&loc0._pend&&SHH!==loc0._pend&&Date.now()-(loc0._pts||0)<15*60e3;
+if(loc0&&(loc0._dirty||recent))S=loc0;else if(SH)S=JSON.parse(JSON.stringify(SH));else S=loc0||{};
+if(loc0&&!("_dirty"in loc0)&&!SH)S._dirty=Object.keys(loc0.e||{}).length>0||(loc0.custom||[]).length>0;}
+S.e=S.e||{};S.people=S.people||D.budget.people.slice();S.custom=S.custom||[];S.hidden=S.hidden||[];S.ren=S.ren||{};S._base=SHH;
+const save=()=>{S._dirty=true;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const allItems=()=>[...D.budget.items,...S.custom].filter(i=>!S.hidden.includes(i.id));
 function renderBud(){const P=S.people,items=allItems();
 const E=id=>S.e[id]||{};const splitOf=it=>(E(it.id).split||it.split).filter(x=>P.includes(x));
@@ -404,7 +410,7 @@ let side=`<div class="side"><div class="h2" style="margin-top:0">總計</div>${c
 <div class="h2">每人（已付 ／ 應分攤）</div>${P.map(p=>`<div class="bx"><small>${esc(p)}</small><b style="font-size:15px">${cs.length?cs.map(c=>c+" "+f(paid[p][c]||0)+" ／ "+f(share[p][c]||0)).join("<br>"):"—"}</b></div>`).join("")}
 <div class="h2">參與者</div><div class="add">${P.map(p=>`<span class="pp on">${esc(p)} <a href="#" data-rp="${esc(p)}" style="color:inherit">✕</a></span>`).join("")}<input id="np" placeholder="新增人名" style="width:110px"><button class="pp on" id="ap">＋</button></div>
 <p class="hint">所有數字只儲存在這部裝置的瀏覽器中，其他人看到的是空白預設。</p></div>`;
-let h=`<div class="bgrid"><div><div class="h2" style="margin-top:0">逐日支出<em>旅途中填入實付金額、付款人與分攤對象</em></div>`;
+let h=`<div class="ebar"><span>${S._dirty?"⚠ 預算有尚未儲存到網站的修改（只在這部裝置）。":(SH||S._pend?"✅ 預算已與網站同步（Alvin、Joyce 看到同一份）。":"預算尚未儲存到網站。")}</span><button id="bsave">☁ 儲存預算到網站</button><button id="bload">↻ 載入網站版本</button><button id="gset2">🔑 設定</button></div><div class="bgrid"><div><div class="h2" style="margin-top:0">逐日支出<em>旅途中填入實付金額、付款人與分攤對象</em></div>`;
 [[0,"住宿"],...D.days.map(d=>[d.idx,"第 "+d.idx+" 天 · "+dlabel(d)+" · "+d.theme])].forEach(([di,name])=>{const xs=items.filter(i=>i.day===di);if(!xs.length)return;
 const dt={};xs.forEach(i=>{const e=E(i.id);if(e.amt>0){const c=e.cur||i.cur;dt[c]=(dt[c]||0)+e.amt}});
 h+=`<div class="bd2">${esc(name)}<em>${Object.keys(dt).map(c=>c+" "+f(dt[c])).join(" + ")}</em></div>`;
@@ -417,6 +423,7 @@ h+=`<div class="bd2">新增項目</div><p class="hint">輸入名稱，揀這項�
 $("#content").innerHTML=h;
 document.querySelectorAll("#content [data-k]").forEach(el=>el.onchange=()=>{const e=S.e[el.dataset.id]=S.e[el.dataset.id]||{};e[el.dataset.k]=el.dataset.k==="amt"?(parseFloat(el.value)||0):el.value;save();renderBud()});
 document.querySelectorAll("#content [data-p]").forEach(b=>b.onclick=()=>{const it=allItems().find(i=>i.id===b.dataset.id);const e=S.e[it.id]=S.e[it.id]||{};let sp=(e.split||it.split).filter(x=>S.people.includes(x));sp=sp.includes(b.dataset.p)?sp.filter(x=>x!==b.dataset.p):[...sp,b.dataset.p];e.split=sp;save();renderBud()});
+$("#bsave").onclick=budSave;$("#gset2").onclick=ghSet;$("#bload").onclick=()=>{if(S._dirty&&!confirm("這部裝置上尚未儲存的預算修改會被捨棄，改為載入網站版本，確定嗎？"))return;try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
 document.querySelectorAll("[data-ren]").forEach(b=>b.onclick=()=>{const it=[...D.budget.items,...S.custom].find(i=>i.id===b.dataset.ren);const n=prompt("項目名稱",S.ren[it.id]||it.label);if(n&&n.trim()){if(it.id[0]==="c")it.label=n.trim();else S.ren[it.id]=n.trim();save();renderBud()}});
 document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{const id=b.dataset.del,c=id[0]==="c";if(!confirm(c?"確定刪除這個項目？":"隱藏這個預設項目？（之後可在頁尾「全部還原」）"))return;if(c)S.custom=S.custom.filter(i=>i.id!==id);else S.hidden.push(id);delete S.e[id];save();renderBud()});
 if($("#unh"))$("#unh").onclick=e=>{e.preventDefault();S.hidden=[];save();renderBud()};
@@ -507,6 +514,19 @@ try{localStorage.setItem(EK,JSON.stringify({base:BASE,alt:nb,days:D.days}))}catc
 toast("✅ 已儲存到 GitHub，約 1–2 分鐘後網站更新（所有人重新整理就看到）")}
 catch(e){toast("❌ "+e.message)}
 btn.disabled=false;btn.textContent="☁ 儲存到網站"}
+async function budSave(){const tok=ghTok();if(!tok){ghSet();return}
+const u=`https://api.github.com/repos/${GH.o}/${GH.r}/contents/budget.js`,H={Authorization:"Bearer "+tok,Accept:"application/vnd.github+json"};
+const btn=$("#bsave");btn.disabled=true;btn.textContent="儲存中…";
+try{const g=await fetch(u+"?ref="+GH.b,{headers:H,cache:"no-store"});let sha;
+if(g.status===404)sha=undefined;else if(g.status===401||g.status===403)throw new Error("token 無效或沒有 Contents 讀寫權限（"+g.status+"）");else if(!g.ok)throw new Error("讀取失敗 "+g.status);
+else{const j=await g.json();sha=j.sha;const rt=b64d(j.content);let rh="";try{rh=hsh(JSON.stringify(JSON.parse(rt.slice(rt.indexOf("=")+1,rt.lastIndexOf(";")))))}catch(e){}
+if(rh!==S._base&&!confirm("網站上的預算已經被更新過（可能是 Joyce 改的）。照樣儲存會覆蓋對方的修改，要繼續嗎？\n（想先看對方的版本，請按取消，再按「載入網站版本」）"))throw new Error("已取消")}
+const txt="window.BUDGET = "+JSON.stringify(S,strip,1)+";\n";const nh=hsh(JSON.stringify(JSON.parse(txt.slice(txt.indexOf("=")+1,txt.lastIndexOf(";")))));
+const p=await fetch(u,{method:"PUT",headers:{...H,"Content-Type":"application/json"},body:JSON.stringify({message:"Update budget from the site",content:b64e(txt),sha,branch:GH.b})});
+if(!p.ok){let m="";try{m=(await p.json()).message}catch(e){}throw new Error("儲存失敗 "+p.status+" "+m)}
+S._dirty=false;S._pend=nh;S._pts=Date.now();S._base=nh;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+toast("✅ 預算已儲存到 GitHub，約 1–2 分鐘後 Joyce 重新整理就看到");renderBud()}
+catch(e){toast("❌ "+e.message);const b=$("#bsave");if(b){b.disabled=false;b.textContent="☁ 儲存預算到網站"}}}
 /* init */
 let pref=null;try{pref=localStorage.getItem("hk-map")}catch(e){}
 const TD=todayIdx();if(TD>=0)curDay=TD;go(TD>=0?"plan":"ov");
